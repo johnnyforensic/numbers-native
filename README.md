@@ -22,6 +22,10 @@ Read the [tested scope and limitations](REPORT.md#support-by-action) for the dis
 
 Use Python 3.11 or newer and a local installation of Apple Numbers. The CLI uses Python’s standard library. The reference configuration was Numbers 16.0 (7052.0.68), macOS 27.3.1 on Apple silicon and Python 3.14.7, with English (US) controls. Other builds may store data differently. PDF proofing also needs the Swift command-line tools.
 
+Automated Installation:  Ask your AI platform of choice to install this skill for you.
+
+Manual Installation:
+
 Clone into a new folder. Run commands from the repository root.
 
 ```sh
