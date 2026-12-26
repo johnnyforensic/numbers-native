@@ -1,5 +1,7 @@
 """Read Numbers graph-linked TSCH drawing labels, numeric caches and source identities."""
 
+from hashlib import sha256
+
 from . import grid
 from .formulas import address, from_cf, from_pair
 from .util import require
@@ -51,6 +53,17 @@ def axis_pos(value):
     return (v >> 1) ^ -(v & 1)
 
 
+def source_digest(programs):
+    """Include each series, category and title in order. A count alone misses shifted endpoints."""
+    digest = sha256()
+    for field in (1, 3, 4):
+        for entry in programs.all(field):
+            digest.update(bytes([field]))
+            digest.update(len(entry).to_bytes(8, "big"))
+            digest.update(entry)
+    return digest.hexdigest()
+
+
 def chart(d, body):
     m = body.sub(10000)
     data = m.sub(7)
@@ -81,6 +94,7 @@ def chart(d, body):
     f = info.sub(3)
     result["mediator_id"] = mediator
     result["owner_uuid"] = info.string(2)
+    result["source_program_sha256"] = source_digest(f)
     result["source_program_counts"] = {
         label: len(f.all(k)) for k, label in [(1, "values"), (3, "row_names"), (4, "column_names")]
     }

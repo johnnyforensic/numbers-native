@@ -1,0 +1,143 @@
+{
+  "sheets": [
+    {
+      "name": "Signals",
+      "tables": [
+        {
+          "name": "Readings",
+          "rows": [
+            [
+              "Batch",
+              "Input",
+              "Doubled",
+              "Status",
+              "Ready total"
+            ],
+            [
+              "North",
+              3,
+              {
+                "formula": "=IF(ISBLANK(B2),\"\",B2*2)",
+                "expected": 6
+              },
+              {
+                "formula": "=IF(ISBLANK(B2),\"\",IF(C2>=10,\"Ready\",\"Review\"))",
+                "expected": "Review"
+              },
+              {
+                "formula": "=IF(ISBLANK(B2),\"\",IF(C2>=10,C2,\"\"))",
+                "expected": ""
+              }
+            ],
+            [
+              "Zero",
+              0,
+              {
+                "formula": "=IF(ISBLANK(B3),\"\",B3*2)",
+                "expected": 0
+              },
+              {
+                "formula": "=IF(ISBLANK(B3),\"\",IF(C3>=10,\"Ready\",\"Review\"))",
+                "expected": "Review"
+              },
+              {
+                "formula": "=IF(ISBLANK(B3),\"\",IF(C3>=10,C3,\"\"))",
+                "expected": ""
+              }
+            ],
+            [
+              "No entry",
+              null,
+              {
+                "formula": "=IF(ISBLANK(B4),\"\",B4*2)",
+                "expected": ""
+              },
+              {
+                "formula": "=IF(ISBLANK(B4),\"\",IF(C4>=10,\"Ready\",\"Review\"))",
+                "expected": ""
+              },
+              {
+                "formula": "=IF(ISBLANK(B4),\"\",IF(C4>=10,C4,\"\"))",
+                "expected": ""
+              }
+            ],
+            [
+              "West",
+              7,
+              {
+                "formula": "=IF(ISBLANK(B5),\"\",B5*2)",
+                "expected": 14
+              },
+              {
+                "formula": "=IF(ISBLANK(B5),\"\",IF(C5>=10,\"Ready\",\"Review\"))",
+                "expected": "Ready"
+              },
+              {
+                "formula": "=IF(ISBLANK(B5),\"\",IF(C5>=10,C5,\"\"))",
+                "expected": 14
+              }
+            ]
+          ],
+          "row_height": 34,
+          "column_widths": [
+            105,
+            82,
+            100,
+            110,
+            128
+          ],
+          "styles": {
+            "B2": {
+              "fill": "#D9ECFD",
+              "color": "#164F84",
+              "bold": true
+            }
+          },
+          "highlights": {
+            "C2:C5": [
+              {
+                "when": "ge",
+                "value": 10,
+                "fill": "#106954",
+                "color": "#FFFFFF",
+                "bold": true
+              },
+              {
+                "when": "lt",
+                "value": 5,
+                "fill": "#FFE0AA",
+                "color": "#743C10",
+                "bold": true
+              }
+            ],
+            "D2:D5": [
+              {
+                "when": "text_is",
+                "value": "Ready",
+                "fill": "#106954",
+                "color": "#FFFFFF",
+                "bold": true
+              },
+              {
+                "when": "text_is",
+                "value": "Review",
+                "fill": "#FFE0AA",
+                "color": "#743C10",
+                "bold": true
+              }
+            ],
+            "E2:E5": [
+              {
+                "when": "gt",
+                "value": 9,
+                "fill": "#106954",
+                "color": "#FFFFFF",
+                "bold": true
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

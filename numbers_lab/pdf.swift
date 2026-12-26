@@ -46,7 +46,8 @@ for index in 0..<pdf.pageCount {
     try autoreleasepool {
         guard let p=pdf.page(at:index),p.rotation==0 else { fail("Unsupported rotated PDF page") }
         let b=p.bounds(for:.mediaBox)
-        guard b.width>0,b.height>0,b.width<=8192,b.height<=8192,
+        // One 366-day sheet can be 8,248 points tall. The raster budget remains independent.
+        guard b.width>0,b.height>0,b.width<=10000,b.height<=10000,
               b.equalTo(p.bounds(for:.cropBox)) else { fail("Unsupported PDF crop or media box") }
         let attributed=p.attributedString ?? NSAttributedString(string:"")
         let text=(p.string ?? "") as NSString

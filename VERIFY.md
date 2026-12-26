@@ -23,7 +23,7 @@ python3 build_reference.py --check
 python3 -m unittest discover -v
 ```
 
-`install.py --check` compares the managed files with the template and the recorded absolute path. `verify_skill.py` additionally runs the local skill-creator validator and asks a fresh Codex app server to list skills with a forced reload from the home directory and project. It requires exactly one enabled user definition in each. It uses stdio, starts no model turn and needs the Codex CLI, its standard skill-creator validator and the validator's Python dependencies. Existing sessions may have an older list. In a fresh session select `$numbers-native`.
+`install.py --check` compares the managed files with the template and the recorded absolute path. `verify_skill.py` additionally runs the local skill-creator validator and asks a fresh Codex app server to list skills with a forced reload from the home directory and project. It requires exactly one enabled user definition in each. It uses stdio, starts no model turn and needs the Codex CLI, its standard skill-creator validator and the validator’s Python dependencies including PyYAML. Existing sessions may have an older list. In a fresh session select `$numbers-native`.
 
 `doctor` reports the OS, local app, build and executable, the matching skill, verified controls and indexed names. In the original lab expect Numbers 16.0 build 7052.0.68, macOS 27.3.1 build 26C91 arm64, Python 3.14.7, 10 table controls, 26 chart controls, one blank pivot control, 355 Apple help names, 355 local signatures, 331 tested function names and 174 guide topics. Local Codex discovery used CLI 0.163.0. Opening and testing real workbooks remains a separate step.
 
@@ -95,6 +95,10 @@ python3 -m numbers_lab doctor
 ```
 
 The first command validates the synthetic source, model and shadow, then makes two scratch builds. The second also pins the control in `private/pivot`. An existing installation is never replaced. Run the [new pivot acceptance trial](NATIVE.md#create-a-new-pivot-workbook). Check the actual source, selected fields, grouped results and displayed grand totals after a manual Refresh and reopen. `check-refresh` treats first-save removal of explicit bold when the identical property is already inherited as a separate counter. It still requires identical cell data and effective formatting for these sources.
+
+## Repeating the 1.1 checks
+
+Start with [Signals and the linked-series example](V1.1.md). The former needs one synthetic Blank file. The latter needs the table and chart controls. Keep before and after saves separate. `python3 -m unittest tests.test_results tests.test_series -v` exercises the new scope, with explicit skips for missing inputs. `python3 -m unittest discover -v` runs the full suite. Review [the test record](TESTED.md) before comparing counts across machines.
 
 ## Four formula trials
 

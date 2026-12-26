@@ -6,6 +6,7 @@ from collections import Counter
 
 from . import calculation, read
 from .formulas import address, parse_address
+from .graph import PREVIEWS
 from .util import fields, flag, require, string
 from .wire import Message as M
 
@@ -14,8 +15,13 @@ def structural(d):
     """Check storage and graph consistency. A pass says nothing about evaluation or visual layout."""
     stats = d.stats()
     require(d.identical_streams == len(d.components), "unverified IWA stream")
+    has_preview = False
     for name in d.source:
-        d.read(name)  # Includes ZIP member CRC checking.
+        data = d.read(name)  # Includes ZIP member CRC checking.
+        if name in PREVIEWS:
+            magic = b"\xff\xd8\xff" if name.endswith(".jpg") else b"\x89PNG\r\n\x1a\n"
+            has_preview |= data.startswith(magic) and len(data) > len(magic)
+        del data
     unresolved = {i for r in d.objects.values() for q in r.infos for i in q.packed(5) if i not in d.objects}
     require(not unresolved, "unresolved object reference(s): " + str(sorted(unresolved)[:12]))
     sids = d.body(1, 1).refs(1)
@@ -108,6 +114,10 @@ def structural(d):
         opaque_pivot_formulas=unresolved_pivot,
         stored_errors=sum(c["kind"] == "error" for c in found),
         unpopulated_pivots=sum(bool(p.get("empty")) for p in pivots),
+        native_preview_present=has_preview,
+        proof_requires_native_save=(
+            not has_preview or b["pending_recalculation"] or any(p.get("empty") for p in pivots)
+        ),
         pending_recalculation=b["pending_recalculation"],
         native_recalculation_proven=False,
         notes=notes,
@@ -195,7 +205,9 @@ def assertions(book, spec):
                 ok = item.get("error", {}).get("meaning") == string(v)
             elif k == "applied_rule":
                 ok = (
-                    "highlighting" in item
+                    (v is None or (type(v) is int and 1 <= v <= 10))
+                    and "highlighting" in item
+                    and item["highlighting"].get("cache_consistent") is True
                     and "applied_rule" in item["highlighting"]
                     and item["highlighting"]["applied_rule"] == v
                 )
@@ -248,6 +260,13 @@ def assertions(book, spec):
             x,
             {"sheet", "source_sheet", "source_table", "column", "type", "labels", "values"},
             {"sheet", "source_sheet", "source_table", "column", "type", "labels", "values"},
+        )
+        require(
+            type(x["labels"]) is list
+            and type(x["values"]) is list
+            and len(x["labels"]) == len(x["values"]) > 0
+            and all(type(y) in (int, float) or y is None for y in x["values"]),
+            "provide one chart label per point and use numbers or explicit nulls for stored gaps",
         )
         sh = calculation.one((s for s in book["sheets"] if s.get("name") == x["sheet"]), "chart sheet")
         t = read.find_table(book, x["source_sheet"], x["source_table"])

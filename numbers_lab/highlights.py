@@ -74,6 +74,11 @@ def precise(n):
 
 def winner(rules, item):
     k, v = item["kind"], item["value"]
+    if k == "rich_text" and item.get("formula", {}).get("canonical") is True and isinstance(v, str):
+        # A saved formula can reference a rich string. Only the plain characters participate.
+        k = "text"
+    if k == "text" and v == "" and item.get("cached"):
+        return NOMATCH
     if rules[0]["when"] == "text_is":
         require(k == "text" and v.isascii() and v.isprintable(), "choose plain ASCII text values")
         return next((i for i, r in enumerate(rules) if v.lower() == r["value"].lower()), NOMATCH)
@@ -273,7 +278,7 @@ def proto(kind, body, extra=None):
     return r
 
 
-def install(tx, t, model, groups, values):
+def install(tx, t, model, groups, values, programs):
     """Encode the compatibility and modern predicates, style links and formula owner."""
     from . import calculation
     from .cells import literal
@@ -291,9 +296,12 @@ def install(tx, t, model, groups, values):
         positions = rectangle(name, (t.rows, t.cols))
         require(not flags.keys() & set(positions), "use ordered rules instead of overlapping ranges")
         for i, j in positions:
-            require(t.hr <= i < t.rows - t.fr and j >= t.hc, "highlight literal body cells")
-            typ, x = literal(values[i][j])
-            cache = winner(ordered, dict(kind={2: "number", 3: "text"}.get(typ), value=x))
+            require(t.hr <= i < t.rows - t.fr and j >= t.hc, "highlight body cells only")
+            is_formula = (i, j) in programs
+            typ, x = literal(values[i][j], formula_result=is_formula)
+            # Only the provisional style is selected here. The TSCE owner below depends on
+            # the cell itself, so Numbers reevaluates its predicate after every recalculation.
+            cache = winner(ordered, dict(kind={2: "number", 3: "text"}.get(typ), value=x, cached=is_formula))
             flags[i, j] = (index, cache)
         pairs = []
         for item in ordered:

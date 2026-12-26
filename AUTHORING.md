@@ -70,9 +70,18 @@ Allow no more than 524,288 positions across all tables, including blanks. Width 
 | `{"date":"2024-02-29"}` | Gregorian calendar date |
 | `{"date":"2024-02-29T16:45:30"}` | Local wall-clock time. No zone offset. Supported years 1583–9999 |
 | `{"duration":5400}` | 90 minutes, stored in seconds to whole milliseconds |
-| `{"formula":"=B2*2","expected":4.8}` | Native formula with a nonblank typed scalar prediction |
+| `{"formula":"=B2*2","expected":4.8}` | Native formula with an explicit numeric prediction |
+| `{"formula":"=IF(ISBLANK(B2),\"\",B2*2)","expected":""}` | Empty text predicted for a formula while B2 is blank |
 
 Text is literal, including a leading `=`. A formula is always an object with exactly `formula` and `expected`. Strings may contain line breaks inside body cells. Use null for an empty cell. The reader exposes numbers as decimal strings with an explicit kind to avoid losing precision. Supply a number or an exact-number object when asserting numeric equality.
+
+### Calculated empty text
+
+Use `""` as the explicit `expected` value when an expression returns a zero-length string. This is a typed result with a formula. Use `null` for a physically empty input. A missing result forecast, `"expected":null`, an untyped error and a standalone empty text literal are rejected. To test a saved formula error use `kind: "error"` and the specific error in an assertion. Never use an empty forecast to hide an error.
+
+Write the empty branch explicitly. Apple documents how omitted branches behave in [IF](https://support.apple.com/guide/functions/if-ffa5834118/web). If an unrecorded amount must stay distinct from zero, use [ISBLANK](https://support.apple.com/guide/functions/isblank-ffa57eb830/web) on the original input. Check the downstream formula separately. Use automatic formatting for a result that switches between text and numbers. [Signals](examples/Signals.json) gives a complete example.
+
+In the [Numbers 16.0 trial](TESTED.md#formula-results-and-highlighting), `ISBLANK` returned false on a formula returning `""`, and `LEN` returned 0. For a range containing a physical blank, a numeric zero and that empty text, both [COUNTBLANK](https://support.apple.com/guide/functions/countblank-ffa5a1ef74/web) and [COUNTA](https://support.apple.com/guide/functions/counta-ffa5b36220/web) returned 2. Avoid treating those counts as complementary. For missing data, count explicit statuses or check the input cells themselves.
 
 ## Choosing and compiling formulas
 
@@ -134,10 +143,12 @@ Styles accept flat colors, `bold`, `italic`, `underline`, `strike`, point `size`
 | Control or operation | Plan and limitations |
 |---|---|
 | Interactive input | `"controls":{"B2":"checkbox","B3":"rating"}`. Checkbox uses Boolean and rating uses a whole number from 0 through 5. Slider and stepper require aligned numeric increments. Popup uses a list of unique plain text choices containing the current value. See [CellControls.json](examples/CellControls.json) |
-| Conditional highlighting | Map a body range to 1–10 ordered rules. Require `when`, `value`, `fill` and `color`. Numeric tests use `eq ne lt le gt ge`. Use `text_is` for plain ASCII. `gt`, `lt` and `text_is` were observed live. Use literal cells and verify the winning rule after changing an input |
+| Conditional highlighting | Map a body range to 1–10 ordered rules. Require `when`, `value`, `fill` and `color`. Numeric tests use `eq ne lt le gt ge`. Use `text_is` for plain ASCII. Use ordinary body literals or typed formula results. Keep rules separate from controls, custom formats and merged cells. Check the winning rule after changing an input |
 | Merges | `"merges":["B2:C2"]`. Body only. Keep plain text or blank at the top left. Other positions must be empty, free of styles and unreferenced |
 | Manual hiding | `"hidden_rows":[3],"hidden_columns":["C"]`. Only body positions, with visible content left over |
 | Quick Filter | `"quick_filter":{"column":"B","hide":[6,7]}`. One header row. The entire column body must contain simple integer or text literals. Hide 1–32 distinct existing values and leave visible rows. See [Visibility.json](examples/Visibility.json) |
+
+A rule list is evaluated in order. The first match wins. The reader reports one-based `applied_rule`, `null` for no match, and `cache_consistent` for a recognized comparison. The selected style before opening is provisional. Change a precedent in Numbers to verify that the style updates. A table with known formula rules permits a guarded `set` on an unhighlighted ordinary input. Change rule definitions, highlighted cells and formulas on that table in the app.
 
 ## Charts, shapes and pictures
 
@@ -147,7 +158,9 @@ The local chart controls support [26 types](examples/charts/Atlas.json). Run `do
 {"type":"bar","source_sheet":"Summary","table":"Vendor cash","box":[50,470,510,220]}
 ```
 
-Use the full table, one header row, no footer, 2–20 body rows, distinct series titles and numeric points without gaps. Use one text header column for categories and up to six numeric series. Pie, donut and 3D pie require one nonnegative nonempty series and a square box. Mixed and two-axis charts take two series. Radar needs at least three categories. Scatter and bubble charts have zero header columns and take X and Y, plus a size column for bubbles or another Y for interactive scatter. Check the chart labels, data source and scale in the native app. A source change can leave old points on disk until the next native save. [Linked.json](examples/charts/Linked.json) includes a smaller working set.
+Use the full table, one header row, no footer, 2–366 body rows, distinct series titles and numeric points without gaps. Use one text header column for categories and up to six numeric series. Pie, donut and 3D pie require one nonnegative nonempty series and a square box. Mixed and two-axis charts take two series. Radar needs at least three categories. Scatter and bubble charts have zero header columns and take X and Y, plus a size column for bubbles or another Y for interactive scatter. Check the chart labels, data source and scale in the native app. A source change can leave old points on disk until the next native save. [Linked.json](examples/charts/Linked.json) includes a smaller working set.
+
+For a long series check the first and final plotted points, including after a change and reopen. Dense charts may show only some axis labels. `check FILE --spec PLAN --strict` compares the point grid, all labels and the series, category and title programs. Numeric series accept zero but reject blank, empty-text and error results. Use a separate complete summary table for charting when a source has unknown readings. Larger input tables can still be used for other calculations. See the [linked example](V1.1.md#check-both-ends-of-a-chart).
 
 Each sheet accepts up to eight charts and 32 `objects`. Use `box: [left, top, width, height]` in points. Shapes support `text`, `rectangle`, `rounded` or `ellipse` with optional flat fill, a plain single paragraph and text color, size, emphasis and alignment. Use `alt`, `locked` or a simple HTTPS `link` as needed. Creating a link never visits it. The writer accepts simple hostnames and paths without query strings, credentials or fragments.
 

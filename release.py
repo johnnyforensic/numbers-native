@@ -20,7 +20,7 @@ from numbers_lab.util import dump, require
 ROOT = Path(__file__).resolve().parent
 BASE = "numbers-native-" + __version__
 REFERENCE = "SHA256SUMS"
-ROOT_FILES = """README.md AUTHORING.md CREDITS.md FEATURES.md FORMAT.md NATIVE.md REPORT.md VERIFY.md Guide.html
+ROOT_FILES = """README.md AUTHORING.md CREDITS.md FEATURES.md FORMAT.md NATIVE.md REPORT.md VERIFY.md V1.1.md Guide.html
 .gitignore LICENSE NOTICE.md TESTED.md docs/images/production-costs.png
 build_reference.py install.py release.py verify_skill.py licenses/numbers-parser.rst
 skill/numbers-native/SKILL.md skill/numbers-native/agents/openai.yaml""".split()
@@ -31,11 +31,11 @@ snapshot styles tiles trace util visibility wire workflow""".split()
 DATA = "concepts.json guide.json help.json pdf.swift trials.json".split()
 PLANS = """AdvancedCheck AdvancedEdited AfterEdit AfterReopen Annotations Bands CellControls Composed
 ComposedEdited Controls Custom Errors FormulaCheck FormulaEdited Moves RenderCosts Rules Spans SpansEdited
-Timber Types Visibility canvas/Objects charts/Atlas charts/Linked""".split()
-ASSERTIONS = """expect/Base expect/CSV expect/Excel expect/PendingPivot expect/Print expect/Refreshed expect/Reopened
+Timber Types Visibility Signals SignalsAfter canvas/Objects charts/Atlas charts/Linked""".split()
+ASSERTIONS = """expect/Signals expect/SignalsAfter expect/SignalsPrint expect/Base expect/CSV expect/Excel expect/PendingPivot expect/Print expect/Refreshed expect/Reopened
 pivots/Records pivots/Runs pivots/Shifts pivots/ShiftTotals pivots/VendorTotals pivots/VendorPending pivots/VendorUpdated pivots/Units pivots/Value pivots/PendingValue pivots/UpdatedValue""".split()
 TESTS = """__init__ test_canvas test_charts test_comments test_formulas test_motion test_native test_pivots test_pivot_create
-test_reference test_refresh test_release test_setup test_tiles test_trace test_visibility test_wire test_workbooks""".split()
+test_reference test_refresh test_release test_setup test_tiles test_trace test_visibility test_wire test_workbooks test_results test_series""".split()
 
 
 def names():
@@ -46,6 +46,7 @@ def names():
         *("tests/" + n + ".py" for n in TESTS),
         *("examples/" + n + ".json" for n in PLANS + ASSERTIONS),
         "examples/canvas/Pattern.png",
+        "examples/series.py",
         "examples/long_table.py",
         "examples/chain.py",
     ]
@@ -110,7 +111,7 @@ def archive(items):
     stream = io.BytesIO()
     with zipfile.ZipFile(stream, "w") as bundle:
         for name, content in sorted({**items, REFERENCE: manifest(items)}.items()):
-            info = zipfile.ZipInfo(BASE + "/" + name, date_time=(2026, 12, 25, 0, 0, 0))
+            info = zipfile.ZipInfo(BASE + "/" + name, date_time=(2026, 12, 26, 0, 0, 0))
             info.create_system = 3
             info.external_attr = 0o100600 << 16
             bundle.writestr(info, content, compress_type=zipfile.ZIP_DEFLATED, compresslevel=9)

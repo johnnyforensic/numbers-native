@@ -166,7 +166,7 @@ def parser():
     a.add_argument("--smaller", action="store_true", help="Publish only on a byte saving")
     a = action(
         "proof",
-        "Check an exported Numbers PDF and optionally render every page with PDFKit.",
+        "Check the PDF exported from a copy saved in Numbers. Use stage first. Optionally render with PDFKit.",
         "source",
         "pdf",
     )

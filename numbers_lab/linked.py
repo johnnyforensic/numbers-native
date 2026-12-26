@@ -21,6 +21,8 @@ DIR = Path(__file__).resolve().parents[1] / "private" / "charts"
 CODES = {kind: code for code, kind in charts.TYPES.items() if code in (*range(1, 26), 27)}
 XY = {"scatter": 2, "bubble": 3, "interactive scatter": 3, "interactive bubble": 3}
 ONE = {"pie", "donut", "3D pie"}
+# One full leap year of observations. Larger series require a separate native trial.
+MAX_POINTS = 366
 KEYS = {"type", "table", "source_sheet", "box"}
 
 
@@ -47,7 +49,12 @@ def config(spec, sheet, contexts):
         "chart needs one header row, no footer and the matching category column",
     )
     cols = list(range(t.hc, t.cols))
-    require(1 <= len(cols) <= 6 and 3 <= t.rows <= 21, "use 2–20 points and at most 6 numeric columns")
+    require(1 <= len(cols) <= 6, "use 1–6 numeric columns in a linked chart")
+    points = t.rows - t.hr
+    require(
+        2 <= points <= MAX_POINTS,
+        f"chart source {t.name} has {points} body rows. Use 2–{MAX_POINTS} without gaps. No rows are truncated",
+    )
     if kind in XY:
         require(
             t.cols == XY[kind], "use X and Y, plus a second Y for interactive scatter or Size for bubbles"
@@ -65,6 +72,7 @@ def config(spec, sheet, contexts):
 
 
 def data(t, kind, cols, rows):
+    require(len(rows) == t.rows and all(len(r) == t.cols for r in rows), "incomplete chart source grid")
     labels = [string(rows[0][i], limit=60) for i in cols]
     categories = (
         [string(r[0], limit=60) for r in rows[1:]]
@@ -163,9 +171,14 @@ def dependencies(tx, donor, t, cols, owner, chart, identity, by_row=False):
         .replace(5, [special[8].get(2)] * 3 + [special[35].get(2)])
     )
     final = ref(255) + f(2, 0) + f(6, links)
+    # Category edges (and pie series) cross a dependency bucket each 128 points.
+    # Use the engine's 32-column by 128-row tiles, including the special (255, 0) node.
+    # The bucket directory is row-major. Column-first order made Numbers duplicate
+    # the chart sentinel on the first save of a 366-point series.
+    groups = ca.bucketed([*nodes, final])
     buckets = [
-        tx.insert(4009, M(ref(internal) + f(2, start) + f(3, 0)).replace(4, rows), anchor)
-        for start, rows in ((0, nodes), (224, [final]))
+        tx.insert(4009, M(ref(internal) + f(2, col) + f(3, row)).replace(4, items), anchor)
+        for (col, row), items in sorted(groups.items(), key=lambda item: item[0][::-1])
     ]
     ranges = []
     for kind, extent in ((4, 1000000), (11, 1000)):
@@ -293,7 +306,8 @@ def verify(sheet, source, contexts, plan):
             "source chart spec",
         )
         values = [
-            [v["expected"] if type(v) is dict and "formula" in v else v for v in r] for r in table["rows"]
+            [cells.prediction(v) if type(v) is dict and "formula" in v else v for v in r]
+            for r in table["rows"]
         ]
         labels, categories, grid = data(t, kind, cols, values)
         require(
@@ -309,6 +323,11 @@ def verify(sheet, source, contexts, plan):
             else [
                 {"table_uids": [t.uid], "table": t.name, "whole_column": fm.address(0, j)[:-1]} for j in cols
             ]
+        )
+        expected = mediator(t, cols, "", kind in ONE).sub(3)
+        require(
+            actual.get("source_program_sha256") == charts.source_digest(expected),
+            "chart series, category or title program differs from the declared source",
         )
         require(actual["data_sources"] == targets, "chart source programs differ from the declared table")
         require(

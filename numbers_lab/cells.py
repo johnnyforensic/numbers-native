@@ -237,7 +237,8 @@ class Pool:
         self.tx.update(self.oid, self.m.put(2, self.next).replace(3, rows), refs=refs)
 
 
-def literal(value):
+def literal(value, *, formula_result=False):
+    """An explicit zero-length formula string is a value. A missing prediction is never inferred."""
     if value is None:
         return 0, None
     if type(value) is bool:
@@ -246,7 +247,7 @@ def literal(value):
         raw = num_bytes(value)
         return 2, decimal_value(raw)
     if isinstance(value, str):
-        return 3, string(value, multiline=True, limit=32000)
+        return 3, string(value, multiline=True, limit=32000, allow_empty=formula_result)
     fields(value, {"date", "duration", "number"})
     require(len(value) == 1, "one value type per cell")
     if "date" in value:
@@ -261,8 +262,17 @@ def literal(value):
     return 2, decimal_value(num_bytes(v))
 
 
+def prediction(spec):
+    """Require an explicit typed forecast, preserving the distinction between empty text and null."""
+    fields(spec, {"formula", "expected"}, {"formula", "expected"})
+    v = spec["expected"]
+    require(v is not None, 'supply an explicit expected result. Use "" for computed empty text, never null')
+    literal(v, formula_result=True)
+    return v
+
+
 def encode_cell(value, strings, formats, format_spec=None, *, formula_key=None, style=None, control=None):
-    typ, x = literal(value)
+    typ, x = literal(value, formula_result=bool(formula_key))
     bits = {}
     header = bytearray(8)
     header[0] = 5
@@ -361,7 +371,7 @@ def write_grid(tx, mid, model, t, grid, programs, spec):
     if "highlights" in spec:
         from .highlights import install
 
-        highlights = install(tx, t, model, spec["highlights"], spec["rows"])
+        highlights = install(tx, t, model, spec["highlights"], grid, programs)
     groups = {0: []}
     row_counts = Counter()
     col_counts = Counter()
@@ -401,8 +411,8 @@ def write_grid(tx, mid, model, t, grid, programs, spec):
                 raw = fmt.pack_cell(h, bits)
             if p in highlights:
                 require(
-                    raw and p not in interactions and not key and not custom,
-                    "choose ordinary literal cells for highlighting",
+                    raw and p not in interactions and not custom,
+                    "highlight only ordinary cells without custom formats or controls",
                 )
                 bits = fmt.unpack(raw)
                 fmt.put_slot(bits, 7, highlights[p][0])

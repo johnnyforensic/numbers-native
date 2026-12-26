@@ -10,6 +10,14 @@ The CLI works on files. It never controls Numbers, signs in, requests an agent c
 4. Check the window URL, sheet, table and cell or object before each change. If controls are inaccessible, inspect the screen at readable size or pause. Enter a value into a verified editor, check the displayed text, then commit. Avoid clipboard paste. Cancel unintended edits in the test copy. Keep other windows, settings, privacy prompts and unsaved user work untouched.
 5. Look for recovery, missing font, formula, reference and collaboration warnings. If the app repairs anything, retain both versions and treat the trial as failed. A thumbnail or successful open proves little. Inspect native controls and make a reversible edit on a disposable copy.
 
+## Save and verify a working copy
+
+`stage` creates a byte-checked baseline and a separate editable file. Open only the reported `Work.numbers`. Verify the formulas with a real input change on a test copy, refresh pivots when present, then save, close and reopen. Preserve the intended data on the copy used for the final export. Export the PDF from that saved copy. The [Signals exercise](V1.1.md#save-and-check-a-pdf) includes complete commands.
+
+`proof` rejects pending calculations, empty pivots and workbooks without native save previews on the tested build. A direct write intentionally removes stale previews. Run `check` and look for `proof_requires_native_save`. A value of `true` means another native save is required even if a table has no formulas. The check recognizes a preview header and calculation flags. Only a witnessed edit can establish that recalculation works. The proof command also rejects files that change as it inspects them. Opening a workbook without saving can leave the original archive unchanged. If Save is unavailable, make a controlled change in the test copy, save, restore its original value, save again and recheck the restored results. Do not inject a thumbnail or clear recalculation flags. An available preview only indicates that a file can proceed to the PDF checks. It cannot establish who saved it or whether a formula, chart or pivot is current.
+
+The PDF inspector accepts unrotated pages with matching crop and media boxes up to 10,000 points per side. A yearly table exported on one tall page can exceed 8,000 points. Start with `--scale 1` for long sheets. Rendering is limited to 32 million pixels per page. Omit `--render` for a text and geometry check, then inspect the PDF visually in a local viewer.
+
 ## Ledger acceptance test
 
 The [example plan](examples/RenderCosts.json) and predictions are included. The original development workbook is private. Prepare the [local controls](VERIFY.md#ten-local-table-controls) before creating a new copy. To build the ledger from source, first run `create examples/RenderCosts.json NEW.numbers` and `check NEW.numbers --spec examples/RenderCosts.json --strict`. In a new staged copy, inspect each sheet, then complete these steps.

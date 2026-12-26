@@ -1,0 +1,138 @@
+{
+  "no_errors": true,
+  "pending_recalculation": false,
+  "cells": [
+    {
+      "sheet": "Signals",
+      "table": "Readings",
+      "cell": "B2",
+      "kind": "number",
+      "value": 8,
+      "formula": false
+    },
+    {
+      "sheet": "Signals",
+      "table": "Readings",
+      "cell": "B3",
+      "kind": "number",
+      "value": 0,
+      "formula": false
+    },
+    {
+      "sheet": "Signals",
+      "table": "Readings",
+      "cell": "B4",
+      "kind": "blank",
+      "value": null,
+      "formula": false
+    },
+    {
+      "sheet": "Signals",
+      "table": "Readings",
+      "cell": "C2",
+      "kind": "number",
+      "value": 16,
+      "formula": true,
+      "applied_rule": 1
+    },
+    {
+      "sheet": "Signals",
+      "table": "Readings",
+      "cell": "D2",
+      "kind": "text",
+      "value": "Ready",
+      "formula": true,
+      "applied_rule": 1
+    },
+    {
+      "sheet": "Signals",
+      "table": "Readings",
+      "cell": "E2",
+      "kind": "number",
+      "value": 16,
+      "formula": true,
+      "applied_rule": 1
+    },
+    {
+      "sheet": "Signals",
+      "table": "Readings",
+      "cell": "C3",
+      "kind": "number",
+      "value": 0,
+      "formula": true,
+      "applied_rule": 2
+    },
+    {
+      "sheet": "Signals",
+      "table": "Readings",
+      "cell": "D3",
+      "kind": "text",
+      "value": "Review",
+      "formula": true,
+      "applied_rule": 2
+    },
+    {
+      "sheet": "Signals",
+      "table": "Readings",
+      "cell": "E3",
+      "kind": "text",
+      "value": "",
+      "formula": true,
+      "applied_rule": null
+    },
+    {
+      "sheet": "Signals",
+      "table": "Readings",
+      "cell": "C4",
+      "kind": "text",
+      "value": "",
+      "formula": true,
+      "applied_rule": null
+    },
+    {
+      "sheet": "Signals",
+      "table": "Readings",
+      "cell": "D4",
+      "kind": "text",
+      "value": "",
+      "formula": true,
+      "applied_rule": null
+    },
+    {
+      "sheet": "Signals",
+      "table": "Readings",
+      "cell": "E4",
+      "kind": "text",
+      "value": "",
+      "formula": true,
+      "applied_rule": null
+    },
+    {
+      "sheet": "Signals",
+      "table": "Readings",
+      "cell": "C5",
+      "kind": "number",
+      "value": 14,
+      "formula": true,
+      "applied_rule": 1
+    },
+    {
+      "sheet": "Signals",
+      "table": "Readings",
+      "cell": "D5",
+      "kind": "text",
+      "value": "Ready",
+      "formula": true,
+      "applied_rule": 1
+    },
+    {
+      "sheet": "Signals",
+      "table": "Readings",
+      "cell": "E5",
+      "kind": "number",
+      "value": 14,
+      "formula": true,
+      "applied_rule": 1
+    }
+  ]
+}

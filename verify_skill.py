@@ -16,6 +16,7 @@ from argparse import ArgumentParser
 from hashlib import sha256
 from pathlib import Path
 
+from numbers_lab import __version__
 from numbers_lab.archive import write_new
 from install import install
 from numbers_lab.util import dump, require
@@ -71,7 +72,7 @@ def verify():
             return value["result"]
 
     try:
-        rpc(1, "initialize", {"clientInfo": {"name": "numbers_local_check", "version": "1.0"}})
+        rpc(1, "initialize", {"clientInfo": {"name": "numbers_local_check", "version": __version__}})
         send({"method": "initialized", "params": {}})
         result = rpc(2, "skills/list", dict(cwds=list(map(str, dirs.values())), forceReload=True))
         discovery = {}

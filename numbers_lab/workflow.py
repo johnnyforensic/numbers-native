@@ -122,6 +122,12 @@ def stage(source, folder):
         baseline=str(baseline.absolute()),
         work=str(work.absolute()),
         structural=report,
+        proof_steps=[
+            "Open only Work.numbers in Numbers. Verify calculations and refresh pivots separately.",
+            "Save the working copy in Numbers, reopen it and export the PDF from that copy.",
+            "Run audit on the source and stage folder, then check Work.numbers --settled.",
+            "Run proof on the saved Work.numbers and its PDF with --expect.",
+        ],
         open_in_numbers_only=str(work.absolute()),
     )
 

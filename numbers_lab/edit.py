@@ -21,10 +21,8 @@ from .wire import ref
 
 def split(v):
     if isinstance(v, dict) and "formula" in v:
-        fields(v, {"formula", "expected"}, {"formula", "expected"})
-        require(v["expected"] is not None, "formula requires an expected scalar")
-        cells.literal(v["expected"])
-        return string(v["formula"], limit=1500), v["expected"]
+        prediction = cells.prediction(v)
+        return string(v["formula"], limit=1500), prediction
     cells.literal(v)
     return None, v
 
@@ -46,7 +44,7 @@ def matches(cell, value, ctx, cs, pos):
         )
 
 
-def ordinary(tx, t, *, allow_long=False):
+def ordinary(tx, t, *, allow_long=False, allow_rule_inputs=False):
     m = tx.body(t["model_id"], 6001)
     require(
         not t["locked"]
@@ -83,7 +81,17 @@ def ordinary(tx, t, *, allow_long=False):
             not filters.get(1) and not filters.get(2) and not filters.all(3) and not filters.all(7),
             "filter rule present. Use the app",
         )
-    require(not t["highlight_specs"], "conditional highlighting rules require app editing")
+    if t["highlight_specs"]:
+        # A literal input can change without replacing any conditional owner or predicate.
+        # Rebuilding a formula graph or touching the styled cells themselves remains out of scope.
+        ruled = [c for c in t["cells"] if "highlight_rule_id" in c]
+        require(
+            allow_rule_inputs
+            and len({c["highlight_rule_id"] for c in ruled}) == t["highlight_specs"]
+            and all(c.get("highlighting", {}).get("cache_consistent") is True for c in ruled)
+            and any("formula" in c for c in ruled),
+            "use Numbers to edit a table with unknown, stale or non-formula highlighting",
+        )
     if allow_long and t["rows"] > tiles.STRIDE:
         require(
             t["rows"] <= grid.LIMIT[0]
@@ -170,7 +178,7 @@ class Editor:
         self.tx = tx
         self.ctx = t
         self.table = table
-        self.model = ordinary(tx, table, allow_long=True)
+        self.model = ordinary(tx, table, allow_long=True, allow_rule_inputs=True)
         self.store = self.model.sub(4)
         self.large = t.rows > tiles.STRIDE
         self.tid = tiles.directory(tx, table["model_id"])[0] if self.large else self.store.sub(3, 1).rid(2)
@@ -236,10 +244,15 @@ class Editor:
             and not set(bits) - {0, 1, 2, 3, 5, 6, 9, 12, 13, 14, 15, 16, 17, 18, 19},
             "unsupported type, control, formula error or cell extension",
         )
+        if self.table["highlight_specs"]:
+            require(
+                "set" in op and "style" not in op and "format" not in op and 9 not in bits and tree is None,
+                "edit only a plain literal input on a table with formula highlighting",
+            )
         typ = h[1]
         if "set" in op or "format" in op:
             expression, value = split(op.get("set", op["expect"]))
-            new, x = cells.literal(value)
+            new, x = cells.literal(value, formula_result=expression is not None)
             if "set" in op:
                 self.drop(bits, 9)
                 if expression:
@@ -268,7 +281,13 @@ class Editor:
                         require(op["format"] is not None and new != 6, "choose a compatible explicit type")
                         for n in fmt.BIT_NAMES:
                             self.drop(bits, n)
-                    fresh = cells.encode_cell(value, self.pool(4), self.pool(22), op.get("format"))
+                    fresh = cells.encode_cell(
+                        value,
+                        self.pool(4),
+                        self.pool(22),
+                        op.get("format"),
+                        formula_key=fmt.get_slot(bits, 9) if expression else None,
+                    )
                     h[1] = fresh[1]
                     h[6:8] = fresh[6:8]
                     bits.update(fmt.unpack(fresh))
@@ -455,7 +474,8 @@ def patch(source, plan, dest):
                 if "format" in x:
                     _, v = split(x.get("set", x["expect"]))
                     require(
-                        item.get("data_format") == fmt.decode(fmt.encode(x["format"], cells.literal(v)[1])),
+                        item.get("data_format")
+                        == fmt.decode(fmt.encode(x["format"], cells.literal(v, formula_result="formula" in item)[1])),
                         "format mismatch",
                     )
 

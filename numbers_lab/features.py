@@ -160,7 +160,7 @@ GROUPS = [
         "Typed cell content",
         "DDDVV",
         "022 023 029 040",
-        "Text, exact decimals, Boolean, local dates and times, durations, blanks and zero. Body literals on eligible grids can be patched.",
+        "Text, exact decimals, Boolean, local dates and times, durations, blanks, zero and calculated empty text. Body literals on eligible grids can be patched.",
     ),
     (
         "41",
@@ -217,7 +217,7 @@ GROUPS = [
         "Conditional highlighting",
         "PDXUV",
         "043 044",
-        "Ordered numeric comparisons and ASCII text equality on literals. Greater than, less than and text equality checked live.",
+        "Ordered numeric comparisons and ASCII text equality on body literals and formula results. Signals verified changes in both directions after saving and reopening. Change rules in Numbers.",
     ),
     (
         "53",
@@ -287,7 +287,7 @@ GROUPS = [
         "Data-linked charts",
         "PDPVV",
         "012 013 014 019 020 072 073 074 096 097 098 099 100 111",
-        "Create charts from an entire ordinary table, including formula results and other sheets. Source edits require native refresh checks. Inspect link identities and stored points separately.",
+        "Use 2–366 complete numeric rows. The 2D line chart passed live endpoint edits at 21, 70 and 366 rows. Other long series have file checks only. Dense labels may be omitted visually.",
     ),
     (
         "70-71",

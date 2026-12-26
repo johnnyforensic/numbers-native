@@ -17,6 +17,15 @@ class SourceRelease(TestCase):
         self.assertIn("examples/pivots/Records.json", files)
         self.assertIn("numbers_lab/trials.json", files)
         self.assertTrue({"LICENSE", "NOTICE.md", "TESTED.md"} <= set(files))
+        self.assertTrue({
+            "V1.1.md",
+            "examples/Signals.json",
+            "examples/SignalsAfter.json",
+            "examples/expect/Signals.json",
+            "examples/expect/SignalsAfter.json",
+            "examples/expect/SignalsPrint.json",
+            "examples/series.py",
+        } <= set(files))
         self.assertEqual(
             {n for n in files if n.endswith(".png")},
             {"examples/canvas/Pattern.png", "docs/images/production-costs.png"},

@@ -264,11 +264,7 @@ def plan_tables(plan, d):
         for i, row in enumerate(grid_values):
             for j, v in enumerate(row):
                 if isinstance(v, dict) and "formula" in v:
-                    fields(v, {"formula", "expected"}, {"formula", "expected"})
-                    require(
-                        v["expected"] is not None,
-                        "supply an independent predicted result, then check the live app",
-                    )
+                    forecast = cells.prediction(v)
                     require(i >= t.hr and j >= t.hc, "header formulas are read only")
                     node = parse(v["formula"], t, contexts)
                     require(
@@ -276,8 +272,9 @@ def plan_tables(plan, d):
                     )
                     formulas.dependencies(node, t)
                     trees[t.uid, (i, j)] = programs[t.uid][i, j] = node
-                    v = row[j] = v["expected"]
-                cells.literal(v)
+                    row[j] = forecast
+                else:
+                    cells.literal(v)
         grids[t.uid] = grid_values
     formulas.validate_graph(trees)
     return contexts, specs, grids, models, spots, programs, roots

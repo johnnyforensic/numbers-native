@@ -2,11 +2,20 @@
 
 **Create, inspect and edit real Apple Numbers spreadsheets on a Mac, from a terminal or with an AI agent.**
 
-Numbers Native 1.0 writes editable `.numbers` files directly. You can put multiple tables on a sheet, link formulas across sheets, format inputs and trace which totals depend on a cell. Numbers handles live calculation, rendering and pivot refresh. The workflow stays local and requires no intermediate Excel file or external agent connection.
+Numbers Native 1.1 writes editable `.numbers` files directly. You can put multiple tables on a sheet, link formulas across sheets, format inputs and trace which totals depend on a cell. Numbers handles live calculation, rendering and pivot refresh. The workflow stays local and requires no intermediate Excel file or external agent connection.
 
 ![Production costs in Numbers. The summary separates $7.50 in cash, 18 plan credits and one unknown charge. The chart compares $4.00 for Render A with $3.50 for Render B.](docs/images/production-costs.png)
 
 *The Summary sheet from the [production costs example](examples/RenderCosts.json), rendered from a Numbers PDF export. The plan builds the ledger and summary. The [native walkthrough](NATIVE.md#ledger-acceptance-test) adds the chart, pivot and note, then verifies the totals after two edits.*
+
+## New in 1.1
+
+- **Highlight formula results.** Give a calculated total or status its own Numbers rules. Change the input and watch the style follow the result.
+- **Show a missing total as empty.** Predict an empty string explicitly. Keep an untouched cell blank and a known zero numeric.
+- **Chart up to 366 observations.** Use the whole table, including the final point. The writer rejects an oversized or incomplete series.
+- **Check a PDF against the saved copy.** Stage the workbook, save it in Numbers and export from that copy.
+
+Try the [one-table example and chart walkthrough](V1.1.md). The [test report](TESTED.md) separates file checks from live app trials.
 
 ## What can I do with it?
 
@@ -91,7 +100,7 @@ python3 install.py
 python3 install.py --check
 ```
 
-The installer adds `numbers-native` to `~/.codex/skills` and points it to this checkout. Keep the folder in place. Start a fresh session and try a request like this one.
+For a managed installation already pointing to this same checkout, inspect the changes and use `python3 install.py --update`, then `python3 install.py --check`. The installer adds `numbers-native` to `~/.codex/skills` and points it to this checkout. Keep the folder in place. Start a fresh session and try a request like this one.
 
 > Use $numbers-native to create a project budget in Numbers. Separate actual spending from unpriced items. Put the source and summary on different sheets, use editable formulas and test a changed amount on a copy.
 

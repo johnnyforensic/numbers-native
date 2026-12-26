@@ -318,7 +318,9 @@ def values_by_address(t):
 
 
 def match_value(cell, v):
-    typ, x = cells.literal(v)
+    if v == "" and "formula" not in cell:
+        return False
+    typ, x = cells.literal(v, formula_result="formula" in cell)
     kind = cell["kind"]
     if typ == 0:
         return kind == "blank"
@@ -419,7 +421,7 @@ def verify_plan(book, plan, *, strict=False):
                             "=" + node.display(ctx) == source_formula.get("expression"),
                             "changed formula " + label,
                         )
-                        v = v["expected"]
+                        v = cells.prediction(v)
                         programs += 1
                     else:
                         require("formula" not in item, "unexpected formula " + label)
@@ -510,9 +512,10 @@ def verify_table(sh, source, table, spec, ctx, items, strict):
         a = address(*key)
         current = items.get(a, {})
         v = spec["rows"][key[0]][key[1]]
-        if type(v) is dict and "formula" in v:
-            v = v["expected"]
-        num = cells.literal(v)[1]
+        is_formula = type(v) is dict and "formula" in v
+        if is_formula:
+            v = cells.prediction(v)
+        num = cells.literal(v, formula_result=is_formula)[1]
         expected = option if custom_formats.recognized(option) else fmt.decode(fmt.encode(option, num))
         verify(
             current.get("data_format") == expected
