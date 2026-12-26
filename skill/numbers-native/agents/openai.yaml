@@ -1,0 +1,6 @@
+interface:
+  display_name: "Native Numbers"
+  short_description: "Build, edit and verify Apple Numbers spreadsheets"
+  default_prompt: "Use $numbers-native to inspect or create an editable Apple Numbers workbook on this Mac, then test formulas and any pivot refresh on a local copy."
+policy:
+  allow_implicit_invocation: true

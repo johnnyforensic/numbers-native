@@ -1,0 +1,89 @@
+{
+  "sheets": [
+    {
+      "name": "Bands",
+      "tables": [
+        {
+          "name": "Bands",
+          "rows": [
+            [
+              "Item",
+              "Group",
+              "Quarter",
+              "Quarter"
+            ],
+            [
+              "Line",
+              "Class",
+              "Q1",
+              "Q2"
+            ],
+            [
+              "Clip",
+              "A",
+              1,
+              2
+            ],
+            [
+              "Still",
+              "A",
+              4,
+              5
+            ],
+            [
+              "Cost",
+              "Sum",
+              {
+                "formula": "=SUM(C3:C4)",
+                "expected": 5
+              },
+              {
+                "formula": "=SUM(D3:D4)",
+                "expected": 7
+              }
+            ],
+            [
+              "Tax",
+              "Rate",
+              {
+                "formula": "=C5*10%",
+                "expected": 0.5
+              },
+              {
+                "formula": "=D5*10%",
+                "expected": 0.7
+              }
+            ]
+          ],
+          "header_rows": 2,
+          "header_columns": 2,
+          "footer_rows": 2,
+          "freeze_rows": true,
+          "freeze_columns": true,
+          "row_height": 35
+        },
+        {
+          "name": "Plain",
+          "rows": [
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              4,
+              5,
+              {
+                "formula": "=SUM(A1:B2)",
+                "expected": 12
+              }
+            ]
+          ],
+          "header_rows": 0,
+          "header_columns": 0,
+          "show_title": false
+        }
+      ]
+    }
+  ]
+}

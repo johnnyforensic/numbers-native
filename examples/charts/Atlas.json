@@ -1,0 +1,638 @@
+{
+  "sheets": [
+    {
+      "name": "Intake",
+      "tab_color": "#04625C",
+      "tables": [
+        {
+          "name": "Orders",
+          "rows": [
+            [
+              "Month",
+              "Closed",
+              "Open"
+            ],
+            [
+              "May",
+              12,
+              9
+            ],
+            [
+              "June",
+              18,
+              12
+            ],
+            [
+              "July",
+              26,
+              15
+            ],
+            [
+              "August",
+              25,
+              12
+            ],
+            [
+              "September",
+              30,
+              17
+            ]
+          ],
+          "column_widths": [
+            120,
+            104,
+            104
+          ],
+          "row_height": 31,
+          "styles": {
+            "A1:C1": {
+              "fill": "#04625C",
+              "color": "#FFFFFF",
+              "bold": true,
+              "size": 12
+            }
+          }
+        }
+      ],
+      "charts": [
+        {
+          "type": "column",
+          "table": "Orders",
+          "source_sheet": "Intake",
+          "box": [
+            68,
+            285,
+            330,
+            210
+          ]
+        },
+        {
+          "type": "bar",
+          "table": "Orders",
+          "source_sheet": "Intake",
+          "box": [
+            500,
+            285,
+            330,
+            210
+          ]
+        },
+        {
+          "type": "line",
+          "table": "Orders",
+          "source_sheet": "Intake",
+          "box": [
+            68,
+            675,
+            330,
+            210
+          ]
+        },
+        {
+          "type": "area",
+          "table": "Orders",
+          "source_sheet": "Intake",
+          "box": [
+            500,
+            675,
+            330,
+            210
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Stacks",
+      "tab_color": "#394374",
+      "tables": [
+        {
+          "name": "Control",
+          "rows": [
+            [
+              "Measure",
+              "Units"
+            ],
+            [
+              "Current input",
+              {
+                "formula": "=Intake::Orders::B2+0",
+                "expected": 12
+              }
+            ]
+          ],
+          "column_widths": [
+            135,
+            102
+          ],
+          "styles": {
+            "A1:B1": {
+              "fill": "#394374",
+              "color": "#FFFFFF",
+              "bold": true,
+              "size": 12
+            }
+          }
+        }
+      ],
+      "charts": [
+        {
+          "type": "stacked column",
+          "table": "Orders",
+          "source_sheet": "Intake",
+          "box": [
+            68,
+            165,
+            330,
+            210
+          ]
+        },
+        {
+          "type": "stacked bar",
+          "table": "Orders",
+          "source_sheet": "Intake",
+          "box": [
+            500,
+            165,
+            330,
+            210
+          ]
+        },
+        {
+          "type": "stacked area",
+          "table": "Orders",
+          "source_sheet": "Intake",
+          "box": [
+            68,
+            555,
+            330,
+            210
+          ]
+        },
+        {
+          "type": "radar",
+          "table": "Orders",
+          "source_sheet": "Intake",
+          "box": [
+            500,
+            555,
+            330,
+            210
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Shares",
+      "tab_color": "#7F4718",
+      "tables": [
+        {
+          "name": "Margin",
+          "rows": [
+            [
+              "Month",
+              "Net"
+            ],
+            [
+              "May",
+              {
+                "formula": "=Intake::Orders::B2+4",
+                "expected": 16
+              }
+            ],
+            [
+              "June",
+              30
+            ],
+            [
+              "July",
+              20
+            ],
+            [
+              "August",
+              25
+            ],
+            [
+              "September",
+              27
+            ]
+          ],
+          "column_widths": [
+            120,
+            110
+          ],
+          "row_height": 29,
+          "styles": {
+            "A1:B1": {
+              "fill": "#7F4718",
+              "color": "#FFFFFF",
+              "bold": true,
+              "size": 12
+            }
+          }
+        }
+      ],
+      "charts": [
+        {
+          "type": "pie",
+          "table": "Margin",
+          "source_sheet": "Shares",
+          "box": [
+            68,
+            285,
+            260,
+            260
+          ]
+        },
+        {
+          "type": "donut",
+          "table": "Margin",
+          "source_sheet": "Shares",
+          "box": [
+            500,
+            285,
+            260,
+            260
+          ]
+        },
+        {
+          "type": "3D pie",
+          "table": "Margin",
+          "source_sheet": "Shares",
+          "box": [
+            68,
+            675,
+            260,
+            260
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Compare",
+      "tab_color": "#195478",
+      "tables": [
+        {
+          "name": "Points",
+          "header_columns": 0,
+          "rows": [
+            [
+              "Week",
+              "Hours"
+            ],
+            [
+              1,
+              8
+            ],
+            [
+              2,
+              {
+                "formula": "=Intake::Orders::B2+1",
+                "expected": 13
+              }
+            ],
+            [
+              3,
+              14
+            ],
+            [
+              4,
+              17
+            ]
+          ],
+          "styles": {
+            "A1:B1": {
+              "fill": "#195478",
+              "color": "#FFFFFF",
+              "bold": true,
+              "size": 12
+            }
+          }
+        },
+        {
+          "name": "Weight",
+          "header_columns": 0,
+          "rows": [
+            [
+              "Week",
+              "Hours",
+              "Score"
+            ],
+            [
+              1,
+              6,
+              5
+            ],
+            [
+              2,
+              {
+                "formula": "=Intake::Orders::B2+2",
+                "expected": 14
+              },
+              {
+                "formula": "=Intake::Orders::B2+3",
+                "expected": 15
+              }
+            ],
+            [
+              3,
+              9,
+              14
+            ],
+            [
+              4,
+              15,
+              18
+            ]
+          ],
+          "position": [
+            420,
+            0
+          ],
+          "styles": {
+            "A1:C1": {
+              "fill": "#195478",
+              "color": "#FFFFFF",
+              "bold": true,
+              "size": 12
+            }
+          }
+        }
+      ],
+      "charts": [
+        {
+          "type": "mixed",
+          "table": "Orders",
+          "source_sheet": "Intake",
+          "box": [
+            68,
+            285,
+            330,
+            210
+          ]
+        },
+        {
+          "type": "2-axis",
+          "table": "Orders",
+          "source_sheet": "Intake",
+          "box": [
+            500,
+            285,
+            330,
+            210
+          ]
+        },
+        {
+          "type": "scatter",
+          "table": "Points",
+          "source_sheet": "Compare",
+          "box": [
+            68,
+            675,
+            330,
+            210
+          ]
+        },
+        {
+          "type": "bubble",
+          "table": "Weight",
+          "source_sheet": "Compare",
+          "box": [
+            500,
+            675,
+            330,
+            210
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Volume",
+      "tab_color": "#584471",
+      "tables": [
+        {
+          "name": "Control",
+          "rows": [
+            [
+              "Measure",
+              "Units"
+            ],
+            [
+              "Current input",
+              {
+                "formula": "=Intake::Orders::B2+0",
+                "expected": 12
+              }
+            ]
+          ],
+          "column_widths": [
+            135,
+            102
+          ],
+          "styles": {
+            "A1:B1": {
+              "fill": "#584471",
+              "color": "#FFFFFF",
+              "bold": true,
+              "size": 12
+            }
+          }
+        }
+      ],
+      "charts": [
+        {
+          "type": "3D column",
+          "table": "Orders",
+          "source_sheet": "Intake",
+          "box": [
+            68,
+            165,
+            330,
+            210
+          ]
+        },
+        {
+          "type": "3D bar",
+          "table": "Orders",
+          "source_sheet": "Intake",
+          "box": [
+            500,
+            165,
+            330,
+            210
+          ]
+        },
+        {
+          "type": "3D area",
+          "table": "Orders",
+          "source_sheet": "Intake",
+          "box": [
+            68,
+            555,
+            330,
+            210
+          ]
+        },
+        {
+          "type": "3D line",
+          "table": "Orders",
+          "source_sheet": "Intake",
+          "box": [
+            500,
+            555,
+            330,
+            210
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Layers",
+      "tab_color": "#4C5E27",
+      "tables": [
+        {
+          "name": "Control",
+          "rows": [
+            [
+              "Measure",
+              "Units"
+            ],
+            [
+              "Current input",
+              {
+                "formula": "=Intake::Orders::B2+0",
+                "expected": 12
+              }
+            ]
+          ],
+          "column_widths": [
+            135,
+            102
+          ],
+          "styles": {
+            "A1:B1": {
+              "fill": "#4C5E27",
+              "color": "#FFFFFF",
+              "bold": true,
+              "size": 12
+            }
+          }
+        }
+      ],
+      "charts": [
+        {
+          "type": "3D stacked column",
+          "table": "Orders",
+          "source_sheet": "Intake",
+          "box": [
+            68,
+            165,
+            330,
+            210
+          ]
+        },
+        {
+          "type": "3D stacked bar",
+          "table": "Orders",
+          "source_sheet": "Intake",
+          "box": [
+            500,
+            165,
+            330,
+            210
+          ]
+        },
+        {
+          "type": "3D stacked area",
+          "table": "Orders",
+          "source_sheet": "Intake",
+          "box": [
+            68,
+            555,
+            330,
+            210
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Interactive",
+      "tab_color": "#83425C",
+      "tables": [
+        {
+          "name": "Control",
+          "rows": [
+            [
+              "Measure",
+              "Units"
+            ],
+            [
+              "Current input",
+              {
+                "formula": "=Intake::Orders::B2+0",
+                "expected": 12
+              }
+            ]
+          ],
+          "column_widths": [
+            135,
+            102
+          ],
+          "styles": {
+            "A1:B1": {
+              "fill": "#83425C",
+              "color": "#FFFFFF",
+              "bold": true,
+              "size": 12
+            }
+          }
+        }
+      ],
+      "charts": [
+        {
+          "type": "interactive bar",
+          "table": "Orders",
+          "source_sheet": "Intake",
+          "box": [
+            68,
+            165,
+            330,
+            210
+          ]
+        },
+        {
+          "type": "interactive column",
+          "table": "Orders",
+          "source_sheet": "Intake",
+          "box": [
+            500,
+            165,
+            330,
+            210
+          ]
+        },
+        {
+          "type": "interactive scatter",
+          "table": "Weight",
+          "source_sheet": "Compare",
+          "box": [
+            68,
+            555,
+            330,
+            210
+          ]
+        },
+        {
+          "type": "interactive bubble",
+          "table": "Weight",
+          "source_sheet": "Compare",
+          "box": [
+            500,
+            555,
+            330,
+            210
+          ]
+        }
+      ]
+    }
+  ]
+}

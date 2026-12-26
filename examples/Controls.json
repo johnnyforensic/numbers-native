@@ -1,0 +1,75 @@
+{
+  "sheets": [
+    {
+      "name": "Forms",
+      "tables": [
+        {
+          "name": "Options",
+          "rows": [
+            [
+              "Feature",
+              "Value",
+              "Response"
+            ],
+            [
+              "Checkbox",
+              true,
+              {
+                "formula": "=IF(B2,1,0)",
+                "expected": 1
+              }
+            ],
+            [
+              "Stars",
+              3,
+              {
+                "formula": "=B3*2",
+                "expected": 6
+              }
+            ],
+            [
+              "Slider",
+              40,
+              {
+                "formula": "=B4+2",
+                "expected": 42
+              }
+            ],
+            [
+              "Stepper",
+              5,
+              {
+                "formula": "=B5+1",
+                "expected": 6
+              }
+            ],
+            [
+              "Menu",
+              "Silver",
+              {
+                "formula": "=LEN(B6)",
+                "expected": 6
+              }
+            ],
+            [
+              "Text",
+              "Editorial",
+              null
+            ],
+            [
+              "Web",
+              "https://example.org/",
+              null
+            ]
+          ],
+          "row_height": 39,
+          "column_widths": [
+            125,
+            230,
+            140
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1386 @@
+{
+  "sheets": [
+    {
+      "name": "Source",
+      "tables": [
+        {
+          "name": "Data",
+          "rows": [
+            [
+              "Code",
+              "Key",
+              "Units",
+              "Word",
+              "Day",
+              "Time",
+              "X",
+              "Y",
+              "Payment",
+              "Period",
+              "Flag",
+              "Amount"
+            ],
+            [
+              "A",
+              2,
+              1,
+              "ALPHA",
+              {
+                "date": "2024-02-29"
+              },
+              {
+                "date": "2024-02-29T13:04:05"
+              },
+              1,
+              3,
+              -100,
+              {
+                "date": "2021-01-01"
+              },
+              true,
+              5.5
+            ],
+            [
+              "B",
+              4,
+              2,
+              "beta",
+              {
+                "date": "2024-03-04"
+              },
+              null,
+              2,
+              5,
+              110,
+              {
+                "date": "2022-01-01"
+              },
+              false,
+              null
+            ],
+            [
+              "A",
+              6,
+              3,
+              null,
+              null,
+              null,
+              3,
+              7,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "C",
+              8,
+              4,
+              null,
+              null,
+              null,
+              4,
+              9,
+              null,
+              null,
+              null,
+              null
+            ]
+          ],
+          "row_height": 32,
+          "column_widths": [
+            68,
+            70,
+            72,
+            83,
+            123,
+            170,
+            48,
+            48,
+            100,
+            118,
+            60,
+            90
+          ],
+          "formats": {
+            "L2": {
+              "kind": "currency",
+              "currency": "USD",
+              "decimals": 2
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Branches",
+      "tables": [
+        {
+          "name": "Results",
+          "rows": [
+            [
+              "No.",
+              "One",
+              "Two",
+              "Three",
+              "Four",
+              "Five"
+            ],
+            [
+              "1",
+              {
+                "formula": "=IFS(Source::Data::B2=2,Source::Data::H2,Source::Data::B2=3,Source::Data::H3,TRUE,Source::Data::H4)",
+                "expected": 3
+              },
+              {
+                "formula": "=SWITCH(Source::Data::B2,2,Source::Data::H2,3,Source::Data::H3,Source::Data::H4)",
+                "expected": 3
+              },
+              {
+                "formula": "=CHOOSE(Source::Data::B2,Source::Data::H2,Source::Data::H3,Source::Data::H4)",
+                "expected": 5
+              },
+              {
+                "formula": "=IFS(Source::Data::B2=2,11,Source::Data::B2=3,22,TRUE,1/0)",
+                "expected": 11
+              },
+              {
+                "formula": "=IF(Source::Data::B2=2,SUM(Source::Data::H2:H4),SUM(Source::Data::H3:H5))",
+                "expected": 15
+              }
+            ],
+            [
+              "6",
+              {
+                "formula": "=IFERROR(10/(Source::Data::B2-2),SUM(Source::Data::C2:C4))",
+                "expected": 6
+              },
+              {
+                "formula": "=MINIFS(Source::Data::B2:B5,Source::Data::A2:A5,\"A\")",
+                "expected": 2
+              },
+              {
+                "formula": "=MAXIFS(Source::Data::B2:B5,Source::Data::G2:G5,\"<3\",Source::Data::A2:A5,\"A\")",
+                "expected": 2
+              },
+              {
+                "formula": "=XLOOKUP(\"A\",Source::Data::A2:A5,Source::Data::B2:B5)",
+                "expected": 2
+              },
+              {
+                "formula": "=XLOOKUP(\"X\",Source::Data::A2:A5,Source::Data::B2:B5,Source::Data::B2)",
+                "expected": 2
+              }
+            ],
+            [
+              "11",
+              {
+                "formula": "=XLOOKUP(Source::Data::B2,Source::Data::G2:G5,Source::Data::H2:H5,-1,0,1)",
+                "expected": 5
+              },
+              {
+                "formula": "=XLOOKUP(\"A\",Source::Data::A2:A5,Source::Data::B2:B5,-1,0,-1)",
+                "expected": 6
+              },
+              {
+                "formula": "=XMATCH(Source::Data::B2,Source::Data::G2:G5)",
+                "expected": 2
+              },
+              {
+                "formula": "=(XMATCH(\"A\",Source::Data::A2:A5,0,-1))+Source::Data::B2-2",
+                "expected": 3
+              },
+              {
+                "formula": "=INDEX(Source::Data::H2:H5,XMATCH(Source::Data::B2,Source::Data::G2:G5))",
+                "expected": 5
+              }
+            ],
+            [
+              "16",
+              {
+                "formula": "=HLOOKUP(\"Key\",Source::Data::A1:D5,2,FALSE)",
+                "expected": 2
+              },
+              {
+                "formula": "=LOOKUP(Source::Data::B2,Source::Data::G2:G5,Source::Data::H2:H5)",
+                "expected": 5
+              },
+              {
+                "formula": "=ROWS(Source::Data::B2:D5)",
+                "expected": 4
+              },
+              {
+                "formula": "=COLUMNS(Source::Data::B2:D5)",
+                "expected": 3
+              },
+              {
+                "formula": "=(AREAS(Source::Data::G2:G5))+Source::Data::B2-2",
+                "expected": 1
+              }
+            ],
+            [
+              "21",
+              {
+                "formula": "=(ROW(Source::Data::C4))+Source::Data::B2-2",
+                "expected": 4
+              },
+              {
+                "formula": "=(COLUMN(Source::Data::C4))+Source::Data::B2-2",
+                "expected": 3
+              },
+              {
+                "formula": "=ADDRESS(Source::Data::B2,3,1)",
+                "expected": "$C$2"
+              },
+              {
+                "formula": "=XOR(Source::Data::B2=2,TRUE)",
+                "expected": false
+              },
+              {
+                "formula": "=TRUE()",
+                "expected": true
+              }
+            ],
+            [
+              "26",
+              {
+                "formula": "=FALSE()",
+                "expected": false
+              },
+              {
+                "formula": "=ISNUMBERORDATE(Source::Data::E2)",
+                "expected": true
+              },
+              {
+                "formula": "=ISDATE(Source::Data::E2)",
+                "expected": true
+              },
+              {
+                "formula": "=ISDATE(Source::Data::B2)",
+                "expected": false
+              },
+              {
+                "formula": "=ISEVEN(Source::Data::B2)",
+                "expected": true
+              }
+            ],
+            [
+              "31",
+              {
+                "formula": "=ISODD(Source::Data::B2)",
+                "expected": false
+              },
+              {
+                "formula": "=CURRENCYCODE(Source::Data::L2)",
+                "expected": "USD"
+              },
+              {
+                "formula": "=IF(Source::Data::B2=2,Source::Data::B2*10,1/(Source::Data::B2-2))",
+                "expected": 20
+              },
+              {
+                "formula": "=CHOOSE(Source::Data::B2,1/0,11,15)",
+                "expected": 11
+              },
+              {
+                "formula": "=IFERROR(XLOOKUP(\"Z\",Source::Data::A2:A5,Source::Data::B2:B5),Source::Data::B2)",
+                "expected": 2
+              }
+            ],
+            [
+              "36",
+              {
+                "formula": "=SWITCH(Source::Data::B2,1,0,2,20,3,30,1/0)",
+                "expected": 20
+              },
+              {
+                "formula": "=IF(Source::Data::B2=2,COUNTIF(Source::Data::A2:A5,\"A\"),SUM(Source::Data::G2:G5))",
+                "expected": 2
+              },
+              {
+                "formula": "=XLOOKUP(\"B\",Source::Data::A2:A5,Source::Data::D2:D5,\"missing\")",
+                "expected": "beta"
+              },
+              {
+                "formula": "=IF(Source::Data::B2=3,Source::Data::H3,Source::Data::H2)",
+                "expected": 3
+              },
+              {
+                "formula": "=IFERROR(1/0,IF(Source::Data::B2=2,42,99))",
+                "expected": 42
+              }
+            ]
+          ],
+          "column_widths": [
+            67,
+            112,
+            112,
+            112,
+            112,
+            112
+          ],
+          "row_height": 30
+        }
+      ]
+    },
+    {
+      "name": "Dates and text",
+      "tables": [
+        {
+          "name": "Results",
+          "rows": [
+            [
+              "No.",
+              "One",
+              "Two",
+              "Three",
+              "Four",
+              "Five"
+            ],
+            [
+              "1",
+              {
+                "formula": "=DATEVALUE(\"Feb 29, 2024\")",
+                "expected": {
+                  "date": "2024-02-29"
+                }
+              },
+              {
+                "formula": "=DAYNAME(Source::Data::E2)",
+                "expected": "Thursday"
+              },
+              {
+                "formula": "=MONTHNAME(MONTH(Source::Data::E2))",
+                "expected": "February"
+              },
+              {
+                "formula": "=(WEEKDAY(Source::Data::E2,2))+Source::Data::B2-2",
+                "expected": 4
+              },
+              {
+                "formula": "=(WEEKNUM(Source::Data::E2,2))+Source::Data::B2-2",
+                "expected": 9
+              }
+            ],
+            [
+              "6",
+              {
+                "formula": "=(ISOWEEKNUM(Source::Data::E2))+Source::Data::B2-2",
+                "expected": 9
+              },
+              {
+                "formula": "=(DATEDIF(Source::Data::E2,Source::Data::E3,\"D\"))+Source::Data::B2-2",
+                "expected": 4
+              },
+              {
+                "formula": "=(NETWORKDAYS(Source::Data::E2,Source::Data::E3))+Source::Data::B2-2",
+                "expected": 3
+              },
+              {
+                "formula": "=WORKDAY(Source::Data::E2,Source::Data::B2)",
+                "expected": {
+                  "date": "2024-03-04"
+                }
+              },
+              {
+                "formula": "=EDATE(Source::Data::E2,Source::Data::B2)",
+                "expected": {
+                  "date": "2024-04-29"
+                }
+              }
+            ],
+            [
+              "11",
+              {
+                "formula": "=EOMONTH(Source::Data::E2,Source::Data::B2)",
+                "expected": {
+                  "date": "2024-04-30"
+                }
+              },
+              {
+                "formula": "=(DAYS360(Source::Data::J2,Source::Data::J3,TRUE))+Source::Data::B2-2",
+                "expected": 360
+              },
+              {
+                "formula": "=(YEARFRAC(Source::Data::J2,Source::Data::J3,3))+Source::Data::B2-2",
+                "expected": 1
+              },
+              {
+                "formula": "=(HOUR(Source::Data::F2))+Source::Data::B2-2",
+                "expected": 13
+              },
+              {
+                "formula": "=(MINUTE(Source::Data::F2))+Source::Data::B2-2",
+                "expected": 4
+              }
+            ],
+            [
+              "16",
+              {
+                "formula": "=(SECOND(Source::Data::F2))+Source::Data::B2-2",
+                "expected": 5
+              },
+              {
+                "formula": "=HOUR(TIME(Source::Data::B2,15,0))",
+                "expected": 2
+              },
+              {
+                "formula": "=(TIMEVALUE(\"12:00 PM\"))+Source::Data::B2-2",
+                "expected": 0.5
+              },
+              {
+                "formula": "=DURATION(0,0,Source::Data::B2,1,1,0)",
+                "expected": {
+                  "duration": 7261
+                }
+              },
+              {
+                "formula": "=DUR2SECONDS(DURATION(0,0,Source::Data::B2,0,0,0))",
+                "expected": 7200
+              }
+            ],
+            [
+              "21",
+              {
+                "formula": "=DUR2MILLISECONDS(DURATION(0,0,0,0,Source::Data::B2,1))",
+                "expected": 2001
+              },
+              {
+                "formula": "=DUR2MINUTES(DURATION(0,0,Source::Data::B2,0,0,0))",
+                "expected": 120
+              },
+              {
+                "formula": "=DUR2HOURS(DURATION(0,Source::Data::B2,0,0,0,0))",
+                "expected": 48
+              },
+              {
+                "formula": "=DUR2DAYS(DURATION(Source::Data::B2,0,0,0,0,0))",
+                "expected": 14
+              },
+              {
+                "formula": "=DUR2WEEKS(DURATION(Source::Data::B2,0,0,0,0,0))",
+                "expected": 2
+              }
+            ],
+            [
+              "26",
+              {
+                "formula": "=STRIPDURATION(DURATION(0,Source::Data::B2,0,0,0,0))",
+                "expected": 2
+              },
+              {
+                "formula": "=CHAR(Source::Data::B2+63)",
+                "expected": "A"
+              },
+              {
+                "formula": "=(CODE(Source::Data::D2))+Source::Data::B2-2",
+                "expected": 65
+              },
+              {
+                "formula": "=T(Source::Data::D2)",
+                "expected": "ALPHA"
+              },
+              {
+                "formula": "=CONCAT(Source::Data::D2,\"+\",Source::Data::D3)",
+                "expected": "ALPHA+beta"
+              }
+            ],
+            [
+              "31",
+              {
+                "formula": "=TEXTJOIN(\" / \",TRUE,Source::Data::D2:D4)",
+                "expected": "ALPHA / beta"
+              },
+              {
+                "formula": "=TEXTBEFORE(\"A:B:C\",\":\",Source::Data::B2-1)",
+                "expected": "A"
+              },
+              {
+                "formula": "=TEXTAFTER(\"A:B:C\",\":\",Source::Data::B2-1)",
+                "expected": "B:C"
+              },
+              {
+                "formula": "=TEXTBETWEEN(\"A{abc}X\",\"{\",\"}\")",
+                "expected": "abc"
+              },
+              {
+                "formula": "=(COUNTMATCHES(\"red-blue-red\",\"red\"))+Source::Data::B2-2",
+                "expected": 2
+              }
+            ],
+            [
+              "36",
+              {
+                "formula": "=FIXED(1234+Source::Data::B2,2,TRUE)",
+                "expected": "1236.00"
+              },
+              {
+                "formula": "=DOLLAR(Source::Data::B2,2)",
+                "expected": "$2.00"
+              },
+              {
+                "formula": "=REPLACE(Source::Data::D2,1,2,\"CO\")",
+                "expected": "COPHA"
+              },
+              {
+                "formula": "=REPT(Source::Data::D3,2)",
+                "expected": "betabeta"
+              },
+              {
+                "formula": "=(SEARCH(\"ph\",Source::Data::D2))+Source::Data::B2-2",
+                "expected": 3
+              }
+            ],
+            [
+              "41",
+              {
+                "formula": "=PLAINTEXT(Source::Data::D2)",
+                "expected": "ALPHA"
+              },
+              {
+                "formula": "=ROMAN(Source::Data::B2)",
+                "expected": "II"
+              },
+              {
+                "formula": "=TEXTJOIN(\"-\",TRUE,Source::Data::D2,\"x\",Source::Data::D3)",
+                "expected": "ALPHA-x-beta"
+              },
+              {
+                "formula": "=HOUR(Source::Data::F2)+Source::Data::B2",
+                "expected": 15
+              },
+              {
+                "formula": "=(DATEDIF(Source::Data::J2,Source::Data::J3,\"Y\"))+Source::Data::B2-2",
+                "expected": 1
+              }
+            ]
+          ],
+          "column_widths": [
+            67,
+            112,
+            112,
+            112,
+            112,
+            112
+          ],
+          "row_height": 30
+        }
+      ]
+    },
+    {
+      "name": "Math",
+      "tables": [
+        {
+          "name": "Results",
+          "rows": [
+            [
+              "No.",
+              "One",
+              "Two",
+              "Three",
+              "Four",
+              "Five"
+            ],
+            [
+              "1",
+              {
+                "formula": "=(ROUND(PI(),6))+Source::Data::B2-2",
+                "expected": 3.141593
+              },
+              {
+                "formula": "=(ROUND(DEGREES(ACOS(0)),5))+Source::Data::B2-2",
+                "expected": 90
+              },
+              {
+                "formula": "=(ACOSH(1))+Source::Data::B2-2",
+                "expected": 0
+              },
+              {
+                "formula": "=(ROUND(DEGREES(ACOT(1)),5))+Source::Data::B2-2",
+                "expected": 45
+              },
+              {
+                "formula": "=(ROUND(ACOTH(2),6))+Source::Data::B2-2",
+                "expected": 0.549306
+              }
+            ],
+            [
+              "6",
+              {
+                "formula": "=(ROUND(DEGREES(ASIN(1)),5))+Source::Data::B2-2",
+                "expected": 90
+              },
+              {
+                "formula": "=(ASINH(0))+Source::Data::B2-2",
+                "expected": 0
+              },
+              {
+                "formula": "=(ROUND(DEGREES(ATAN(1)),5))+Source::Data::B2-2",
+                "expected": 45
+              },
+              {
+                "formula": "=(ROUND(DEGREES(ATAN2(1,1)),5))+Source::Data::B2-2",
+                "expected": 45
+              },
+              {
+                "formula": "=(ATANH(0))+Source::Data::B2-2",
+                "expected": 0
+              }
+            ],
+            [
+              "11",
+              {
+                "formula": "=(COS(0))+Source::Data::B2-2",
+                "expected": 1
+              },
+              {
+                "formula": "=(COSH(0))+Source::Data::B2-2",
+                "expected": 1
+              },
+              {
+                "formula": "=(ROUND(COT(PI()/4),5))+Source::Data::B2-2",
+                "expected": 1
+              },
+              {
+                "formula": "=(ROUND(COTH(1),6))+Source::Data::B2-2",
+                "expected": 1.313035
+              },
+              {
+                "formula": "=(ROUND(CSC(PI()/2),5))+Source::Data::B2-2",
+                "expected": 1
+              }
+            ],
+            [
+              "16",
+              {
+                "formula": "=(ROUND(CSCH(1),6))+Source::Data::B2-2",
+                "expected": 0.850918
+              },
+              {
+                "formula": "=(SEC(0))+Source::Data::B2-2",
+                "expected": 1
+              },
+              {
+                "formula": "=(SECH(0))+Source::Data::B2-2",
+                "expected": 1
+              },
+              {
+                "formula": "=(ROUND(SIN(RADIANS(30)),5))+Source::Data::B2-2",
+                "expected": 0.5
+              },
+              {
+                "formula": "=(SINH(0))+Source::Data::B2-2",
+                "expected": 0
+              }
+            ],
+            [
+              "21",
+              {
+                "formula": "=(ROUND(TAN(PI()/4),5))+Source::Data::B2-2",
+                "expected": 1
+              },
+              {
+                "formula": "=(TANH(0))+Source::Data::B2-2",
+                "expected": 0
+              },
+              {
+                "formula": "=(ROUND(SQRTPI(1),6))+Source::Data::B2-2",
+                "expected": 1.772454
+              },
+              {
+                "formula": "=(LN(1))+Source::Data::B2-2",
+                "expected": 0
+              },
+              {
+                "formula": "=(LOG(8,2))+Source::Data::B2-2",
+                "expected": 3
+              }
+            ],
+            [
+              "26",
+              {
+                "formula": "=(LOG10(100))+Source::Data::B2-2",
+                "expected": 2
+              },
+              {
+                "formula": "=EVEN(Source::Data::B2)",
+                "expected": 2
+              },
+              {
+                "formula": "=ODD(Source::Data::B2)",
+                "expected": 3
+              },
+              {
+                "formula": "=FACT(Source::Data::B2)",
+                "expected": 2
+              },
+              {
+                "formula": "=FACTDOUBLE(Source::Data::B2)",
+                "expected": 2
+              }
+            ],
+            [
+              "31",
+              {
+                "formula": "=COMBIN(4,Source::Data::B2)",
+                "expected": 6
+              },
+              {
+                "formula": "=COMBINA(3,Source::Data::B2)",
+                "expected": 6
+              },
+              {
+                "formula": "=MULTINOMIAL(Source::Data::B2,1)",
+                "expected": 3
+              },
+              {
+                "formula": "=GCD(Source::Data::B2,8)",
+                "expected": 2
+              },
+              {
+                "formula": "=LCM(Source::Data::B2,8)",
+                "expected": 8
+              }
+            ],
+            [
+              "36",
+              {
+                "formula": "=MROUND(Source::Data::B2+0.25,2)",
+                "expected": 2
+              },
+              {
+                "formula": "=QUOTIENT(12,Source::Data::B2)",
+                "expected": 6
+              },
+              {
+                "formula": "=DELTA(Source::Data::B2,2)",
+                "expected": 1
+              },
+              {
+                "formula": "=GESTEP(Source::Data::B2,3)",
+                "expected": 0
+              },
+              {
+                "formula": "=ROUND(GAMMA(Source::Data::B2),5)",
+                "expected": 1
+              }
+            ],
+            [
+              "41",
+              {
+                "formula": "=ROUND(GAMMALN(Source::Data::B2),6)",
+                "expected": 0
+              },
+              {
+                "formula": "=(ERF(0))+Source::Data::B2-2",
+                "expected": 0
+              },
+              {
+                "formula": "=(ERFC(0))+Source::Data::B2-2",
+                "expected": 1
+              },
+              {
+                "formula": "=(FISHER(0))+Source::Data::B2-2",
+                "expected": 0
+              },
+              {
+                "formula": "=(FISHERINV(0))+Source::Data::B2-2",
+                "expected": 0
+              }
+            ],
+            [
+              "46",
+              {
+                "formula": "=(BESSELJ(0,0))+Source::Data::B2-2",
+                "expected": 1
+              },
+              {
+                "formula": "=(ROUND(BESSELY(1,0),6))+Source::Data::B2-2",
+                "expected": 0.088257
+              },
+              {
+                "formula": "=(MDETERM(Source::Data::G2:H3))+Source::Data::B2-2",
+                "expected": -1
+              },
+              {
+                "formula": "=POLYNOMIAL(Source::Data::B2,Source::Data::G2:G4)",
+                "expected": 11
+              },
+              {
+                "formula": "=SERIESSUM(Source::Data::B2,0,1,Source::Data::G2:G4)",
+                "expected": 17
+              }
+            ]
+          ],
+          "column_widths": [
+            67,
+            112,
+            112,
+            112,
+            112,
+            112
+          ],
+          "row_height": 30
+        }
+      ]
+    },
+    {
+      "name": "Conversions",
+      "tables": [
+        {
+          "name": "Results",
+          "rows": [
+            [
+              "No.",
+              "One",
+              "Two",
+              "Three",
+              "Four",
+              "Five"
+            ],
+            [
+              "1",
+              {
+                "formula": "=(BASETONUM(\"1101\",2))+Source::Data::B2-2",
+                "expected": 13
+              },
+              {
+                "formula": "=NUMTOBASE(Source::Data::B2+11,2,4)",
+                "expected": 13
+              },
+              {
+                "formula": "=BIN2DEC(\"1101\")",
+                "expected": 13
+              },
+              {
+                "formula": "=BIN2HEX(\"1101\")",
+                "expected": 13
+              },
+              {
+                "formula": "=BIN2OCT(\"1101\")",
+                "expected": 13
+              }
+            ],
+            [
+              "6",
+              {
+                "formula": "=DEC2BIN(Source::Data::B2+11)",
+                "expected": 13
+              },
+              {
+                "formula": "=DEC2HEX(Source::Data::B2+11)",
+                "expected": 13
+              },
+              {
+                "formula": "=DEC2OCT(Source::Data::B2+11)",
+                "expected": 13
+              },
+              {
+                "formula": "=HEX2BIN(\"D\")",
+                "expected": 13
+              },
+              {
+                "formula": "=HEX2DEC(\"D\")",
+                "expected": 13
+              }
+            ],
+            [
+              "11",
+              {
+                "formula": "=HEX2OCT(\"D\")",
+                "expected": 13
+              },
+              {
+                "formula": "=OCT2BIN(\"15\")",
+                "expected": 13
+              },
+              {
+                "formula": "=OCT2DEC(\"15\")",
+                "expected": 13
+              },
+              {
+                "formula": "=OCT2HEX(\"15\")",
+                "expected": 13
+              },
+              {
+                "formula": "=BITAND(Source::Data::B2,1)",
+                "expected": 0
+              }
+            ],
+            [
+              "16",
+              {
+                "formula": "=BITOR(Source::Data::B2,4)",
+                "expected": 6
+              },
+              {
+                "formula": "=BITXOR(Source::Data::B2,3)",
+                "expected": 1
+              },
+              {
+                "formula": "=BITLSHIFT(Source::Data::B2,2)",
+                "expected": 8
+              },
+              {
+                "formula": "=BITRSHIFT(8,Source::Data::B2)",
+                "expected": 2
+              },
+              {
+                "formula": "=CONVERT(Source::Data::B2,\"m\",\"cm\")",
+                "expected": 200
+              }
+            ]
+          ],
+          "column_widths": [
+            67,
+            112,
+            112,
+            112,
+            112,
+            112
+          ],
+          "row_height": 30
+        }
+      ]
+    },
+    {
+      "name": "Statistics",
+      "tables": [
+        {
+          "name": "Results",
+          "rows": [
+            [
+              "No.",
+              "One",
+              "Two",
+              "Three",
+              "Four",
+              "Five"
+            ],
+            [
+              "1",
+              {
+                "formula": "=(AVEDEV(Source::Data::G2:G5))+Source::Data::B2-2",
+                "expected": 1
+              },
+              {
+                "formula": "=(AVERAGEA(Source::Data::G2:G5))+Source::Data::B2-2",
+                "expected": 2.5
+              },
+              {
+                "formula": "=(DEVSQ(Source::Data::G2:G5))+Source::Data::B2-2",
+                "expected": 5
+              },
+              {
+                "formula": "=(ROUND(GEOMEAN(1,4),5))+Source::Data::B2-2",
+                "expected": 2
+              },
+              {
+                "formula": "=(ROUND(HARMEAN(1,4),5))+Source::Data::B2-2",
+                "expected": 1.6
+              }
+            ],
+            [
+              "6",
+              {
+                "formula": "=MAXA(Source::Data::B2:B5)",
+                "expected": 8
+              },
+              {
+                "formula": "=MINA(Source::Data::B2:B5)",
+                "expected": 2
+              },
+              {
+                "formula": "=MODE(Source::Data::B2,1,2,3,Source::Data::B2)",
+                "expected": 2
+              },
+              {
+                "formula": "=(STDEVA(1,2,3))+Source::Data::B2-2",
+                "expected": 1
+              },
+              {
+                "formula": "=(STDEVPA(1,3))+Source::Data::B2-2",
+                "expected": 1
+              }
+            ],
+            [
+              "11",
+              {
+                "formula": "=SUMSQ(Source::Data::B2,4)",
+                "expected": 20
+              },
+              {
+                "formula": "=(VAR(1,2,3))+Source::Data::B2-2",
+                "expected": 1
+              },
+              {
+                "formula": "=(VARA(1,2,3))+Source::Data::B2-2",
+                "expected": 1
+              },
+              {
+                "formula": "=(VARP(1,3))+Source::Data::B2-2",
+                "expected": 1
+              },
+              {
+                "formula": "=(VARPA(1,3))+Source::Data::B2-2",
+                "expected": 1
+              }
+            ],
+            [
+              "16",
+              {
+                "formula": "=LARGE(Source::Data::G2:G5,Source::Data::B2)",
+                "expected": 3
+              },
+              {
+                "formula": "=SMALL(Source::Data::G2:G5,Source::Data::B2)",
+                "expected": 2
+              },
+              {
+                "formula": "=(PERCENTILE(Source::Data::G2:G5,0.5))+Source::Data::B2-2",
+                "expected": 2.5
+              },
+              {
+                "formula": "=(PERCENTRANK(Source::Data::G2:G4,2,3))+Source::Data::B2-2",
+                "expected": 0.5
+              },
+              {
+                "formula": "=(QUARTILE(Source::Data::G2:G5,2))+Source::Data::B2-2",
+                "expected": 2.5
+              }
+            ],
+            [
+              "21",
+              {
+                "formula": "=RANK(Source::Data::B2,Source::Data::G2:G5,0)",
+                "expected": 3
+              },
+              {
+                "formula": "=(SUMX2MY2(Source::Data::H2:H5,Source::Data::G2:G5))+Source::Data::B2-2",
+                "expected": 134
+              },
+              {
+                "formula": "=(SUMX2PY2(Source::Data::H2:H5,Source::Data::G2:G5))+Source::Data::B2-2",
+                "expected": 194
+              },
+              {
+                "formula": "=(SUMXMY2(Source::Data::H2:H5,Source::Data::G2:G5))+Source::Data::B2-2",
+                "expected": 54
+              },
+              {
+                "formula": "=(CORREL(Source::Data::G2:G5,Source::Data::H2:H5))+Source::Data::B2-2",
+                "expected": 1
+              }
+            ],
+            [
+              "26",
+              {
+                "formula": "=(COVAR(Source::Data::G2:G5,Source::Data::H2:H5))+Source::Data::B2-2",
+                "expected": 2.5
+              },
+              {
+                "formula": "=(PEARSON(Source::Data::G2:G5,Source::Data::H2:H5))+Source::Data::B2-2",
+                "expected": 1
+              },
+              {
+                "formula": "=(SLOPE(Source::Data::H2:H5,Source::Data::G2:G5))+Source::Data::B2-2",
+                "expected": 2
+              },
+              {
+                "formula": "=(INTERCEPT(Source::Data::H2:H5,Source::Data::G2:G5))+Source::Data::B2-2",
+                "expected": 1
+              },
+              {
+                "formula": "=(RSQ(Source::Data::H2:H5,Source::Data::G2:G5))+Source::Data::B2-2",
+                "expected": 1
+              }
+            ],
+            [
+              "31",
+              {
+                "formula": "=FORECAST(Source::Data::B2,Source::Data::H2:H5,Source::Data::G2:G5)",
+                "expected": 5
+              },
+              {
+                "formula": "=STANDARDIZE(Source::Data::B2,2,2)",
+                "expected": 0
+              },
+              {
+                "formula": "=(NORMDIST(0,0,1,TRUE))+Source::Data::B2-2",
+                "expected": 0.5
+              },
+              {
+                "formula": "=(NORMINV(0.5,2,1))+Source::Data::B2-2",
+                "expected": 2
+              },
+              {
+                "formula": "=(NORMSDIST(0))+Source::Data::B2-2",
+                "expected": 0.5
+              }
+            ],
+            [
+              "36",
+              {
+                "formula": "=(NORMSINV(0.5))+Source::Data::B2-2",
+                "expected": 0
+              },
+              {
+                "formula": "=(LOGNORMDIST(1,0,1))+Source::Data::B2-2",
+                "expected": 0.5
+              },
+              {
+                "formula": "=(LOGINV(0.5,0,1))+Source::Data::B2-2",
+                "expected": 1
+              },
+              {
+                "formula": "=(ROUND(EXPONDIST(1,1,TRUE),6))+Source::Data::B2-2",
+                "expected": 0.632121
+              },
+              {
+                "formula": "=(ROUND(WEIBULL(1,1,1,TRUE),6))+Source::Data::B2-2",
+                "expected": 0.632121
+              }
+            ],
+            [
+              "41",
+              {
+                "formula": "=(ROUND(GAMMADIST(1,1,1,TRUE),6))+Source::Data::B2-2",
+                "expected": 0.632121
+              },
+              {
+                "formula": "=(ROUND(GAMMAINV(0.5,1,1),6))+Source::Data::B2-2",
+                "expected": 0.693147
+              },
+              {
+                "formula": "=(BETADIST(0.5,1,1))+Source::Data::B2-2",
+                "expected": 0.5
+              },
+              {
+                "formula": "=(BETAINV(0.5,1,1))+Source::Data::B2-2",
+                "expected": 0.5
+              },
+              {
+                "formula": "=(BINOMDIST(1,2,0.5,FALSE))+Source::Data::B2-2",
+                "expected": 0.5
+              }
+            ],
+            [
+              "46",
+              {
+                "formula": "=(NEGBINOMDIST(1,1,0.5))+Source::Data::B2-2",
+                "expected": 0.25
+              },
+              {
+                "formula": "=(ROUND(POISSON(0,1,FALSE),6))+Source::Data::B2-2",
+                "expected": 0.367879
+              },
+              {
+                "formula": "=(CRITBINOM(2,0.5,0.5))+Source::Data::B2-2",
+                "expected": 1
+              },
+              {
+                "formula": "=(ROUND(CONFIDENCE(0.05,1,100),6))+Source::Data::B2-2",
+                "expected": 0.195996
+              },
+              {
+                "formula": "=(ROUND(CHIDIST(2,2),6))+Source::Data::B2-2",
+                "expected": 0.367879
+              }
+            ],
+            [
+              "51",
+              {
+                "formula": "=(ROUND(CHIINV(0.5,2),6))+Source::Data::B2-2",
+                "expected": 1.386294
+              },
+              {
+                "formula": "=(ROUND(CHITEST(Source::Data::C2:C5,Source::Data::G2:G5),6))+Source::Data::B2-2",
+                "expected": 1
+              },
+              {
+                "formula": "=(ROUND(FDIST(1,1,1),6))+Source::Data::B2-2",
+                "expected": 0.5
+              },
+              {
+                "formula": "=(ROUND(FINV(0.5,1,1),6))+Source::Data::B2-2",
+                "expected": 1
+              },
+              {
+                "formula": "=(ROUND(TDIST(1,1,2),6))+Source::Data::B2-2",
+                "expected": 0.5
+              }
+            ],
+            [
+              "56",
+              {
+                "formula": "=(ROUND(TINV(0.5,1),6))+Source::Data::B2-2",
+                "expected": 1
+              },
+              {
+                "formula": "=(ROUND(TTEST(Source::Data::C2:C5,Source::Data::G2:G5,2,2),6))+Source::Data::B2-2",
+                "expected": 1
+              },
+              {
+                "formula": "=(ROUND(ZTEST(Source::Data::G2:G5,2.5,1),6))+Source::Data::B2-2",
+                "expected": 0.5
+              },
+              null,
+              null
+            ]
+          ],
+          "column_widths": [
+            67,
+            112,
+            112,
+            112,
+            112,
+            112
+          ],
+          "row_height": 30
+        }
+      ]
+    },
+    {
+      "name": "Cash flows",
+      "tables": [
+        {
+          "name": "Results",
+          "rows": [
+            [
+              "No.",
+              "One",
+              "Two",
+              "Three",
+              "Four",
+              "Five"
+            ],
+            [
+              "1",
+              {
+                "formula": "=(ROUND(PMT(0.1,1,100,0,0),6))+Source::Data::B2-2",
+                "expected": -110
+              },
+              {
+                "formula": "=(ROUND(PV(0.1,1,-110,0,0),6))+Source::Data::B2-2",
+                "expected": 100
+              },
+              {
+                "formula": "=(ROUND(FV(0.1,1,0,-100,0),6))+Source::Data::B2-2",
+                "expected": 110
+              },
+              {
+                "formula": "=(ROUND(NPER(0.1,-110,100,0,0),6))+Source::Data::B2-2",
+                "expected": 1
+              },
+              {
+                "formula": "=(ROUND(RATE(1,-110,100,0,0,0.05),6))+Source::Data::B2-2",
+                "expected": 0.1
+              }
+            ],
+            [
+              "6",
+              {
+                "formula": "=(ROUND(IPMT(0.1,1,1,100,0,0),6))+Source::Data::B2-2",
+                "expected": -10
+              },
+              {
+                "formula": "=(ROUND(PPMT(0.1,1,1,100,0,0),6))+Source::Data::B2-2",
+                "expected": -100
+              },
+              {
+                "formula": "=(ISPMT(0.1,1,2,100))+Source::Data::B2-2",
+                "expected": -5
+              },
+              {
+                "formula": "=(ROUND(CUMIPMT(0.1,1,100,1,1,0),6))+Source::Data::B2-2",
+                "expected": -10
+              },
+              {
+                "formula": "=(ROUND(CUMPRINC(0.1,1,100,1,1,0),6))+Source::Data::B2-2",
+                "expected": -100
+              }
+            ],
+            [
+              "11",
+              {
+                "formula": "=(ROUND(NPV(0.1,110),6))+Source::Data::B2-2",
+                "expected": 100
+              },
+              {
+                "formula": "=(ROUND(IRR(Source::Data::I2:I3,0.05),6))+Source::Data::B2-2",
+                "expected": 0.1
+              },
+              {
+                "formula": "=(ROUND(MIRR(Source::Data::I2:I3,0.05,0.05),6))+Source::Data::B2-2",
+                "expected": 0.1
+              },
+              {
+                "formula": "=(ROUND(XIRR(Source::Data::I2:I3,Source::Data::J2:J3,0.05),6))+Source::Data::B2-2",
+                "expected": 0.1
+              },
+              {
+                "formula": "=(ROUND(XNPV(0.1,Source::Data::I2:I3,Source::Data::J2:J3),6))+Source::Data::B2-2",
+                "expected": 0
+              }
+            ],
+            [
+              "16",
+              {
+                "formula": "=(ROUND(EFFECT(0.12,12),6))+Source::Data::B2-2",
+                "expected": 0.126825
+              },
+              {
+                "formula": "=(ROUND(NOMINAL(0.21,2),6))+Source::Data::B2-2",
+                "expected": 0.2
+              },
+              {
+                "formula": "=(SLN(120,20,5))+Source::Data::B2-2",
+                "expected": 20
+              },
+              {
+                "formula": "=(SYD(120,20,4,1))+Source::Data::B2-2",
+                "expected": 40
+              },
+              {
+                "formula": "=(DB(100,25,2,1,12))+Source::Data::B2-2",
+                "expected": 50
+              }
+            ],
+            [
+              "21",
+              {
+                "formula": "=(DDB(100,0,4,1,2))+Source::Data::B2-2",
+                "expected": 50
+              },
+              {
+                "formula": "=(VDB(100,0,4,0,1,2,FALSE))+Source::Data::B2-2",
+                "expected": 50
+              },
+              {
+                "formula": "=ROUND(PMT(0,Source::Data::B2,120),4)",
+                "expected": -60
+              },
+              {
+                "formula": "=ROUND(FV(0,Source::Data::B2,-10),4)",
+                "expected": 20
+              },
+              {
+                "formula": "=ROUND(PV(0,Source::Data::B2,-10),4)",
+                "expected": 20
+              }
+            ]
+          ],
+          "column_widths": [
+            67,
+            112,
+            112,
+            112,
+            112,
+            112
+          ],
+          "row_height": 30
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "sheets": [
+    {
+      "name": "Proof",
+      "tables": [
+        {
+          "name": "Inputs",
+          "rows": [
+            [
+              "Material",
+              "Amount"
+            ],
+            [
+              "Oak",
+              2.4
+            ],
+            [
+              "Pine",
+              1.6
+            ],
+            [
+              "Total",
+              {
+                "formula": "=SUM(B2:B3)",
+                "expected": 4
+              }
+            ]
+          ],
+          "column_widths": [
+            150,
+            110
+          ],
+          "footer_rows": 1
+        }
+      ],
+      "objects": [
+        {
+          "kind": "text",
+          "box": [
+            0,
+            163,
+            415,
+            43
+          ],
+          "text": "Stock on hand",
+          "color": "#123653",
+          "bold": true,
+          "size": 23
+        },
+        {
+          "kind": "rounded",
+          "box": [
+            0,
+            220,
+            170,
+            47
+          ],
+          "radius": 10,
+          "text": "Wood inventory",
+          "fill": "#146F75",
+          "color": "#FFFFFF",
+          "bold": true,
+          "size": 14,
+          "alt": "Inventory group"
+        },
+        {
+          "kind": "ellipse",
+          "box": [
+            190,
+            215,
+            58,
+            58
+          ],
+          "text": "A",
+          "fill": "#F9D46B",
+          "color": "#102740",
+          "size": 17
+        },
+        {
+          "kind": "rectangle",
+          "box": [
+            268,
+            220,
+            146,
+            47
+          ],
+          "text": "Reference",
+          "fill": "#102740",
+          "color": "#FFFFFF",
+          "link": "https://example.invalid/reference"
+        },
+        {
+          "kind": "text",
+          "box": [
+            0,
+            300,
+            245,
+            48
+          ],
+          "text": "Test pattern",
+          "size": 16,
+          "italic": true,
+          "locked": true
+        },
+        {
+          "kind": "image",
+          "asset": "pattern",
+          "sha256": "9047c929f9ef55c47467f46dd1fb9f9c3529808bbd58b82dd1f9c6a987dec71b",
+          "box": [
+            0,
+            360,
+            200,
+            100
+          ],
+          "alt": "Five geometric color bars"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "sheets": [
+    {
+      "name": "Workshop",
+      "tables": [
+        {
+          "name": "Parts",
+          "rows": [
+            [
+              "Part",
+              "Units",
+              "Price",
+              "Cost"
+            ],
+            [
+              "Oak",
+              3,
+              4,
+              {
+                "formula": "=B2*C2",
+                "expected": 12
+              }
+            ],
+            [
+              "Ash",
+              5,
+              2,
+              {
+                "formula": "=B3*C3",
+                "expected": 10
+              }
+            ],
+            [
+              "Elm",
+              7,
+              6,
+              {
+                "formula": "=B4*C4",
+                "expected": 42
+              }
+            ],
+            [
+              "Pine",
+              9,
+              3,
+              {
+                "formula": "=B5*C5",
+                "expected": 27
+              }
+            ],
+            [
+              "Total",
+              {
+                "formula": "=SUM(B2:B5)",
+                "expected": 24
+              },
+              null,
+              {
+                "formula": "=SUM(D2:D5)",
+                "expected": 91
+              }
+            ]
+          ],
+          "footer_rows": 1,
+          "row_height": 32,
+          "column_widths": [
+            148,
+            105,
+            105,
+            120
+          ]
+        },
+        {
+          "name": "Checks",
+          "rows": [
+            [
+              "Target",
+              "Relative",
+              "Fixed",
+              "All costs"
+            ],
+            [
+              "Ash",
+              {
+                "formula": "=Parts::B3",
+                "expected": 5
+              },
+              {
+                "formula": "=Parts::$B$3",
+                "expected": 5
+              },
+              {
+                "formula": "=SUM(Parts::D2:D5)",
+                "expected": 91
+              }
+            ],
+            [
+              "Elm",
+              {
+                "formula": "=Parts::B4",
+                "expected": 7
+              },
+              {
+                "formula": "=Parts::$B$4",
+                "expected": 7
+              },
+              {
+                "formula": "=Parts::D6",
+                "expected": 91
+              }
+            ]
+          ],
+          "row_height": 32,
+          "column_widths": [
+            148,
+            105,
+            105,
+            120
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Linked",
+      "tables": [
+        {
+          "name": "Second",
+          "rows": [
+            [
+              "Label",
+              "Units",
+              "Amount"
+            ],
+            [
+              "Ash",
+              {
+                "formula": "=Workshop::Parts::B3",
+                "expected": 5
+              },
+              {
+                "formula": "=Workshop::Parts::D3",
+                "expected": 10
+              }
+            ],
+            [
+              "All",
+              {
+                "formula": "=SUM(Workshop::Parts::[Units])",
+                "expected": 24
+              },
+              {
+                "formula": "=Workshop::Checks::D2",
+                "expected": 91
+              }
+            ]
+          ],
+          "row_height": 32,
+          "column_widths": [
+            148,
+            105,
+            105
+          ]
+        }
+      ]
+    }
+  ]
+}

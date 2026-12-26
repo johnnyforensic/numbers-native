@@ -1,0 +1,271 @@
+{
+  "sheets": [
+    {
+      "name": "Types",
+      "background": "#F9FBFC",
+      "tab_color": "#08766F",
+      "landscape": true,
+      "print_scale": 0.85,
+      "tables": [
+        {
+          "name": "Values",
+          "rows": [
+            [
+              "Field",
+              "Value",
+              "Meaning",
+              "Check"
+            ],
+            [
+              "Cash",
+              1234.5,
+              "USD",
+              {
+                "formula": "=B2*2",
+                "expected": 2469
+              }
+            ],
+            [
+              "Percent",
+              0.125,
+              "fraction",
+              {
+                "formula": "=B3*8",
+                "expected": 1
+              }
+            ],
+            [
+              "Date",
+              {
+                "date": "2024-02-29"
+              },
+              "local date",
+              {
+                "formula": "=DAY(B4)",
+                "expected": 29
+              }
+            ],
+            [
+              "Time",
+              {
+                "date": "2025-04-02T13:04:05"
+              },
+              "local time",
+              {
+                "formula": "=MONTH(B5)",
+                "expected": 4
+              }
+            ],
+            [
+              "Duration",
+              {
+                "duration": 3661
+              },
+              "seconds",
+              {
+                "formula": "=B6+B6",
+                "expected": {
+                  "duration": 7322
+                }
+              }
+            ],
+            [
+              "Enabled",
+              true,
+              "Boolean",
+              {
+                "formula": "=NOT(B7)",
+                "expected": false
+              }
+            ],
+            [
+              "Text",
+              "=B2+100",
+              "literal",
+              {
+                "formula": "=LEN(B8)",
+                "expected": 7
+              }
+            ],
+            [
+              "Blank",
+              null,
+              "unknown",
+              {
+                "formula": "=ISBLANK(B9)",
+                "expected": true
+              }
+            ],
+            [
+              "Zero",
+              0,
+              "known",
+              {
+                "formula": "=ISBLANK(B10)",
+                "expected": false
+              }
+            ],
+            [
+              "Euro",
+              -67.25,
+              "currency",
+              {
+                "formula": "=ABS(B11)",
+                "expected": 67.25
+              }
+            ],
+            [
+              "Hex",
+              255,
+              "base 16",
+              {
+                "formula": "=B12+1",
+                "expected": 256
+              }
+            ],
+            [
+              "Fraction",
+              0.625,
+              "eighths",
+              {
+                "formula": "=B13*8",
+                "expected": 5
+              }
+            ],
+            [
+              "Scientific",
+              125000,
+              "power of ten",
+              {
+                "formula": "=B14/1000",
+                "expected": 125
+              }
+            ],
+            [
+              "Unicode",
+              "café • 月",
+              "plain text",
+              {
+                "formula": "=LEFT(B15,4)",
+                "expected": "café"
+              }
+            ],
+            [
+              "Exact",
+              {
+                "number": "0.123456789012345"
+              },
+              "decimal",
+              {
+                "formula": "=ROUND(B16,3)",
+                "expected": 0.123
+              }
+            ]
+          ],
+          "column_widths": [
+            122,
+            193,
+            134,
+            148
+          ],
+          "row_height": 31,
+          "styles": {
+            "A1:D1": {
+              "fill": "#102B3C",
+              "color": "#FFFFFF",
+              "size": 12,
+              "bold": true,
+              "align": "left",
+              "vertical": "middle",
+              "inset": 7,
+              "wrap": false
+            },
+            "A2:A16": {
+              "fill": "#F0F5F8",
+              "color": "#102B3C",
+              "size": 11,
+              "bold": true,
+              "align": "left",
+              "vertical": "middle",
+              "inset": 7,
+              "wrap": false
+            },
+            "D2:D16": {
+              "fill": "#E0F2F0",
+              "color": "#08766F",
+              "size": 11,
+              "bold": true,
+              "align": "right",
+              "vertical": "middle",
+              "inset": 7,
+              "wrap": false
+            },
+            "B15": {
+              "italic": true,
+              "underline": true,
+              "align": "center",
+              "size": 12
+            }
+          },
+          "formats": {
+            "B2": {
+              "kind": "currency",
+              "currency": "USD",
+              "decimals": 2,
+              "thousands": true
+            },
+            "B3": {
+              "kind": "percentage",
+              "decimals": 1
+            },
+            "B4": {
+              "kind": "date",
+              "pattern": "yyyy-MM-dd"
+            },
+            "B5": {
+              "kind": "date",
+              "pattern": "yyyy-MM-dd H:mm:ss"
+            },
+            "B6": {
+              "kind": "duration",
+              "style": "digital",
+              "largest": "hours",
+              "smallest": "seconds"
+            },
+            "B8": "text",
+            "B11": {
+              "kind": "currency",
+              "currency": "EUR",
+              "decimals": 2,
+              "negative": "parentheses"
+            },
+            "B12": {
+              "kind": "numeral",
+              "base": 16
+            },
+            "B13": {
+              "kind": "fraction",
+              "accuracy": "eighths"
+            },
+            "B14": {
+              "kind": "scientific",
+              "decimals": 2
+            },
+            "D2": {
+              "kind": "currency",
+              "currency": "USD",
+              "decimals": 2,
+              "thousands": true
+            },
+            "D6": {
+              "kind": "duration",
+              "style": "digital",
+              "largest": "hours",
+              "smallest": "seconds"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,397 @@
+{
+  "sheets": [
+    {
+      "name": "Logs",
+      "tables": [
+        {
+          "name": "Runs",
+          "header_columns": 1,
+          "rows": [
+            [
+              "Vendor",
+              "Cash",
+              "Credits",
+              "Status",
+              "Production note"
+            ],
+            [
+              "Render A",
+              4.4,
+              null,
+              "Confirmed",
+              "Opening shot"
+            ],
+            [
+              "Render A",
+              1.6,
+              null,
+              "Confirmed",
+              "Cutaway"
+            ],
+            [
+              "Render B",
+              3.5,
+              null,
+              "Confirmed",
+              "Closing shot"
+            ],
+            [
+              "Song service",
+              0,
+              18,
+              "Plan credits",
+              "Included in plan"
+            ],
+            [
+              "Dialogue service",
+              null,
+              null,
+              "Unknown",
+              "Awaiting quote"
+            ]
+          ],
+          "column_widths": [
+            158,
+            94,
+            84,
+            130,
+            182
+          ],
+          "row_heights": [
+            34,
+            32,
+            32,
+            32,
+            32,
+            32
+          ],
+          "formats": {
+            "B2:B6": {
+              "kind": "currency",
+              "currency": "USD",
+              "decimals": 2,
+              "thousands": true
+            }
+          },
+          "styles": {
+            "A1:E1": {
+              "fill": "#102B3C",
+              "color": "#FFFFFF",
+              "size": 12,
+              "bold": true,
+              "align": "left",
+              "vertical": "middle",
+              "inset": 7,
+              "wrap": false
+            },
+            "A2:A6": {
+              "fill": "#F0F5F8",
+              "color": "#102B3C",
+              "size": 11,
+              "bold": true,
+              "align": "left",
+              "vertical": "middle",
+              "inset": 7,
+              "wrap": false
+            },
+            "B2:B4": {
+              "fill": "#E0F2F0",
+              "color": "#08766F",
+              "size": 12,
+              "bold": true,
+              "align": "right",
+              "vertical": "middle",
+              "inset": 7,
+              "wrap": false
+            },
+            "C5": {
+              "fill": "#E0F2F0",
+              "color": "#08766F",
+              "size": 12,
+              "bold": true,
+              "align": "right",
+              "vertical": "middle",
+              "inset": 7,
+              "wrap": false
+            },
+            "D6:E6": {
+              "fill": "#FBEFD7",
+              "color": "#81550A",
+              "size": 11,
+              "bold": true,
+              "align": "left",
+              "vertical": "middle",
+              "inset": 7,
+              "wrap": false
+            },
+            "D2:D4": {
+              "fill": "#FFFFFF",
+              "color": "#08766F",
+              "size": 11,
+              "bold": false,
+              "align": "left",
+              "vertical": "middle",
+              "inset": 7,
+              "wrap": false
+            }
+          }
+        }
+      ],
+      "tab_color": "#102B3C"
+    },
+    {
+      "name": "Summary",
+      "tables": [
+        {
+          "name": "Production costs",
+          "header_columns": 1,
+          "rows": [
+            [
+              "Metric",
+              "Total",
+              "How to read it"
+            ],
+            [
+              "Confirmed cash",
+              {
+                "formula": "=SUMIF(Logs::Runs::D2:D6,\"Confirmed\",Logs::Runs::B2:B6)",
+                "expected": 9.5
+              },
+              "Only verified cash charges"
+            ],
+            [
+              "Plan credits",
+              {
+                "formula": "=SUM(Logs::Runs::C2:C6)",
+                "expected": 18
+              },
+              "Included usage, separate from cash"
+            ],
+            [
+              "Unpriced runs",
+              {
+                "formula": "=COUNTIF(Logs::Runs::D2:D6,\"Unknown\")",
+                "expected": 1
+              },
+              "Blank cash still needs a quote"
+            ]
+          ],
+          "column_widths": [
+            170,
+            108,
+            330
+          ],
+          "row_heights": [
+            32,
+            44,
+            38,
+            38
+          ],
+          "formats": {
+            "B2": {
+              "kind": "currency",
+              "currency": "USD",
+              "decimals": 2,
+              "thousands": true
+            }
+          },
+          "styles": {
+            "A1:C1": {
+              "fill": "#102B3C",
+              "color": "#FFFFFF",
+              "size": 12,
+              "bold": true,
+              "align": "left",
+              "vertical": "middle",
+              "inset": 7,
+              "wrap": false
+            },
+            "A2:A4": {
+              "fill": "#F0F5F8",
+              "color": "#102B3C",
+              "size": 12,
+              "bold": true,
+              "align": "left",
+              "vertical": "middle",
+              "inset": 7,
+              "wrap": false
+            },
+            "B2:B3": {
+              "fill": "#E0F2F0",
+              "color": "#08766F",
+              "size": 17,
+              "bold": true,
+              "align": "right",
+              "vertical": "middle",
+              "inset": 7,
+              "wrap": false
+            },
+            "B4": {
+              "fill": "#FBEFD7",
+              "color": "#81550A",
+              "size": 17,
+              "bold": true,
+              "align": "right",
+              "vertical": "middle",
+              "inset": 7,
+              "wrap": false
+            },
+            "C2:C4": {
+              "fill": "#FFFFFF",
+              "color": "#3B5260",
+              "size": 11,
+              "bold": false,
+              "align": "left",
+              "vertical": "middle",
+              "inset": 7,
+              "wrap": false
+            }
+          }
+        },
+        {
+          "name": "Vendor cash",
+          "header_columns": 1,
+          "rows": [
+            [
+              "Vendor",
+              "Confirmed"
+            ],
+            [
+              "Render A",
+              {
+                "formula": "=SUMIF(Logs::Runs::$A$2:$A$6,A2,Logs::Runs::$B$2:$B$6)",
+                "expected": 6
+              }
+            ],
+            [
+              "Render B",
+              {
+                "formula": "=SUMIF(Logs::Runs::$A$2:$A$6,A3,Logs::Runs::$B$2:$B$6)",
+                "expected": 3.5
+              }
+            ]
+          ],
+          "column_widths": [
+            148,
+            130
+          ],
+          "row_height": 32,
+          "formats": {
+            "B2:B3": {
+              "kind": "currency",
+              "currency": "USD",
+              "decimals": 2,
+              "thousands": true
+            }
+          },
+          "styles": {
+            "A1:B1": {
+              "fill": "#08766F",
+              "color": "#FFFFFF",
+              "size": 12,
+              "bold": true,
+              "align": "left",
+              "vertical": "middle",
+              "inset": 7,
+              "wrap": false
+            },
+            "A2:A3": {
+              "fill": "#F0F5F8",
+              "color": "#102B3C",
+              "size": 11,
+              "bold": true,
+              "align": "left",
+              "vertical": "middle",
+              "inset": 7,
+              "wrap": false
+            },
+            "B2:B3": {
+              "fill": "#E0F2F0",
+              "color": "#08766F",
+              "size": 13,
+              "bold": true,
+              "align": "right",
+              "vertical": "middle",
+              "inset": 7,
+              "wrap": false
+            }
+          }
+        },
+        {
+          "name": "Reconciliation",
+          "header_columns": 1,
+          "position": [
+            310,
+            213
+          ],
+          "rows": [
+            [
+              "Check",
+              "Result"
+            ],
+            [
+              "Vendor sum",
+              {
+                "formula": "=SUM(Vendor cash::B2:B3)",
+                "expected": 9.5
+              }
+            ],
+            [
+              "Difference",
+              {
+                "formula": "=Production costs::B2-B2",
+                "expected": 0
+              }
+            ]
+          ],
+          "column_widths": [
+            164,
+            134
+          ],
+          "row_height": 32,
+          "formats": {
+            "B2:B3": {
+              "kind": "currency",
+              "currency": "USD",
+              "decimals": 2,
+              "thousands": true
+            }
+          },
+          "styles": {
+            "A1:B1": {
+              "fill": "#08766F",
+              "color": "#FFFFFF",
+              "size": 12,
+              "bold": true,
+              "align": "left",
+              "vertical": "middle",
+              "inset": 7,
+              "wrap": false
+            },
+            "A2:A3": {
+              "fill": "#F0F5F8",
+              "color": "#102B3C",
+              "size": 11,
+              "bold": true,
+              "align": "left",
+              "vertical": "middle",
+              "inset": 7,
+              "wrap": false
+            },
+            "B2:B3": {
+              "fill": "#E0F2F0",
+              "color": "#08766F",
+              "size": 13,
+              "bold": true,
+              "align": "right",
+              "vertical": "middle",
+              "inset": 7,
+              "wrap": false
+            }
+          }
+        }
+      ],
+      "tab_color": "#08766F"
+    }
+  ]
+}

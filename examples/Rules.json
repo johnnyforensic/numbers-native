@@ -1,0 +1,116 @@
+{
+  "sheets": [
+    {
+      "name": "Styles",
+      "tables": [
+        {
+          "name": "Grid",
+          "row_height": 37,
+          "column_widths": [
+            94,
+            165,
+            100,
+            106
+          ],
+          "rows": [
+            [
+              "Field",
+              "Value",
+              "Status",
+              "Threshold"
+            ],
+            [
+              "Units",
+              4200,
+              "Good",
+              7
+            ],
+            [
+              "Title",
+              "West",
+              "Check",
+              3
+            ],
+            [
+              "Date",
+              {
+                "date": "2026-05-01"
+              },
+              "Check",
+              9
+            ],
+            [
+              "Sum",
+              {
+                "formula": "=SUM(D2:D4)",
+                "expected": 19
+              },
+              null,
+              null
+            ],
+            [
+              "Notes",
+              "Samples",
+              null,
+              null
+            ],
+            [
+              "Details",
+              "Check threshold values",
+              null,
+              null
+            ]
+          ],
+          "formats": {
+            "B2": {
+              "kind": "custom_number",
+              "name": "Units",
+              "suffix": " units"
+            },
+            "B3": {
+              "kind": "custom_text",
+              "name": "Zone",
+              "suffix": " zone"
+            },
+            "B4": {
+              "kind": "custom_date",
+              "name": "Due",
+              "suffix": " due"
+            }
+          },
+          "merges": [
+            "B6:C6",
+            "B7:D7"
+          ],
+          "highlights": {
+            "D2:D4": [
+              {
+                "when": "gt",
+                "value": 6,
+                "fill": "#177B5A",
+                "color": "#FFFFFF",
+                "bold": true
+              },
+              {
+                "when": "lt",
+                "value": 4,
+                "fill": "#FCE9C3",
+                "color": "#864100",
+                "italic": true
+              }
+            ],
+            "C2:C4": [
+              {
+                "when": "text_is",
+                "value": "Check",
+                "fill": "#F9DEE5",
+                "color": "#842C45",
+                "bold": true
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

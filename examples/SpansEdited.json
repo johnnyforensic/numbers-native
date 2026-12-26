@@ -1,0 +1,258 @@
+{
+  "sheets": [
+    {
+      "name": "Source",
+      "tables": [
+        {
+          "name": "Lines",
+          "rows": [
+            [
+              "Name",
+              "Quantity",
+              "Rate"
+            ],
+            [
+              "Oak",
+              3,
+              3
+            ],
+            [
+              "Ash",
+              3,
+              5
+            ],
+            [
+              "Elm",
+              4,
+              7
+            ],
+            [
+              "Pine",
+              5,
+              9
+            ],
+            [
+              "Total",
+              100,
+              200
+            ]
+          ],
+          "header_columns": 1,
+          "footer_rows": 1,
+          "column_widths": [
+            98,
+            108,
+            91
+          ],
+          "row_height": 34
+        },
+        {
+          "name": "Local",
+          "rows": [
+            [
+              "Label",
+              "Named",
+              "Quantity",
+              "Rate"
+            ],
+            [
+              "Columns",
+              {
+                "formula": "=SUM(Lines::[[Quantity]])",
+                "expected": 15
+              },
+              {
+                "formula": "=SUM(Lines::B)",
+                "expected": 15
+              },
+              {
+                "formula": "=SUM(Lines::$C)",
+                "expected": 24
+              }
+            ],
+            [
+              "Row",
+              {
+                "formula": "=SUM(Lines::2)",
+                "expected": 6
+              },
+              {
+                "formula": "=SUM(Lines::$2)",
+                "expected": 6
+              },
+              {
+                "formula": "=SUM(Lines::3)",
+                "expected": 8
+              }
+            ],
+            [
+              "Combined",
+              {
+                "formula": "=SUM(Lines::B:C)",
+                "expected": 39
+              },
+              {
+                "formula": "=SUM(Lines::$B:$C)",
+                "expected": 39
+              },
+              {
+                "formula": "=SUM(Lines::C2:C5)",
+                "expected": 24
+              }
+            ],
+            [
+              "Repeat",
+              {
+                "formula": "=SUM(Lines::B2:B5)+SUM(Lines::B2:B5)",
+                "expected": 30
+              },
+              {
+                "formula": "=SUM(Lines::B)+SUM(Lines::B)",
+                "expected": 30
+              },
+              {
+                "formula": "=SUM(Lines::B,Lines::C)",
+                "expected": 39
+              }
+            ]
+          ],
+          "row_height": 30,
+          "column_widths": [
+            133,
+            112,
+            115,
+            121
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Report",
+      "tables": [
+        {
+          "name": "Audit",
+          "rows": [
+            [
+              "Label",
+              "First",
+              "Second",
+              "Third"
+            ],
+            [
+              "Columns",
+              {
+                "formula": "=SUM(Source::Lines::B)",
+                "expected": 15
+              },
+              {
+                "formula": "=SUM(Source::Lines::$B)",
+                "expected": 15
+              },
+              {
+                "formula": "=SUM(Source::Lines::[[Quantity]])",
+                "expected": 15
+              }
+            ],
+            [
+              "Rows",
+              {
+                "formula": "=SUM(Source::Lines::2)",
+                "expected": 6
+              },
+              {
+                "formula": "=SUM(Source::Lines::$2)",
+                "expected": 6
+              },
+              {
+                "formula": "=SUM(Source::Lines::2,Source::Lines::3)",
+                "expected": 14
+              }
+            ],
+            [
+              "Combined",
+              {
+                "formula": "=SUM(Source::Lines::B:C)",
+                "expected": 39
+              },
+              {
+                "formula": "=SUM(Source::Lines::$B:$C)",
+                "expected": 39
+              },
+              {
+                "formula": "=SUM(Source::Lines::B,Source::Lines::C)",
+                "expected": 39
+              }
+            ],
+            [
+              "Criteria",
+              {
+                "formula": "=SUMIF(Source::Lines::B,\">0\",Source::Lines::C)",
+                "expected": 24
+              },
+              {
+                "formula": "=COUNTIF(Source::Lines::B,\">2\")",
+                "expected": 4
+              },
+              {
+                "formula": "=AVERAGE(Source::Lines::B)",
+                "expected": 3.75
+              }
+            ],
+            [
+              "Ranges",
+              {
+                "formula": "=SUMIF(Source::Lines::B,\">0\",Source::Lines::B)",
+                "expected": 15
+              },
+              {
+                "formula": "=SUMIF(Source::Lines::B2:B5,\">0\",Source::Lines::B2:B5)",
+                "expected": 15
+              },
+              {
+                "formula": "=SUM(Source::Lines::[Quantity])",
+                "expected": 15
+              }
+            ],
+            [
+              "Lookup",
+              {
+                "formula": "=XLOOKUP(\"Oak\",Source::Lines::A,Source::Lines::B)",
+                "expected": 3
+              },
+              {
+                "formula": "=INDEX(Source::Lines::[Quantity],1)",
+                "expected": 3
+              },
+              {
+                "formula": "=SUMPRODUCT(Source::Lines::B,Source::Lines::C)",
+                "expected": 97
+              }
+            ],
+            [
+              "Cross",
+              {
+                "formula": "=SUM(Source::Local::B2:B3)",
+                "expected": 21
+              },
+              {
+                "formula": "=B2+B3",
+                "expected": 21
+              },
+              {
+                "formula": "=MAX(Source::Lines::B)-MIN(Source::Lines::B)",
+                "expected": 2
+              }
+            ]
+          ],
+          "row_height": 33,
+          "column_widths": [
+            130,
+            130,
+            130,
+            130
+          ]
+        }
+      ]
+    }
+  ]
+}

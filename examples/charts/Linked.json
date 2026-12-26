@@ -1,0 +1,202 @@
+{
+  "sheets": [
+    {
+      "name": "Intake",
+      "tables": [
+        {
+          "name": "Orders",
+          "rows": [
+            [
+              "Month",
+              "Closed",
+              "Open"
+            ],
+            [
+              "May",
+              12,
+              9
+            ],
+            [
+              "June",
+              18,
+              12
+            ],
+            [
+              "July",
+              26,
+              15
+            ]
+          ],
+          "column_widths": [
+            120,
+            104,
+            104
+          ],
+          "row_height": 31
+        }
+      ],
+      "charts": [
+        {
+          "type": "column",
+          "table": "Orders",
+          "box": [
+            55,
+            243,
+            324,
+            190
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Report",
+      "tables": [
+        {
+          "name": "Margin",
+          "rows": [
+            [
+              "Month",
+              "Net"
+            ],
+            [
+              "May",
+              {
+                "formula": "=Intake::Orders::B2+4",
+                "expected": 16
+              }
+            ],
+            [
+              "June",
+              30
+            ],
+            [
+              "July",
+              20
+            ],
+            [
+              "August",
+              25
+            ],
+            [
+              "September",
+              27
+            ]
+          ],
+          "column_widths": [
+            120,
+            110
+          ],
+          "row_height": 29
+        }
+      ],
+      "charts": [
+        {
+          "type": "bar",
+          "table": "Orders",
+          "box": [
+            55,
+            270,
+            324,
+            190
+          ],
+          "source_sheet": "Intake"
+        },
+        {
+          "type": "line",
+          "table": "Margin",
+          "box": [
+            470,
+            270,
+            324,
+            190
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Study",
+      "tables": [
+        {
+          "name": "Points",
+          "header_columns": 0,
+          "rows": [
+            [
+              "Week",
+              "Hours"
+            ],
+            [
+              1,
+              8
+            ],
+            [
+              2,
+              {
+                "formula": "=Intake::Orders::B2+1",
+                "expected": 13
+              }
+            ],
+            [
+              3,
+              14
+            ]
+          ]
+        },
+        {
+          "name": "Weight",
+          "header_columns": 0,
+          "rows": [
+            [
+              "Week",
+              "Hours",
+              "Score"
+            ],
+            [
+              1,
+              6,
+              5
+            ],
+            [
+              2,
+              8,
+              {
+                "formula": "=Intake::Orders::B2+3",
+                "expected": 15
+              }
+            ],
+            [
+              3,
+              9,
+              14
+            ]
+          ],
+          "position": [
+            420,
+            0
+          ]
+        }
+      ],
+      "charts": [
+        {
+          "type": "scatter",
+          "table": "Points",
+          "box": [
+            55,
+            240,
+            324,
+            190
+          ]
+        },
+        {
+          "type": "bubble",
+          "table": "Weight",
+          "box": [
+            470,
+            240,
+            324,
+            190
+          ]
+        }
+      ]
+    }
+  ]
+}

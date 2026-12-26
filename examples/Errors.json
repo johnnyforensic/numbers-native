@@ -1,0 +1,61 @@
+{
+  "sheets": [
+    {
+      "name": "Errors",
+      "tables": [
+        {
+          "name": "Division",
+          "rows": [
+            [
+              "Role",
+              "Input",
+              "Result",
+              "Protected",
+              "Detected"
+            ],
+            [
+              "Case",
+              2,
+              {
+                "formula": "=12/B2",
+                "expected": 6
+              },
+              {
+                "formula": "=IFERROR(C2,\"Check input\")",
+                "expected": 6
+              },
+              {
+                "formula": "=ISERROR(C2)",
+                "expected": false
+              }
+            ],
+            [
+              "Chain",
+              3,
+              {
+                "formula": "=C2*B3",
+                "expected": 18
+              },
+              {
+                "formula": "=IFERROR(C3,-1)",
+                "expected": 18
+              },
+              {
+                "formula": "=ISERROR(C3)",
+                "expected": false
+              }
+            ]
+          ],
+          "row_height": 34,
+          "column_widths": [
+            100,
+            92,
+            108,
+            148,
+            110
+          ]
+        }
+      ]
+    }
+  ]
+}

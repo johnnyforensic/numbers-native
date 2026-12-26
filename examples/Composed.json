@@ -1,0 +1,496 @@
+{
+  "sheets": [
+    {
+      "name": "Source",
+      "tables": [
+        {
+          "name": "Data",
+          "rows": [
+            [
+              "Code",
+              "Key",
+              "Units",
+              "Word",
+              "Day",
+              "Time",
+              "X",
+              "Y",
+              "Payment",
+              "Period",
+              "Flag",
+              "Amount",
+              "Chance"
+            ],
+            [
+              "A",
+              2,
+              1,
+              "ALPHA",
+              {
+                "date": "2024-02-29"
+              },
+              {
+                "date": "2024-02-29T13:04:05"
+              },
+              1,
+              3,
+              -100,
+              {
+                "date": "2021-01-01"
+              },
+              true,
+              5.5,
+              0.1
+            ],
+            [
+              "B",
+              4,
+              2,
+              "beta",
+              {
+                "date": "2024-03-04"
+              },
+              null,
+              2,
+              5,
+              110,
+              {
+                "date": "2022-01-01"
+              },
+              false,
+              null,
+              0.2
+            ],
+            [
+              "A",
+              6,
+              3,
+              null,
+              null,
+              null,
+              3,
+              7,
+              null,
+              null,
+              null,
+              null,
+              0.3
+            ],
+            [
+              "C",
+              8,
+              4,
+              null,
+              null,
+              null,
+              4,
+              9,
+              null,
+              null,
+              null,
+              null,
+              0.4
+            ]
+          ],
+          "row_height": 32,
+          "column_widths": [
+            68,
+            70,
+            72,
+            83,
+            123,
+            170,
+            48,
+            48,
+            100,
+            118,
+            60,
+            90,
+            85
+          ],
+          "formats": {
+            "L2": {
+              "kind": "currency",
+              "currency": "USD",
+              "decimals": 2
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Reference",
+      "tables": [
+        {
+          "name": "Results",
+          "rows": [
+            [
+              "No.",
+              "One",
+              "Two",
+              "Three",
+              "Four",
+              "Five"
+            ],
+            [
+              "1",
+              {
+                "formula": "=1+1",
+                "expected": 2
+              },
+              {
+                "formula": "=FORMULATEXT(B2)",
+                "expected": "=1+1"
+              },
+              {
+                "formula": "=REFERENCE.NAME(B2,0,1)",
+                "expected": "B2"
+              },
+              {
+                "formula": "=SUBTOTAL(9,Source::Data::B2:B5)",
+                "expected": 20
+              },
+              {
+                "formula": "=SUBTOTAL(109,Source::Data::B2:B5)",
+                "expected": 20
+              }
+            ],
+            [
+              "6",
+              {
+                "formula": "=PERMUT(4,Source::Data::B2)",
+                "expected": 12
+              },
+              {
+                "formula": "=PERMUTATIONA(4,Source::Data::B2)",
+                "expected": 16
+              },
+              {
+                "formula": "=ROUND(PHI(Source::Data::B2-2),6)",
+                "expected": 0.398942
+              },
+              {
+                "formula": "=(PROB(Source::Data::G2:G5,Source::Data::M2:M5,2,3))+Source::Data::B2-2",
+                "expected": 0.5
+              },
+              {
+                "formula": "=REGEX.EXTRACT(\"Batch-42\",\"[0-9]+\")",
+                "expected": "42"
+              }
+            ],
+            [
+              "11",
+              {
+                "formula": "=(COUNTIF(Source::Data::A2:A5,REGEX(\"^A\")))+Source::Data::B2-2",
+                "expected": 2
+              },
+              {
+                "formula": "=REGEX.EXTRACT(\"part17box21\",\"[0-9]+\",2)",
+                "expected": "21"
+              },
+              {
+                "formula": "=ARRAYTOTEXT(Source::Data::G2:G4,1)",
+                "expected": "{1;2;3}"
+              },
+              {
+                "formula": "=ARRAYTOTEXT(Source::Data::G2:G4)",
+                "expected": "1, 2, 3"
+              },
+              {
+                "formula": "=SUM(Source::Data::B2:B5)+SUM(Source::Data::B2:B5)",
+                "expected": 40
+              }
+            ]
+          ],
+          "column_widths": [
+            67,
+            112,
+            112,
+            112,
+            112,
+            112
+          ],
+          "row_height": 30
+        }
+      ]
+    },
+    {
+      "name": "Array checks",
+      "tables": [
+        {
+          "name": "Results",
+          "rows": [
+            [
+              "No.",
+              "One",
+              "Two",
+              "Three",
+              "Four",
+              "Five"
+            ],
+            [
+              "1",
+              {
+                "formula": "=SUM(FILTER(Source::Data::B2:B5,Source::Data::C2:C5<=2,0))",
+                "expected": 6
+              },
+              {
+                "formula": "=TEXTJOIN(\"/\",TRUE,UNIQUE(Source::Data::A2:A5))",
+                "expected": "A/B/C"
+              },
+              {
+                "formula": "=ARRAYTOTEXT(SORT(Source::Data::B2:B5,1,-1),1)",
+                "expected": "{8;6;4;2}"
+              },
+              {
+                "formula": "=ARRAYTOTEXT(SORTBY(Source::Data::B2:B5,Source::Data::C2:C5,-1),1)",
+                "expected": "{8;6;4;2}"
+              },
+              {
+                "formula": "=SUM(TAKE(Source::Data::B2:B5,2))",
+                "expected": 6
+              }
+            ],
+            [
+              "6",
+              {
+                "formula": "=SUM(DROP(Source::Data::B2:B5,-1))",
+                "expected": 12
+              },
+              {
+                "formula": "=SUM(CHOOSECOLS(Source::Data::B2:C5,1))",
+                "expected": 20
+              },
+              {
+                "formula": "=SUM(CHOOSEROWS(Source::Data::B2:B5,1,3))",
+                "expected": 8
+              },
+              {
+                "formula": "=ARRAYTOTEXT(TRANSPOSE(Source::Data::G2:G5),1)",
+                "expected": "{1,2,3,4}"
+              },
+              {
+                "formula": "=ARRAYTOTEXT(HSTACK(Source::Data::G2:G3,Source::Data::H2:H3),1)",
+                "expected": "{1,3;2,5}"
+              }
+            ],
+            [
+              "11",
+              {
+                "formula": "=ARRAYTOTEXT(VSTACK(Source::Data::G2:G3,Source::Data::H2:H3),1)",
+                "expected": "{1;2;3;5}"
+              },
+              {
+                "formula": "=ARRAYTOTEXT(TOCOL(Source::Data::G2:H3),1)",
+                "expected": "{1;3;2;5}"
+              },
+              {
+                "formula": "=ARRAYTOTEXT(TOROW(Source::Data::G2:H3),1)",
+                "expected": "{1,3,2,5}"
+              },
+              {
+                "formula": "=ARRAYTOTEXT(WRAPCOLS(Source::Data::G2:G5,2),1)",
+                "expected": "{1,3;2,4}"
+              },
+              {
+                "formula": "=ARRAYTOTEXT(WRAPROWS(Source::Data::G2:G5,2),1)",
+                "expected": "{1,2;3,4}"
+              }
+            ],
+            [
+              "16",
+              {
+                "formula": "=ARRAYTOTEXT(EXPAND(Source::Data::G2:G3,3,2,0),1)",
+                "expected": "{1,0;2,0;0,0}"
+              },
+              {
+                "formula": "=ARRAYTOTEXT(SEQUENCE(2,2,2,2),1)",
+                "expected": "{2,4;6,8}"
+              },
+              {
+                "formula": "=SUM(SEQUENCE(2,3,Source::Data::B2,1))",
+                "expected": 27
+              },
+              {
+                "formula": "=TEXTJOIN(\"/\",TRUE,TEXTSPLIT(\"A|B|C\",\"|\"))",
+                "expected": "A/B/C"
+              },
+              {
+                "formula": "=ARRAYTOTEXT(MUNIT(2),1)",
+                "expected": "{1,0;0,1}"
+              }
+            ],
+            [
+              "21",
+              {
+                "formula": "=(ROUND(SUM(MINVERSE(Source::Data::G2:H3)),5))+Source::Data::B2-2",
+                "expected": -1
+              },
+              {
+                "formula": "=ARRAYTOTEXT(MMULT(Source::Data::G2:H3,Source::Data::C2:C3),1)",
+                "expected": "{7;12}"
+              },
+              {
+                "formula": "=ARRAYTOTEXT(FREQUENCY(Source::Data::G2:G5,Source::Data::C3:C4),1)",
+                "expected": "{2;1;1}"
+              },
+              {
+                "formula": "=(SUM(UNION.RANGES(FALSE,Source::Data::G2:G3,Source::Data::G4:G5)))+Source::Data::B2-2",
+                "expected": 10
+              },
+              {
+                "formula": "=(SUM(INTERSECT.RANGES(Source::Data::G2:G4,Source::Data::G3:G5)))+Source::Data::B2-2",
+                "expected": 5
+              }
+            ],
+            [
+              "26",
+              {
+                "formula": "=(ROUND(SUM(LINEST(Source::Data::H2:H5,Source::Data::G2:G5,TRUE,FALSE)),6))+Source::Data::B2-2",
+                "expected": 3
+              },
+              {
+                "formula": "=SUM(FILTER(Source::Data::B2:B5,Source::Data::A2:A5=\"A\",0))",
+                "expected": 8
+              },
+              {
+                "formula": "=SUM(FILTER(Source::Data::B2:B5,Source::Data::C2:C5>10,0))",
+                "expected": 0
+              },
+              {
+                "formula": "=(COUNTA(UNIQUE(Source::Data::A2:A5)))+Source::Data::B2-2",
+                "expected": 3
+              },
+              {
+                "formula": "=SUM(TRANSPOSE(Source::Data::B2:B5))",
+                "expected": 20
+              }
+            ]
+          ],
+          "column_widths": [
+            67,
+            112,
+            112,
+            112,
+            112,
+            112
+          ],
+          "row_height": 30
+        }
+      ]
+    },
+    {
+      "name": "Period checks",
+      "tables": [
+        {
+          "name": "Results",
+          "rows": [
+            [
+              "No.",
+              "One",
+              "Two",
+              "Three",
+              "Four",
+              "Five"
+            ],
+            [
+              "1",
+              {
+                "formula": "=(ACCRINT(DATE(2023,1,1),DATE(2024,1,1),DATE(2023,7,1),0.1,100,1,0))+Source::Data::B2-2",
+                "expected": 5
+              },
+              {
+                "formula": "=(ACCRINTM(DATE(2023,1,1),DATE(2023,7,1),0.1,100,0))+Source::Data::B2-2",
+                "expected": 5
+              },
+              {
+                "formula": "=(ROUND(BONDDURATION(DATE(2023,1,1),DATE(2024,1,1),0.1,0.1,1,0),6))+Source::Data::B2-2",
+                "expected": 1
+              },
+              {
+                "formula": "=(ROUND(BONDMDURATION(DATE(2023,1,1),DATE(2024,1,1),0.1,0.1,1,0),6))+Source::Data::B2-2",
+                "expected": 0.909091
+              },
+              {
+                "formula": "=(COUPDAYBS(DATE(2023,7,1),DATE(2024,1,1),1,0))+Source::Data::B2-2",
+                "expected": 180
+              }
+            ],
+            [
+              "6",
+              {
+                "formula": "=(COUPDAYS(DATE(2023,7,1),DATE(2024,1,1),1,0))+Source::Data::B2-2",
+                "expected": 360
+              },
+              {
+                "formula": "=(COUPDAYSNC(DATE(2023,7,1),DATE(2024,1,1),1,0))+Source::Data::B2-2",
+                "expected": 180
+              },
+              {
+                "formula": "=(COUPNUM(DATE(2023,7,1),DATE(2024,1,1),1,0))+Source::Data::B2-2",
+                "expected": 1
+              },
+              {
+                "formula": "=(ROUND(DISC(DATE(2023,1,1),DATE(2024,1,1),90,100,0),6))+Source::Data::B2-2",
+                "expected": 0.1
+              },
+              {
+                "formula": "=(ROUND(INTRATE(DATE(2023,1,1),DATE(2024,1,1),100,110,0),6))+Source::Data::B2-2",
+                "expected": 0.1
+              }
+            ],
+            [
+              "11",
+              {
+                "formula": "=(ROUND(PRICE(DATE(2023,1,1),DATE(2024,1,1),0.1,0.1,100,1,0),6))+Source::Data::B2-2",
+                "expected": 100
+              },
+              {
+                "formula": "=(ROUND(PRICEDISC(DATE(2023,1,1),DATE(2024,1,1),0.1,100,0),6))+Source::Data::B2-2",
+                "expected": 90
+              },
+              {
+                "formula": "=(ROUND(PRICEMAT(DATE(2023,1,1),DATE(2024,1,1),DATE(2022,7,1),0.1,0.1,0),6))+Source::Data::B2-2",
+                "expected": 99.545455
+              },
+              {
+                "formula": "=(ROUND(RECEIVED(DATE(2023,1,1),DATE(2024,1,1),90,0.1,0),6))+Source::Data::B2-2",
+                "expected": 100
+              },
+              {
+                "formula": "=(ROUND(YIELD(DATE(2023,1,1),DATE(2024,1,1),0.1,100,100,1,0),6))+Source::Data::B2-2",
+                "expected": 0.1
+              }
+            ],
+            [
+              "16",
+              {
+                "formula": "=(ROUND(YIELDDISC(DATE(2023,1,1),DATE(2024,1,1),100,110,0),6))+Source::Data::B2-2",
+                "expected": 0.1
+              },
+              {
+                "formula": "=(ROUND(YIELDMAT(DATE(2023,1,1),DATE(2024,1,1),DATE(2022,7,1),0.1,100,0),6))+Source::Data::B2-2",
+                "expected": 0.095238
+              },
+              {
+                "formula": "=1+Source::Data::B2",
+                "expected": 3
+              },
+              null,
+              null
+            ]
+          ],
+          "column_widths": [
+            67,
+            112,
+            112,
+            112,
+            112,
+            112
+          ],
+          "row_height": 30
+        }
+      ]
+    }
+  ]
+}

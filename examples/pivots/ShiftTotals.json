@@ -1,0 +1,71 @@
+{
+  "no_errors": true,
+  "pending_recalculation": false,
+  "cells": [
+    {
+      "sheet": "Activity",
+      "table": "Shifts",
+      "cell": "D2",
+      "value": 15.5,
+      "formula": false
+    },
+    {
+      "sheet": "Activity",
+      "table": "Shifts",
+      "cell": "D3",
+      "value": 21,
+      "formula": false
+    },
+    {
+      "sheet": "Activity",
+      "table": "Shifts",
+      "cell": "D4",
+      "value": 5,
+      "formula": false
+    },
+    {
+      "sheet": "Activity",
+      "table": "Shifts",
+      "cell": "D5",
+      "value": 40.75,
+      "formula": false
+    },
+    {
+      "sheet": "Activity",
+      "table": "Shifts",
+      "cell": "D6",
+      "value": 23,
+      "formula": false
+    },
+    {
+      "sheet": "Activity",
+      "table": "Shifts",
+      "cell": "D7",
+      "value": 1.75,
+      "formula": false
+    },
+    {
+      "sheet": "Activity",
+      "table": "Shifts",
+      "cell": "D8",
+      "value": 12,
+      "formula": false
+    }
+  ],
+  "pivots": [
+    {
+      "sheet": "Shifts Pivot",
+      "table": "Shifts Pivot",
+      "source_sheet": "Activity",
+      "source_table": "Shifts",
+      "row": "Team",
+      "sum": "Cost",
+      "values": {
+        "East": 40.75,
+        "North": 38.5,
+        "South": 34.75,
+        "West": 5
+      }
+    }
+  ]
+}

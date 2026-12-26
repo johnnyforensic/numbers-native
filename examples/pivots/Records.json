@@ -1,0 +1,12 @@
+{
+  "sheets":[
+    {"name":"Source","tables":[{"name":"Records","rows":[
+      ["Group","Units","Value"],
+      ["Blue",2,27],
+      ["Amber",1,13],
+      ["Blue",3,20],
+      ["Gold",4,49],
+      ["Amber",5,35]
+    ],"row_height":28,"column_widths":[150,112,112]}]}
+  ]
+}

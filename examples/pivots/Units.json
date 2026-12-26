@@ -1,0 +1,19 @@
+{
+  "no_errors": true,
+  "pending_recalculation": false,
+  "pivots": [
+    {
+      "sheet": "Records Pivot",
+      "table": "Records Pivot",
+      "source_sheet": "Source",
+      "source_table": "Records",
+      "row": "Group",
+      "sum": "Units",
+      "values": {
+        "Amber": 6,
+        "Blue": 5,
+        "Gold": 4
+      }
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "tables": {
+    "Logs-Runs.csv": [
+      6,
+      5
+    ],
+    "Runs Pivot-Runs Pivot.csv": [
+      6,
+      2
+    ],
+    "Summary-Production costs.csv": [
+      4,
+      3
+    ],
+    "Summary-Reconciliation.csv": [
+      3,
+      2
+    ],
+    "Summary-Vendor cash.csv": [
+      3,
+      2
+    ]
+  },
+  "rows": [
+    {
+      "file": "Logs-Runs.csv",
+      "row": 5,
+      "values": [
+        "Song service",
+        "$0.00",
+        "18",
+        "Plan credits",
+        "Included in plan"
+      ]
+    },
+    {
+      "file": "Logs-Runs.csv",
+      "row": 6,
+      "values": [
+        "Dialogue service",
+        "",
+        "",
+        "Unknown",
+        "Awaiting quote"
+      ]
+    },
+    {
+      "file": "Runs Pivot-Runs Pivot.csv",
+      "row": 6,
+      "values": [
+        "Grand Total",
+        "$7.50"
+      ]
+    }
+  ]
+}

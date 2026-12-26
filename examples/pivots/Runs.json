@@ -1,0 +1,142 @@
+{
+  "sheets": [
+    {
+      "name": "Logs",
+      "tables": [
+        {
+          "name": "Runs",
+          "header_columns": 1,
+          "rows": [
+            [
+              "Vendor",
+              "Cash",
+              "Credits",
+              "Status",
+              "Production note"
+            ],
+            [
+              "Render A",
+              2.4,
+              null,
+              "Confirmed",
+              "Opening shot"
+            ],
+            [
+              "Render A",
+              1.6,
+              null,
+              "Confirmed",
+              "Cutaway"
+            ],
+            [
+              "Render B",
+              3.5,
+              null,
+              "Confirmed",
+              "Closing shot"
+            ],
+            [
+              "Song service",
+              0,
+              18,
+              "Plan credits",
+              "Included in plan"
+            ],
+            [
+              "Dialogue service",
+              null,
+              null,
+              "Unknown",
+              "Awaiting quote"
+            ]
+          ],
+          "column_widths": [
+            158,
+            94,
+            84,
+            130,
+            182
+          ],
+          "row_heights": [
+            34,
+            32,
+            32,
+            32,
+            32,
+            32
+          ],
+          "formats": {
+            "B2:B6": {
+              "kind": "currency",
+              "currency": "USD",
+              "decimals": 2,
+              "thousands": true
+            }
+          },
+          "styles": {
+            "A1:E1": {
+              "fill": "#102B3C",
+              "color": "#FFFFFF",
+              "size": 12,
+              "bold": true,
+              "align": "left",
+              "vertical": "middle",
+              "inset": 7,
+              "wrap": false
+            },
+            "A2:A6": {
+              "fill": "#F0F5F8",
+              "color": "#102B3C",
+              "size": 11,
+              "bold": true,
+              "align": "left",
+              "vertical": "middle",
+              "inset": 7,
+              "wrap": false
+            },
+            "B2:B4": {
+              "fill": "#E0F2F0",
+              "color": "#08766F",
+              "size": 12,
+              "bold": true,
+              "align": "right",
+              "vertical": "middle",
+              "inset": 7,
+              "wrap": false
+            },
+            "C5": {
+              "fill": "#E0F2F0",
+              "color": "#08766F",
+              "size": 12,
+              "bold": true,
+              "align": "right",
+              "vertical": "middle",
+              "inset": 7,
+              "wrap": false
+            },
+            "D6:E6": {
+              "fill": "#FBEFD7",
+              "color": "#81550A",
+              "size": 11,
+              "bold": true,
+              "align": "left",
+              "vertical": "middle",
+              "inset": 7,
+              "wrap": false
+            },
+            "D2:D4": {
+              "fill": "#FFFFFF",
+              "color": "#08766F",
+              "size": 11,
+              "bold": false,
+              "align": "left",
+              "vertical": "middle",
+              "inset": 7,
+              "wrap": false
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

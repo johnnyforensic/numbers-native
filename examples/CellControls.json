@@ -1,0 +1,102 @@
+{
+  "sheets": [
+    {
+      "name": "Forms",
+      "tables": [
+        {
+          "name": "Options",
+          "rows": [
+            [
+              "Feature",
+              "Value",
+              "Response"
+            ],
+            [
+              "Checkbox",
+              true,
+              {
+                "formula": "=IF(B2,1,0)",
+                "expected": 1
+              }
+            ],
+            [
+              "Stars",
+              3,
+              {
+                "formula": "=B3*2",
+                "expected": 6
+              }
+            ],
+            [
+              "Slider",
+              40,
+              {
+                "formula": "=B4+2",
+                "expected": 42
+              }
+            ],
+            [
+              "Stepper",
+              5,
+              {
+                "formula": "=B5+1",
+                "expected": 6
+              }
+            ],
+            [
+              "Menu",
+              "Silver",
+              {
+                "formula": "=LEN(B6)",
+                "expected": 6
+              }
+            ],
+            [
+              "Text",
+              "Editorial",
+              null
+            ],
+            [
+              "Web",
+              "https://example.org/",
+              null
+            ]
+          ],
+          "row_height": 39,
+          "column_widths": [
+            125,
+            230,
+            140
+          ],
+          "controls": {
+            "B2": "checkbox",
+            "B3": "rating",
+            "B4": {
+              "kind": "slider",
+              "minimum": 0,
+              "maximum": 100,
+              "increment": 5
+            },
+            "B5": {
+              "kind": "stepper",
+              "minimum": 0,
+              "maximum": 20,
+              "increment": 1
+            },
+            "B6": {
+              "kind": "popup",
+              "choices": [
+                "Silver",
+                "Gold",
+                "Bronze"
+              ]
+            }
+          },
+          "formats": {
+            "C3": "number"
+          }
+        }
+      ]
+    }
+  ]
+}

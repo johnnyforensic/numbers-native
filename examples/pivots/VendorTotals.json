@@ -1,0 +1,71 @@
+{
+  "no_errors": true,
+  "pending_recalculation": false,
+  "cells": [
+    {
+      "sheet": "Logs",
+      "table": "Runs",
+      "cell": "B2",
+      "value": 2.4,
+      "formula": false
+    },
+    {
+      "sheet": "Logs",
+      "table": "Runs",
+      "cell": "B3",
+      "value": 1.6,
+      "formula": false
+    },
+    {
+      "sheet": "Logs",
+      "table": "Runs",
+      "cell": "B4",
+      "value": 3.5,
+      "formula": false
+    },
+    {
+      "sheet": "Logs",
+      "table": "Runs",
+      "cell": "B5",
+      "value": 0,
+      "formula": false
+    },
+    {
+      "sheet": "Logs",
+      "table": "Runs",
+      "cell": "C5",
+      "value": 18,
+      "formula": false
+    },
+    {
+      "sheet": "Logs",
+      "table": "Runs",
+      "cell": "B6",
+      "value": null,
+      "formula": false
+    },
+    {
+      "sheet": "Logs",
+      "table": "Runs",
+      "cell": "D6",
+      "value": "Unknown",
+      "formula": false
+    }
+  ],
+  "pivots": [
+    {
+      "sheet": "Runs Pivot",
+      "table": "Runs Pivot",
+      "source_sheet": "Logs",
+      "source_table": "Runs",
+      "row": "Vendor",
+      "sum": "Cash",
+      "values": {
+        "Render A": 4,
+        "Render B": 3.5,
+        "Song service": 0,
+        "Dialogue service": 0
+      }
+    }
+  ]
+}

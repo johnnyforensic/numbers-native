@@ -1,0 +1,229 @@
+{
+  "layout": "one_page_per_sheet",
+  "exclude": [
+    "#REF!",
+    "#DIV/0!",
+    "####"
+  ],
+  "pages": [
+    {
+      "contains": [
+        "Vendor Cash Credits Status Production note",
+        "Render A $2.40",
+        "Render A $1.60",
+        "Render B $3.50",
+        "Song service $0.00 18 Plan credits",
+        "Dialogue service Unknown Awaiting quote"
+      ]
+    },
+    {
+      "contains": [
+        "Runs Pivot",
+        "Vendor Cash (Sum)",
+        "Dialogue service 0",
+        "Render A $4.00",
+        "Render B $3.50",
+        "Grand Total $7.50",
+        "Dialogue is awaiting a quote.",
+        "Pivot Options › Refresh."
+      ]
+    },
+    {
+      "contains": [
+        "Production costs",
+        "Confirmed cash $7.50",
+        "Plan credits 18",
+        "Unpriced runs 1",
+        "Vendor cash",
+        "Reconciliation",
+        "Difference $0.00",
+        "$0.00 $1.00 $2.00 $3.00 $4.00"
+      ]
+    }
+  ],
+  "expect": {
+    "no_errors": true,
+    "pending_recalculation": false,
+    "cells": [
+      {
+        "sheet": "Logs",
+        "table": "Runs",
+        "cell": "A2",
+        "value": "Render A",
+        "formula": false
+      },
+      {
+        "sheet": "Logs",
+        "table": "Runs",
+        "cell": "A3",
+        "value": "Render A",
+        "formula": false
+      },
+      {
+        "sheet": "Logs",
+        "table": "Runs",
+        "cell": "A4",
+        "value": "Render B",
+        "formula": false
+      },
+      {
+        "sheet": "Logs",
+        "table": "Runs",
+        "cell": "A5",
+        "value": "Song service",
+        "formula": false
+      },
+      {
+        "sheet": "Logs",
+        "table": "Runs",
+        "cell": "A6",
+        "value": "Dialogue service",
+        "formula": false
+      },
+      {
+        "sheet": "Logs",
+        "table": "Runs",
+        "cell": "B2",
+        "value": 2.4,
+        "formula": false
+      },
+      {
+        "sheet": "Logs",
+        "table": "Runs",
+        "cell": "B3",
+        "value": 1.6,
+        "formula": false
+      },
+      {
+        "sheet": "Logs",
+        "table": "Runs",
+        "cell": "B4",
+        "value": 3.5,
+        "formula": false
+      },
+      {
+        "sheet": "Logs",
+        "table": "Runs",
+        "cell": "B5",
+        "value": 0,
+        "formula": false
+      },
+      {
+        "sheet": "Logs",
+        "table": "Runs",
+        "cell": "B6",
+        "value": null,
+        "formula": false,
+        "kind": "blank"
+      },
+      {
+        "sheet": "Logs",
+        "table": "Runs",
+        "cell": "D5",
+        "value": "Plan credits",
+        "formula": false
+      },
+      {
+        "sheet": "Logs",
+        "table": "Runs",
+        "cell": "C5",
+        "value": 18,
+        "formula": false
+      },
+      {
+        "sheet": "Logs",
+        "table": "Runs",
+        "cell": "D6",
+        "value": "Unknown",
+        "formula": false
+      },
+      {
+        "sheet": "Summary",
+        "table": "Production costs",
+        "cell": "B2",
+        "value": 7.5,
+        "expression": "=SUMIF(Logs::Runs::D2:D6,\"Confirmed\",Logs::Runs::B2:B6)",
+        "formula": true
+      },
+      {
+        "sheet": "Summary",
+        "table": "Production costs",
+        "cell": "B3",
+        "value": 18,
+        "expression": "=SUM(Logs::Runs::C2:C6)",
+        "formula": true
+      },
+      {
+        "sheet": "Summary",
+        "table": "Production costs",
+        "cell": "B4",
+        "value": 1,
+        "expression": "=COUNTIF(Logs::Runs::D2:D6,\"Unknown\")",
+        "formula": true
+      },
+      {
+        "sheet": "Summary",
+        "table": "Vendor cash",
+        "cell": "B2",
+        "value": 4,
+        "expression": "=SUMIF(Logs::Runs::$A$2:$A$6,A2,Logs::Runs::$B$2:$B$6)",
+        "formula": true
+      },
+      {
+        "sheet": "Summary",
+        "table": "Vendor cash",
+        "cell": "B3",
+        "value": 3.5,
+        "expression": "=SUMIF(Logs::Runs::$A$2:$A$6,A3,Logs::Runs::$B$2:$B$6)",
+        "formula": true
+      },
+      {
+        "sheet": "Summary",
+        "table": "Reconciliation",
+        "cell": "B2",
+        "value": 7.5,
+        "expression": "=SUM(Summary::Vendor cash::B2:B3)",
+        "formula": true
+      },
+      {
+        "sheet": "Summary",
+        "table": "Reconciliation",
+        "cell": "B3",
+        "value": 0,
+        "expression": "=Summary::Production costs::B2-B2",
+        "formula": true
+      }
+    ],
+    "pivots": [
+      {
+        "sheet": "Runs Pivot",
+        "table": "Runs Pivot",
+        "source_sheet": "Logs",
+        "source_table": "Runs",
+        "row": "Vendor",
+        "sum": "Cash",
+        "values": {
+          "Render A": 4,
+          "Render B": 3.5
+        }
+      }
+    ],
+    "charts": [
+      {
+        "sheet": "Summary",
+        "source_sheet": "Summary",
+        "source_table": "Vendor cash",
+        "column": "B",
+        "type": "bar",
+        "labels": [
+          "Render A",
+          "Render B"
+        ],
+        "values": [
+          4,
+          3.5
+        ]
+      }
+    ]
+  }
+}

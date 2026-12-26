@@ -1,0 +1,7139 @@
+{
+  "build": "7052.0.68",
+  "function_arities": {
+    "ABS": [
+      1
+    ],
+    "ACCRINT": [
+      7
+    ],
+    "ACCRINTM": [
+      5
+    ],
+    "ACOS": [
+      1
+    ],
+    "ACOSH": [
+      1
+    ],
+    "ACOT": [
+      1
+    ],
+    "ACOTH": [
+      1
+    ],
+    "ADDRESS": [
+      3
+    ],
+    "AND": [
+      2
+    ],
+    "AREAS": [
+      1
+    ],
+    "ARRAYTOTEXT": [
+      1,
+      2
+    ],
+    "ASIN": [
+      1
+    ],
+    "ASINH": [
+      1
+    ],
+    "ATAN": [
+      1
+    ],
+    "ATAN2": [
+      2
+    ],
+    "ATANH": [
+      1
+    ],
+    "AVEDEV": [
+      1
+    ],
+    "AVERAGE": [
+      1
+    ],
+    "AVERAGEA": [
+      1
+    ],
+    "AVERAGEIF": [
+      3
+    ],
+    "AVERAGEIFS": [
+      5
+    ],
+    "BASETONUM": [
+      2
+    ],
+    "BESSELJ": [
+      2
+    ],
+    "BESSELY": [
+      2
+    ],
+    "BETADIST": [
+      3
+    ],
+    "BETAINV": [
+      3
+    ],
+    "BIN2DEC": [
+      1
+    ],
+    "BIN2HEX": [
+      1
+    ],
+    "BIN2OCT": [
+      1
+    ],
+    "BINOMDIST": [
+      4
+    ],
+    "BITAND": [
+      2
+    ],
+    "BITLSHIFT": [
+      2
+    ],
+    "BITOR": [
+      2
+    ],
+    "BITRSHIFT": [
+      2
+    ],
+    "BITXOR": [
+      2
+    ],
+    "BONDDURATION": [
+      6
+    ],
+    "BONDMDURATION": [
+      6
+    ],
+    "CEILING": [
+      2
+    ],
+    "CHAR": [
+      1
+    ],
+    "CHIDIST": [
+      2
+    ],
+    "CHIINV": [
+      2
+    ],
+    "CHITEST": [
+      2
+    ],
+    "CHOOSE": [
+      4
+    ],
+    "CHOOSECOLS": [
+      2
+    ],
+    "CHOOSEROWS": [
+      3
+    ],
+    "CLEAN": [
+      1
+    ],
+    "CODE": [
+      1
+    ],
+    "COLUMN": [
+      1
+    ],
+    "COLUMNS": [
+      1
+    ],
+    "COMBIN": [
+      2
+    ],
+    "COMBINA": [
+      2
+    ],
+    "CONCAT": [
+      3
+    ],
+    "CONCATENATE": [
+      3
+    ],
+    "CONFIDENCE": [
+      3
+    ],
+    "CONVERT": [
+      3
+    ],
+    "CORREL": [
+      2
+    ],
+    "COS": [
+      1
+    ],
+    "COSH": [
+      1
+    ],
+    "COT": [
+      1
+    ],
+    "COTH": [
+      1
+    ],
+    "COUNT": [
+      1,
+      2
+    ],
+    "COUNTA": [
+      1,
+      2
+    ],
+    "COUNTBLANK": [
+      1
+    ],
+    "COUNTIF": [
+      2
+    ],
+    "COUNTIFS": [
+      4
+    ],
+    "COUNTMATCHES": [
+      2
+    ],
+    "COUPDAYBS": [
+      4
+    ],
+    "COUPDAYS": [
+      4
+    ],
+    "COUPDAYSNC": [
+      4
+    ],
+    "COUPNUM": [
+      4
+    ],
+    "COVAR": [
+      2
+    ],
+    "CRITBINOM": [
+      3
+    ],
+    "CSC": [
+      1
+    ],
+    "CSCH": [
+      1
+    ],
+    "CUMIPMT": [
+      6
+    ],
+    "CUMPRINC": [
+      6
+    ],
+    "CURRENCYCODE": [
+      1
+    ],
+    "DATE": [
+      3
+    ],
+    "DATEDIF": [
+      3
+    ],
+    "DATEVALUE": [
+      1
+    ],
+    "DAY": [
+      1
+    ],
+    "DAYNAME": [
+      1
+    ],
+    "DAYS": [
+      2
+    ],
+    "DAYS360": [
+      3
+    ],
+    "DB": [
+      5
+    ],
+    "DDB": [
+      5
+    ],
+    "DEC2BIN": [
+      1
+    ],
+    "DEC2HEX": [
+      1
+    ],
+    "DEC2OCT": [
+      1
+    ],
+    "DEGREES": [
+      1
+    ],
+    "DELTA": [
+      2
+    ],
+    "DEVSQ": [
+      1
+    ],
+    "DISC": [
+      5
+    ],
+    "DOLLAR": [
+      2
+    ],
+    "DROP": [
+      2
+    ],
+    "DUR2DAYS": [
+      1
+    ],
+    "DUR2HOURS": [
+      1
+    ],
+    "DUR2MILLISECONDS": [
+      1
+    ],
+    "DUR2MINUTES": [
+      1
+    ],
+    "DUR2SECONDS": [
+      1
+    ],
+    "DUR2WEEKS": [
+      1
+    ],
+    "DURATION": [
+      6
+    ],
+    "EDATE": [
+      2
+    ],
+    "EFFECT": [
+      2
+    ],
+    "EOMONTH": [
+      2
+    ],
+    "ERF": [
+      1
+    ],
+    "ERFC": [
+      1
+    ],
+    "EVEN": [
+      1
+    ],
+    "EXACT": [
+      2
+    ],
+    "EXP": [
+      1
+    ],
+    "EXPAND": [
+      4
+    ],
+    "EXPONDIST": [
+      3
+    ],
+    "FACT": [
+      1
+    ],
+    "FACTDOUBLE": [
+      1
+    ],
+    "FALSE": [
+      0
+    ],
+    "FDIST": [
+      3
+    ],
+    "FILTER": [
+      3
+    ],
+    "FIND": [
+      2
+    ],
+    "FINV": [
+      3
+    ],
+    "FISHER": [
+      1
+    ],
+    "FISHERINV": [
+      1
+    ],
+    "FIXED": [
+      3
+    ],
+    "FLOOR": [
+      2
+    ],
+    "FORECAST": [
+      3
+    ],
+    "FORMULATEXT": [
+      1
+    ],
+    "FREQUENCY": [
+      2
+    ],
+    "FV": [
+      3,
+      5
+    ],
+    "GAMMA": [
+      1
+    ],
+    "GAMMADIST": [
+      4
+    ],
+    "GAMMAINV": [
+      3
+    ],
+    "GAMMALN": [
+      1
+    ],
+    "GCD": [
+      2
+    ],
+    "GEOMEAN": [
+      2
+    ],
+    "GESTEP": [
+      2
+    ],
+    "HARMEAN": [
+      2
+    ],
+    "HEX2BIN": [
+      1
+    ],
+    "HEX2DEC": [
+      1
+    ],
+    "HEX2OCT": [
+      1
+    ],
+    "HLOOKUP": [
+      4
+    ],
+    "HOUR": [
+      1
+    ],
+    "HSTACK": [
+      2
+    ],
+    "IF": [
+      3
+    ],
+    "IFERROR": [
+      2
+    ],
+    "IFS": [
+      6
+    ],
+    "INDEX": [
+      2,
+      3
+    ],
+    "INT": [
+      1
+    ],
+    "INTERCEPT": [
+      2
+    ],
+    "INTERSECT.RANGES": [
+      2
+    ],
+    "INTRATE": [
+      5
+    ],
+    "IPMT": [
+      6
+    ],
+    "IRR": [
+      2
+    ],
+    "ISBLANK": [
+      1
+    ],
+    "ISDATE": [
+      1
+    ],
+    "ISERROR": [
+      1
+    ],
+    "ISEVEN": [
+      1
+    ],
+    "ISNUMBER": [
+      1
+    ],
+    "ISNUMBERORDATE": [
+      1
+    ],
+    "ISODD": [
+      1
+    ],
+    "ISOWEEKNUM": [
+      1
+    ],
+    "ISPMT": [
+      4
+    ],
+    "ISTEXT": [
+      1
+    ],
+    "LARGE": [
+      2
+    ],
+    "LCM": [
+      2
+    ],
+    "LEFT": [
+      2
+    ],
+    "LEN": [
+      1
+    ],
+    "LINEST": [
+      4
+    ],
+    "LN": [
+      1
+    ],
+    "LOG": [
+      2
+    ],
+    "LOG10": [
+      1
+    ],
+    "LOGINV": [
+      3
+    ],
+    "LOGNORMDIST": [
+      3
+    ],
+    "LOOKUP": [
+      3
+    ],
+    "LOWER": [
+      1
+    ],
+    "MATCH": [
+      3
+    ],
+    "MAX": [
+      1
+    ],
+    "MAXA": [
+      1
+    ],
+    "MAXIFS": [
+      5
+    ],
+    "MDETERM": [
+      1
+    ],
+    "MEDIAN": [
+      1
+    ],
+    "MID": [
+      3
+    ],
+    "MIN": [
+      1
+    ],
+    "MINA": [
+      1
+    ],
+    "MINIFS": [
+      3
+    ],
+    "MINUTE": [
+      1
+    ],
+    "MINVERSE": [
+      1
+    ],
+    "MIRR": [
+      3
+    ],
+    "MMULT": [
+      2
+    ],
+    "MOD": [
+      2
+    ],
+    "MODE": [
+      5
+    ],
+    "MONTH": [
+      1
+    ],
+    "MONTHNAME": [
+      1
+    ],
+    "MROUND": [
+      2
+    ],
+    "MULTINOMIAL": [
+      2
+    ],
+    "MUNIT": [
+      1
+    ],
+    "NEGBINOMDIST": [
+      3
+    ],
+    "NETWORKDAYS": [
+      2
+    ],
+    "NOMINAL": [
+      2
+    ],
+    "NORMDIST": [
+      4
+    ],
+    "NORMINV": [
+      3
+    ],
+    "NORMSDIST": [
+      1
+    ],
+    "NORMSINV": [
+      1
+    ],
+    "NOT": [
+      1
+    ],
+    "NPER": [
+      5
+    ],
+    "NPV": [
+      2
+    ],
+    "NUMTOBASE": [
+      3
+    ],
+    "OCT2BIN": [
+      1
+    ],
+    "OCT2DEC": [
+      1
+    ],
+    "OCT2HEX": [
+      1
+    ],
+    "ODD": [
+      1
+    ],
+    "OR": [
+      2
+    ],
+    "PEARSON": [
+      2
+    ],
+    "PERCENTILE": [
+      2
+    ],
+    "PERCENTRANK": [
+      3
+    ],
+    "PERMUT": [
+      2
+    ],
+    "PERMUTATIONA": [
+      2
+    ],
+    "PHI": [
+      1
+    ],
+    "PI": [
+      0
+    ],
+    "PLAINTEXT": [
+      1
+    ],
+    "PMT": [
+      3,
+      5
+    ],
+    "POISSON": [
+      3
+    ],
+    "POLYNOMIAL": [
+      2
+    ],
+    "POWER": [
+      2
+    ],
+    "PPMT": [
+      6
+    ],
+    "PRICE": [
+      7
+    ],
+    "PRICEDISC": [
+      5
+    ],
+    "PRICEMAT": [
+      6
+    ],
+    "PROB": [
+      4
+    ],
+    "PRODUCT": [
+      1
+    ],
+    "PROPER": [
+      1
+    ],
+    "PV": [
+      3,
+      5
+    ],
+    "QUARTILE": [
+      2
+    ],
+    "QUOTIENT": [
+      2
+    ],
+    "RADIANS": [
+      1
+    ],
+    "RANK": [
+      3
+    ],
+    "RATE": [
+      6
+    ],
+    "RECEIVED": [
+      5
+    ],
+    "REFERENCE.NAME": [
+      3
+    ],
+    "REGEX": [
+      1
+    ],
+    "REGEX.EXTRACT": [
+      2,
+      3
+    ],
+    "REPLACE": [
+      4
+    ],
+    "REPT": [
+      2
+    ],
+    "RIGHT": [
+      2
+    ],
+    "ROMAN": [
+      1
+    ],
+    "ROUND": [
+      2
+    ],
+    "ROUNDDOWN": [
+      2
+    ],
+    "ROUNDUP": [
+      2
+    ],
+    "ROW": [
+      1
+    ],
+    "ROWS": [
+      1
+    ],
+    "RSQ": [
+      2
+    ],
+    "SEARCH": [
+      2
+    ],
+    "SEC": [
+      1
+    ],
+    "SECH": [
+      1
+    ],
+    "SECOND": [
+      1
+    ],
+    "SEQUENCE": [
+      4
+    ],
+    "SERIESSUM": [
+      4
+    ],
+    "SIGN": [
+      1
+    ],
+    "SIN": [
+      1
+    ],
+    "SINH": [
+      1
+    ],
+    "SLN": [
+      3
+    ],
+    "SLOPE": [
+      2
+    ],
+    "SMALL": [
+      2
+    ],
+    "SORT": [
+      3
+    ],
+    "SORTBY": [
+      3
+    ],
+    "SQRT": [
+      1
+    ],
+    "SQRTPI": [
+      1
+    ],
+    "STANDARDIZE": [
+      3
+    ],
+    "STDEV": [
+      3
+    ],
+    "STDEVA": [
+      3
+    ],
+    "STDEVP": [
+      2
+    ],
+    "STDEVPA": [
+      2
+    ],
+    "STRIPDURATION": [
+      1
+    ],
+    "SUBSTITUTE": [
+      3
+    ],
+    "SUBTOTAL": [
+      2
+    ],
+    "SUM": [
+      1,
+      2
+    ],
+    "SUMIF": [
+      3
+    ],
+    "SUMIFS": [
+      5
+    ],
+    "SUMPRODUCT": [
+      2
+    ],
+    "SUMSQ": [
+      2
+    ],
+    "SUMX2MY2": [
+      2
+    ],
+    "SUMX2PY2": [
+      2
+    ],
+    "SUMXMY2": [
+      2
+    ],
+    "SWITCH": [
+      6,
+      8
+    ],
+    "SYD": [
+      4
+    ],
+    "T": [
+      1
+    ],
+    "TAKE": [
+      2
+    ],
+    "TAN": [
+      1
+    ],
+    "TANH": [
+      1
+    ],
+    "TDIST": [
+      3
+    ],
+    "TEXTAFTER": [
+      3
+    ],
+    "TEXTBEFORE": [
+      3
+    ],
+    "TEXTBETWEEN": [
+      3
+    ],
+    "TEXTJOIN": [
+      3,
+      5
+    ],
+    "TEXTSPLIT": [
+      2
+    ],
+    "TIME": [
+      3
+    ],
+    "TIMEVALUE": [
+      1
+    ],
+    "TINV": [
+      2
+    ],
+    "TOCOL": [
+      1
+    ],
+    "TOROW": [
+      1
+    ],
+    "TRANSPOSE": [
+      1
+    ],
+    "TRIM": [
+      1
+    ],
+    "TRUE": [
+      0
+    ],
+    "TRUNC": [
+      2
+    ],
+    "TTEST": [
+      4
+    ],
+    "UNION.RANGES": [
+      3
+    ],
+    "UNIQUE": [
+      1
+    ],
+    "UPPER": [
+      1
+    ],
+    "VALUE": [
+      1
+    ],
+    "VAR": [
+      3
+    ],
+    "VARA": [
+      3
+    ],
+    "VARP": [
+      2
+    ],
+    "VARPA": [
+      2
+    ],
+    "VDB": [
+      7
+    ],
+    "VLOOKUP": [
+      4
+    ],
+    "VSTACK": [
+      2
+    ],
+    "WEEKDAY": [
+      2
+    ],
+    "WEEKNUM": [
+      2
+    ],
+    "WEIBULL": [
+      4
+    ],
+    "WORKDAY": [
+      2
+    ],
+    "WRAPCOLS": [
+      2
+    ],
+    "WRAPROWS": [
+      2
+    ],
+    "XIRR": [
+      3
+    ],
+    "XLOOKUP": [
+      3,
+      4,
+      6
+    ],
+    "XMATCH": [
+      2,
+      4
+    ],
+    "XNPV": [
+      3
+    ],
+    "XOR": [
+      2
+    ],
+    "YEAR": [
+      1
+    ],
+    "YEARFRAC": [
+      3
+    ],
+    "YIELD": [
+      7
+    ],
+    "YIELDDISC": [
+      5
+    ],
+    "YIELDMAT": [
+      6
+    ],
+    "ZTEST": [
+      3
+    ]
+  },
+  "cases": [
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "B2",
+      "expression": "=ABS(-Inputs::Data::B2)",
+      "functions": [
+        "ABS"
+      ],
+      "input": "Inputs::Data::B2",
+      "before": 2,
+      "after": 3
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "C2",
+      "expression": "=CLEAN(Inputs::Data::D2)",
+      "functions": [
+        "CLEAN"
+      ],
+      "input": "Inputs::Data::B2",
+      "before": "ALPHA",
+      "after": "ALPHA"
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "D2",
+      "expression": "=COUNTBLANK(Inputs::Data::B2:B5)",
+      "functions": [
+        "COUNTBLANK"
+      ],
+      "input": "Inputs::Data::B2",
+      "before": 1,
+      "after": 1
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "E2",
+      "expression": "=DAY(Inputs::Data::F2)",
+      "functions": [
+        "DAY"
+      ],
+      "input": "Inputs::Data::B2",
+      "before": 29,
+      "after": 29
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "F2",
+      "expression": "=EXP(Inputs::Data::B4)",
+      "functions": [
+        "EXP"
+      ],
+      "input": "Inputs::Data::B2",
+      "before": 1,
+      "after": 1
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "B3",
+      "expression": "=INT(Inputs::Data::B2+0.75)",
+      "functions": [
+        "INT"
+      ],
+      "input": "Inputs::Data::B2",
+      "before": 2,
+      "after": 3
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "C3",
+      "expression": "=ISBLANK(Inputs::Data::B5)",
+      "functions": [
+        "ISBLANK"
+      ],
+      "input": "Inputs::Data::B2",
+      "before": true,
+      "after": true
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "D3",
+      "expression": "=ISERROR(Inputs::Data::B2/Inputs::Data::B4)",
+      "functions": [
+        "ISERROR"
+      ],
+      "input": "Inputs::Data::B2",
+      "before": true,
+      "after": true
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "E3",
+      "expression": "=ISNUMBER(Inputs::Data::B2)",
+      "functions": [
+        "ISNUMBER"
+      ],
+      "input": "Inputs::Data::B2",
+      "before": true,
+      "after": true
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "F3",
+      "expression": "=ISTEXT(Inputs::Data::D2)",
+      "functions": [
+        "ISTEXT"
+      ],
+      "input": "Inputs::Data::B2",
+      "before": true,
+      "after": true
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "B4",
+      "expression": "=LEN(Inputs::Data::D2)",
+      "functions": [
+        "LEN"
+      ],
+      "input": "Inputs::Data::B2",
+      "before": 5,
+      "after": 5
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "C4",
+      "expression": "=LOWER(Inputs::Data::D2)",
+      "functions": [
+        "LOWER"
+      ],
+      "input": "Inputs::Data::B2",
+      "before": "alpha",
+      "after": "alpha"
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "D4",
+      "expression": "=MONTH(Inputs::Data::F2)",
+      "functions": [
+        "MONTH"
+      ],
+      "input": "Inputs::Data::B2",
+      "before": 2,
+      "after": 2
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "E4",
+      "expression": "=NOT(Inputs::Data::E3)",
+      "functions": [
+        "NOT"
+      ],
+      "input": "Inputs::Data::B2",
+      "before": true,
+      "after": true
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "F4",
+      "expression": "=PROPER(Inputs::Data::D2)",
+      "functions": [
+        "PROPER"
+      ],
+      "input": "Inputs::Data::B2",
+      "before": "Alpha",
+      "after": "Alpha"
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "B5",
+      "expression": "=SIGN(-Inputs::Data::B2)",
+      "functions": [
+        "SIGN"
+      ],
+      "input": "Inputs::Data::B2",
+      "before": -1,
+      "after": -1
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "C5",
+      "expression": "=SQRT(Inputs::Data::B2^2)",
+      "functions": [
+        "SQRT"
+      ],
+      "input": "Inputs::Data::B2",
+      "before": 2,
+      "after": 3
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "D5",
+      "expression": "=TRIM(\"  three  words  here  \")",
+      "functions": [
+        "TRIM"
+      ],
+      "input": "Inputs::Data::B2",
+      "before": "three words here",
+      "after": "three words here"
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "E5",
+      "expression": "=UPPER(Inputs::Data::D3)",
+      "functions": [
+        "UPPER"
+      ],
+      "input": "Inputs::Data::B2",
+      "before": "BETA",
+      "after": "BETA"
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "F5",
+      "expression": "=VALUE(\"12\")",
+      "functions": [
+        "VALUE"
+      ],
+      "input": "Inputs::Data::B2",
+      "before": 12,
+      "after": 12
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "B6",
+      "expression": "=YEAR(Inputs::Data::F2)",
+      "functions": [
+        "YEAR"
+      ],
+      "input": "Inputs::Data::B2",
+      "before": 2024,
+      "after": 2024
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "C6",
+      "expression": "=CEILING(Inputs::Data::B2+0.1,1)",
+      "functions": [
+        "CEILING"
+      ],
+      "input": "Inputs::Data::B2",
+      "before": 3,
+      "after": 4
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "D6",
+      "expression": "=COUNTIF(Inputs::Data::B2:B4,\">=3\")",
+      "functions": [
+        "COUNTIF"
+      ],
+      "input": "Inputs::Data::B2",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "E6",
+      "expression": "=DAYS(Inputs::Data::F2,Inputs::Data::F3)",
+      "functions": [
+        "DAYS"
+      ],
+      "input": "Inputs::Data::B2",
+      "before": 2,
+      "after": 2
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "F6",
+      "expression": "=EXACT(Inputs::Data::D2,\"alpha\")",
+      "functions": [
+        "EXACT"
+      ],
+      "input": "Inputs::Data::B2",
+      "before": false,
+      "after": false
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "B7",
+      "expression": "=FLOOR(Inputs::Data::B2+0.9,1)",
+      "functions": [
+        "FLOOR"
+      ],
+      "input": "Inputs::Data::B2",
+      "before": 2,
+      "after": 3
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "C7",
+      "expression": "=IFERROR(Inputs::Data::B2/Inputs::Data::B4,-99)",
+      "functions": [
+        "IFERROR"
+      ],
+      "input": "Inputs::Data::B2",
+      "before": -99,
+      "after": -99
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "D7",
+      "expression": "=MOD(Inputs::Data::B2,2)",
+      "functions": [
+        "MOD"
+      ],
+      "input": "Inputs::Data::B2",
+      "before": 0,
+      "after": 1
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "E7",
+      "expression": "=POWER(Inputs::Data::B2,3)",
+      "functions": [
+        "POWER"
+      ],
+      "input": "Inputs::Data::B2",
+      "before": 8,
+      "after": 27
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "F7",
+      "expression": "=ROUND(Inputs::Data::B2+0.5,0)",
+      "functions": [
+        "ROUND"
+      ],
+      "input": "Inputs::Data::B2",
+      "before": 3,
+      "after": 4
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "B8",
+      "expression": "=ROUNDDOWN(Inputs::Data::B2+0.9,0)",
+      "functions": [
+        "ROUNDDOWN"
+      ],
+      "input": "Inputs::Data::B2",
+      "before": 2,
+      "after": 3
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "C8",
+      "expression": "=ROUNDUP(Inputs::Data::B2+0.1,0)",
+      "functions": [
+        "ROUNDUP"
+      ],
+      "input": "Inputs::Data::B2",
+      "before": 3,
+      "after": 4
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "D8",
+      "expression": "=DATE(2024,2,29)",
+      "functions": [
+        "DATE"
+      ],
+      "input": "Inputs::Data::B2",
+      "before": {
+        "date": "2024-02-29"
+      },
+      "after": {
+        "date": "2024-02-29"
+      }
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "E8",
+      "expression": "=IF(Inputs::Data::B2=2,Inputs::Data::B3,Inputs::Data::B4)",
+      "functions": [
+        "IF"
+      ],
+      "input": "Inputs::Data::B2",
+      "before": 4,
+      "after": 0
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "F8",
+      "expression": "=MID(Inputs::Data::D2,2,3)",
+      "functions": [
+        "MID"
+      ],
+      "input": "Inputs::Data::B2",
+      "before": "LPH",
+      "after": "LPH"
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "B9",
+      "expression": "=MATCH(\"beta\",Inputs::Data::D2:D3,0)",
+      "functions": [
+        "MATCH"
+      ],
+      "input": "Inputs::Data::B2",
+      "before": 2,
+      "after": 2
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "C9",
+      "expression": "=FIND(\"PH\",Inputs::Data::D2)",
+      "functions": [
+        "FIND"
+      ],
+      "input": "Inputs::Data::B2",
+      "before": 3,
+      "after": 3
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "D9",
+      "expression": "=INDEX(Inputs::Data::B2:C3,1,1)",
+      "functions": [
+        "INDEX"
+      ],
+      "input": "Inputs::Data::B2",
+      "before": 2,
+      "after": 3
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "E9",
+      "expression": "=SUMIF(Inputs::Data::A2:A5,\"A\",Inputs::Data::B2:B5)",
+      "functions": [
+        "SUMIF"
+      ],
+      "input": "Inputs::Data::B2",
+      "before": 2,
+      "after": 3
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "F9",
+      "expression": "=AVERAGEIF(Inputs::Data::A2:A5,\"A\",Inputs::Data::B2:B5)",
+      "functions": [
+        "AVERAGEIF"
+      ],
+      "input": "Inputs::Data::B2",
+      "before": 1,
+      "after": 1.5
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "B10",
+      "expression": "=LEFT(Inputs::Data::D2,2)",
+      "functions": [
+        "LEFT"
+      ],
+      "input": "Inputs::Data::B2",
+      "before": "AL",
+      "after": "AL"
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "C10",
+      "expression": "=RIGHT(Inputs::Data::D2,2)",
+      "functions": [
+        "RIGHT"
+      ],
+      "input": "Inputs::Data::B2",
+      "before": "HA",
+      "after": "HA"
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "D10",
+      "expression": "=TRUNC(Inputs::Data::B2+0.678,1)",
+      "functions": [
+        "TRUNC"
+      ],
+      "input": "Inputs::Data::B2",
+      "before": 2.6,
+      "after": 3.6
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "E10",
+      "expression": "=SUBSTITUTE(Inputs::Data::D2,\"A\",\"Q\")",
+      "functions": [
+        "SUBSTITUTE"
+      ],
+      "input": "Inputs::Data::B2",
+      "before": "QLPHQ",
+      "after": "QLPHQ"
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "F10",
+      "expression": "=VLOOKUP(\"B\",Inputs::Data::A2:B5,2,FALSE)",
+      "functions": [
+        "VLOOKUP"
+      ],
+      "input": "Inputs::Data::B2",
+      "before": 4,
+      "after": 4
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "B11",
+      "expression": "=AVERAGE(Inputs::Data::B2:B3)",
+      "functions": [
+        "AVERAGE"
+      ],
+      "input": "Inputs::Data::B2",
+      "before": 3,
+      "after": 3.5
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "C11",
+      "expression": "=COUNT(Inputs::Data::B2:B5)",
+      "functions": [
+        "COUNT"
+      ],
+      "input": "Inputs::Data::B2",
+      "before": 3,
+      "after": 3
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "D11",
+      "expression": "=COUNTA(Inputs::Data::B2:B5)",
+      "functions": [
+        "COUNTA"
+      ],
+      "input": "Inputs::Data::B2",
+      "before": 3,
+      "after": 3
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "E11",
+      "expression": "=MAX(Inputs::Data::B2:B5)",
+      "functions": [
+        "MAX"
+      ],
+      "input": "Inputs::Data::B2",
+      "before": 4,
+      "after": 4
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "F11",
+      "expression": "=MEDIAN(Inputs::Data::B2:B4)",
+      "functions": [
+        "MEDIAN"
+      ],
+      "input": "Inputs::Data::B2",
+      "before": 2,
+      "after": 3
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "B12",
+      "expression": "=MIN(Inputs::Data::B2:B5)",
+      "functions": [
+        "MIN"
+      ],
+      "input": "Inputs::Data::B2",
+      "before": 0,
+      "after": 0
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "C12",
+      "expression": "=PRODUCT(Inputs::Data::B2:B3)",
+      "functions": [
+        "PRODUCT"
+      ],
+      "input": "Inputs::Data::B2",
+      "before": 8,
+      "after": 12
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "D12",
+      "expression": "=STDEV(1,2,3)",
+      "functions": [
+        "STDEV"
+      ],
+      "input": "Inputs::Data::B2",
+      "before": 1,
+      "after": 1
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "E12",
+      "expression": "=STDEVP(2,4)",
+      "functions": [
+        "STDEVP"
+      ],
+      "input": "Inputs::Data::B2",
+      "before": 1,
+      "after": 1
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "F12",
+      "expression": "=SUM(Inputs::Data::B2:B5)",
+      "functions": [
+        "SUM"
+      ],
+      "input": "Inputs::Data::B2",
+      "before": 6,
+      "after": 7
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "B13",
+      "expression": "=SUMPRODUCT(Inputs::Data::B2:B4,Inputs::Data::C2:C4)",
+      "functions": [
+        "SUMPRODUCT"
+      ],
+      "input": "Inputs::Data::B2",
+      "before": 20,
+      "after": 22
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "C13",
+      "expression": "=AND(Inputs::Data::E2,Inputs::Data::B2>2)",
+      "functions": [
+        "AND"
+      ],
+      "input": "Inputs::Data::B2",
+      "before": false,
+      "after": true
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "D13",
+      "expression": "=OR(Inputs::Data::E3,Inputs::Data::B2=2)",
+      "functions": [
+        "OR"
+      ],
+      "input": "Inputs::Data::B2",
+      "before": true,
+      "after": false
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "E13",
+      "expression": "=CONCATENATE(Inputs::Data::D3,\"-\",Inputs::Data::D2)",
+      "functions": [
+        "CONCATENATE"
+      ],
+      "input": "Inputs::Data::B2",
+      "before": "beta-ALPHA",
+      "after": "beta-ALPHA"
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "F13",
+      "expression": "=COUNTIFS(Inputs::Data::A2:A5,\"A\",Inputs::Data::B2:B5,\">2\")",
+      "functions": [
+        "COUNTIFS"
+      ],
+      "input": "Inputs::Data::B2",
+      "before": 0,
+      "after": 1
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "B14",
+      "expression": "=SUMIFS(Inputs::Data::B2:B5,Inputs::Data::A2:A5,\"A\",Inputs::Data::C2:C5,\">0\")",
+      "functions": [
+        "SUMIFS"
+      ],
+      "input": "Inputs::Data::B2",
+      "before": 2,
+      "after": 3
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "C14",
+      "expression": "=AVERAGEIFS(Inputs::Data::B2:B5,Inputs::Data::A2:A5,\"A\",Inputs::Data::C2:C5,\">0\")",
+      "functions": [
+        "AVERAGEIFS"
+      ],
+      "input": "Inputs::Data::B2",
+      "before": 1,
+      "after": 1.5
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "D14",
+      "expression": "=Inputs::Data::B2+Inputs::Data::B3*2",
+      "functions": [],
+      "input": "Inputs::Data::B2",
+      "before": 10,
+      "after": 11
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "E14",
+      "expression": "=(Inputs::Data::B2+Inputs::Data::B3)*2",
+      "functions": [],
+      "input": "Inputs::Data::B2",
+      "before": 12,
+      "after": 14
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "F14",
+      "expression": "=Inputs::Data::B2-Inputs::Data::B3",
+      "functions": [],
+      "input": "Inputs::Data::B2",
+      "before": -2,
+      "after": -1
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "B15",
+      "expression": "=Inputs::Data::B2/Inputs::Data::B3",
+      "functions": [],
+      "input": "Inputs::Data::B2",
+      "before": 0.5,
+      "after": 0.75
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "C15",
+      "expression": "=Inputs::Data::B2^2",
+      "functions": [],
+      "input": "Inputs::Data::B2",
+      "before": 4,
+      "after": 9
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "D15",
+      "expression": "=Inputs::Data::D2&\"/\"&Inputs::Data::D3",
+      "functions": [],
+      "input": "Inputs::Data::B2",
+      "before": "ALPHA/beta",
+      "after": "ALPHA/beta"
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "E15",
+      "expression": "=Inputs::Data::B2>2",
+      "functions": [],
+      "input": "Inputs::Data::B2",
+      "before": false,
+      "after": true
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "F15",
+      "expression": "=Inputs::Data::B2>=3",
+      "functions": [],
+      "input": "Inputs::Data::B2",
+      "before": false,
+      "after": true
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "B16",
+      "expression": "=Inputs::Data::B2<3",
+      "functions": [],
+      "input": "Inputs::Data::B2",
+      "before": true,
+      "after": false
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "C16",
+      "expression": "=Inputs::Data::B2<=2",
+      "functions": [],
+      "input": "Inputs::Data::B2",
+      "before": true,
+      "after": false
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "D16",
+      "expression": "=Inputs::Data::B2=2",
+      "functions": [],
+      "input": "Inputs::Data::B2",
+      "before": true,
+      "after": false
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "E16",
+      "expression": "=Inputs::Data::B2<>2",
+      "functions": [],
+      "input": "Inputs::Data::B2",
+      "before": false,
+      "after": true
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "F16",
+      "expression": "=-Inputs::Data::B2",
+      "functions": [],
+      "input": "Inputs::Data::B2",
+      "before": -2,
+      "after": -3
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "B17",
+      "expression": "=Inputs::Data::B2*25%",
+      "functions": [],
+      "input": "Inputs::Data::B2",
+      "before": 0.5,
+      "after": 0.75
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "C17",
+      "expression": "=Inputs::Data::$B$2+10",
+      "functions": [],
+      "input": "Inputs::Data::B2",
+      "before": 12,
+      "after": 13
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "D17",
+      "expression": "=Inputs::Data::$B2+10",
+      "functions": [],
+      "input": "Inputs::Data::B2",
+      "before": 12,
+      "after": 13
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "E17",
+      "expression": "=Inputs::Data::B$2+10",
+      "functions": [],
+      "input": "Inputs::Data::B2",
+      "before": 12,
+      "after": 13
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "F17",
+      "expression": "=SUM(Inputs::Data::$B$2:$B$5)",
+      "functions": [
+        "SUM"
+      ],
+      "input": "Inputs::Data::B2",
+      "before": 6,
+      "after": 7
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "B18",
+      "expression": "=SUM(Inputs::Data::$B$2:$C$3)",
+      "functions": [
+        "SUM"
+      ],
+      "input": "Inputs::Data::B2",
+      "before": 12,
+      "after": 13
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "C18",
+      "expression": "=SUM(Inputs::Data::$B2:$C3)",
+      "functions": [
+        "SUM"
+      ],
+      "input": "Inputs::Data::B2",
+      "before": 12,
+      "after": 13
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "D18",
+      "expression": "=SUM(Inputs::Data::B$2:C$3)",
+      "functions": [
+        "SUM"
+      ],
+      "input": "Inputs::Data::B2",
+      "before": 12,
+      "after": 13
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "E18",
+      "expression": "=SUM(Inputs::Data::$B2:C$3)",
+      "functions": [
+        "SUM"
+      ],
+      "input": "Inputs::Data::B2",
+      "before": 12,
+      "after": 13
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "F18",
+      "expression": "=SUM(Inputs::Data::B$2:$C3)",
+      "functions": [
+        "SUM"
+      ],
+      "input": "Inputs::Data::B2",
+      "before": 12,
+      "after": 13
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "B19",
+      "expression": "=B2*10",
+      "functions": [],
+      "input": "Inputs::Data::B2",
+      "before": 20,
+      "after": 30
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "C19",
+      "expression": "=B19+B2",
+      "functions": [],
+      "input": "Inputs::Data::B2",
+      "before": 22,
+      "after": 33
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "D19",
+      "expression": "=Trials::Data::B2+Inputs::Data::B2",
+      "functions": [],
+      "input": "Inputs::Data::B2",
+      "before": 102,
+      "after": 103
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "E19",
+      "expression": "=IF(Inputs::Data::B2=2,\"yes\",\"no\")",
+      "functions": [
+        "IF"
+      ],
+      "input": "Inputs::Data::B2",
+      "before": "yes",
+      "after": "no"
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "F19",
+      "expression": "=IFERROR(Inputs::Data::B2/Inputs::Data::B3,Inputs::Data::C2)",
+      "functions": [
+        "IFERROR"
+      ],
+      "input": "Inputs::Data::B2",
+      "before": 0.5,
+      "after": 0.75
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "B20",
+      "expression": "=COUNT(Inputs::Data::B2:B5,Inputs::Data::D2:D5)",
+      "functions": [
+        "COUNT"
+      ],
+      "input": "Inputs::Data::B2",
+      "before": 3,
+      "after": 3
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "C20",
+      "expression": "=COUNTA(Inputs::Data::B2:B5,Inputs::Data::D2:D5)",
+      "functions": [
+        "COUNTA"
+      ],
+      "input": "Inputs::Data::B2",
+      "before": 5,
+      "after": 5
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "D20",
+      "expression": "=SUM(Inputs::Data::B4:B5)",
+      "functions": [
+        "SUM"
+      ],
+      "input": "Inputs::Data::B2",
+      "before": 0,
+      "after": 0
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "E20",
+      "expression": "=ISBLANK(Inputs::Data::B4)",
+      "functions": [
+        "ISBLANK"
+      ],
+      "input": "Inputs::Data::B2",
+      "before": false,
+      "after": false
+    },
+    {
+      "plan": "FormulaCheck",
+      "after_plan": "FormulaEdited",
+      "sheet": "Trials",
+      "table": "Results",
+      "cell": "F20",
+      "expression": "=IF(Inputs::Data::B2=2,7,9)",
+      "functions": [
+        "IF"
+      ],
+      "input": "Inputs::Data::B2",
+      "before": 7,
+      "after": 9
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Branches",
+      "table": "Results",
+      "cell": "B2",
+      "expression": "=IFS(Source::Data::B2=2,Source::Data::H2,Source::Data::B2=3,Source::Data::H3,TRUE,Source::Data::H4)",
+      "functions": [
+        "IFS"
+      ],
+      "input": "Source::Data::B2",
+      "before": 3,
+      "after": 5
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Branches",
+      "table": "Results",
+      "cell": "C2",
+      "expression": "=SWITCH(Source::Data::B2,2,Source::Data::H2,3,Source::Data::H3,Source::Data::H4)",
+      "functions": [
+        "SWITCH"
+      ],
+      "input": "Source::Data::B2",
+      "before": 3,
+      "after": 5
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Branches",
+      "table": "Results",
+      "cell": "D2",
+      "expression": "=CHOOSE(Source::Data::B2,Source::Data::H2,Source::Data::H3,Source::Data::H4)",
+      "functions": [
+        "CHOOSE"
+      ],
+      "input": "Source::Data::B2",
+      "before": 5,
+      "after": 7
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Branches",
+      "table": "Results",
+      "cell": "E2",
+      "expression": "=IFS(Source::Data::B2=2,11,Source::Data::B2=3,22,TRUE,1/0)",
+      "functions": [
+        "IFS"
+      ],
+      "input": "Source::Data::B2",
+      "before": 11,
+      "after": 22
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Branches",
+      "table": "Results",
+      "cell": "F2",
+      "expression": "=IF(Source::Data::B2=2,SUM(Source::Data::H2:H4),SUM(Source::Data::H3:H5))",
+      "functions": [
+        "IF",
+        "SUM"
+      ],
+      "input": "Source::Data::B2",
+      "before": 15,
+      "after": 21
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Branches",
+      "table": "Results",
+      "cell": "B3",
+      "expression": "=IFERROR(10/(Source::Data::B2-2),SUM(Source::Data::C2:C4))",
+      "functions": [
+        "IFERROR",
+        "SUM"
+      ],
+      "input": "Source::Data::B2",
+      "before": 6,
+      "after": 10
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Branches",
+      "table": "Results",
+      "cell": "C3",
+      "expression": "=MINIFS(Source::Data::B2:B5,Source::Data::A2:A5,\"A\")",
+      "functions": [
+        "MINIFS"
+      ],
+      "input": "Source::Data::B2",
+      "before": 2,
+      "after": 3
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Branches",
+      "table": "Results",
+      "cell": "D3",
+      "expression": "=MAXIFS(Source::Data::B2:B5,Source::Data::G2:G5,\"<3\",Source::Data::A2:A5,\"A\")",
+      "functions": [
+        "MAXIFS"
+      ],
+      "input": "Source::Data::B2",
+      "before": 2,
+      "after": 3
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Branches",
+      "table": "Results",
+      "cell": "E3",
+      "expression": "=XLOOKUP(\"A\",Source::Data::A2:A5,Source::Data::B2:B5)",
+      "functions": [
+        "XLOOKUP"
+      ],
+      "input": "Source::Data::B2",
+      "before": 2,
+      "after": 3
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Branches",
+      "table": "Results",
+      "cell": "F3",
+      "expression": "=XLOOKUP(\"X\",Source::Data::A2:A5,Source::Data::B2:B5,Source::Data::B2)",
+      "functions": [
+        "XLOOKUP"
+      ],
+      "input": "Source::Data::B2",
+      "before": 2,
+      "after": 3
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Branches",
+      "table": "Results",
+      "cell": "B4",
+      "expression": "=XLOOKUP(Source::Data::B2,Source::Data::G2:G5,Source::Data::H2:H5,-1,0,1)",
+      "functions": [
+        "XLOOKUP"
+      ],
+      "input": "Source::Data::B2",
+      "before": 5,
+      "after": 7
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Branches",
+      "table": "Results",
+      "cell": "C4",
+      "expression": "=XLOOKUP(\"A\",Source::Data::A2:A5,Source::Data::B2:B5,-1,0,-1)",
+      "functions": [
+        "XLOOKUP"
+      ],
+      "input": "Source::Data::B2",
+      "before": 6,
+      "after": 6
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Branches",
+      "table": "Results",
+      "cell": "D4",
+      "expression": "=XMATCH(Source::Data::B2,Source::Data::G2:G5)",
+      "functions": [
+        "XMATCH"
+      ],
+      "input": "Source::Data::B2",
+      "before": 2,
+      "after": 3
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Branches",
+      "table": "Results",
+      "cell": "E4",
+      "expression": "=(XMATCH(\"A\",Source::Data::A2:A5,0,-1))+Source::Data::B2-2",
+      "functions": [
+        "XMATCH"
+      ],
+      "input": "Source::Data::B2",
+      "before": 3,
+      "after": 4.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Branches",
+      "table": "Results",
+      "cell": "F4",
+      "expression": "=INDEX(Source::Data::H2:H5,XMATCH(Source::Data::B2,Source::Data::G2:G5))",
+      "functions": [
+        "INDEX",
+        "XMATCH"
+      ],
+      "input": "Source::Data::B2",
+      "before": 5,
+      "after": 7
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Branches",
+      "table": "Results",
+      "cell": "B5",
+      "expression": "=HLOOKUP(\"Key\",Source::Data::A1:D5,2,FALSE)",
+      "functions": [
+        "HLOOKUP"
+      ],
+      "input": "Source::Data::B2",
+      "before": 2,
+      "after": 3
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Branches",
+      "table": "Results",
+      "cell": "C5",
+      "expression": "=LOOKUP(Source::Data::B2,Source::Data::G2:G5,Source::Data::H2:H5)",
+      "functions": [
+        "LOOKUP"
+      ],
+      "input": "Source::Data::B2",
+      "before": 5,
+      "after": 7
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Branches",
+      "table": "Results",
+      "cell": "D5",
+      "expression": "=ROWS(Source::Data::B2:D5)",
+      "functions": [
+        "ROWS"
+      ],
+      "input": "Source::Data::B2",
+      "before": 4,
+      "after": 4
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Branches",
+      "table": "Results",
+      "cell": "E5",
+      "expression": "=COLUMNS(Source::Data::B2:D5)",
+      "functions": [
+        "COLUMNS"
+      ],
+      "input": "Source::Data::B2",
+      "before": 3,
+      "after": 3
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Branches",
+      "table": "Results",
+      "cell": "F5",
+      "expression": "=(AREAS(Source::Data::G2:G5))+Source::Data::B2-2",
+      "functions": [
+        "AREAS"
+      ],
+      "input": "Source::Data::B2",
+      "before": 1,
+      "after": 2.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Branches",
+      "table": "Results",
+      "cell": "B6",
+      "expression": "=(ROW(Source::Data::C4))+Source::Data::B2-2",
+      "functions": [
+        "ROW"
+      ],
+      "input": "Source::Data::B2",
+      "before": 4,
+      "after": 5.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Branches",
+      "table": "Results",
+      "cell": "C6",
+      "expression": "=(COLUMN(Source::Data::C4))+Source::Data::B2-2",
+      "functions": [
+        "COLUMN"
+      ],
+      "input": "Source::Data::B2",
+      "before": 3,
+      "after": 4.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Branches",
+      "table": "Results",
+      "cell": "D6",
+      "expression": "=ADDRESS(Source::Data::B2,3,1)",
+      "functions": [
+        "ADDRESS"
+      ],
+      "input": "Source::Data::B2",
+      "before": "$C$2",
+      "after": "$C$3"
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Branches",
+      "table": "Results",
+      "cell": "E6",
+      "expression": "=XOR(Source::Data::B2=2,TRUE)",
+      "functions": [
+        "XOR"
+      ],
+      "input": "Source::Data::B2",
+      "before": false,
+      "after": true
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Branches",
+      "table": "Results",
+      "cell": "F6",
+      "expression": "=TRUE()",
+      "functions": [
+        "TRUE"
+      ],
+      "input": "Source::Data::B2",
+      "before": true,
+      "after": true
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Branches",
+      "table": "Results",
+      "cell": "B7",
+      "expression": "=FALSE()",
+      "functions": [
+        "FALSE"
+      ],
+      "input": "Source::Data::B2",
+      "before": false,
+      "after": false
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Branches",
+      "table": "Results",
+      "cell": "C7",
+      "expression": "=ISNUMBERORDATE(Source::Data::E2)",
+      "functions": [
+        "ISNUMBERORDATE"
+      ],
+      "input": "Source::Data::B2",
+      "before": true,
+      "after": true
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Branches",
+      "table": "Results",
+      "cell": "D7",
+      "expression": "=ISDATE(Source::Data::E2)",
+      "functions": [
+        "ISDATE"
+      ],
+      "input": "Source::Data::B2",
+      "before": true,
+      "after": true
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Branches",
+      "table": "Results",
+      "cell": "E7",
+      "expression": "=ISDATE(Source::Data::B2)",
+      "functions": [
+        "ISDATE"
+      ],
+      "input": "Source::Data::B2",
+      "before": false,
+      "after": false
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Branches",
+      "table": "Results",
+      "cell": "F7",
+      "expression": "=ISEVEN(Source::Data::B2)",
+      "functions": [
+        "ISEVEN"
+      ],
+      "input": "Source::Data::B2",
+      "before": true,
+      "after": false
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Branches",
+      "table": "Results",
+      "cell": "B8",
+      "expression": "=ISODD(Source::Data::B2)",
+      "functions": [
+        "ISODD"
+      ],
+      "input": "Source::Data::B2",
+      "before": false,
+      "after": true
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Branches",
+      "table": "Results",
+      "cell": "C8",
+      "expression": "=CURRENCYCODE(Source::Data::L2)",
+      "functions": [
+        "CURRENCYCODE"
+      ],
+      "input": "Source::Data::B2",
+      "before": "USD",
+      "after": "USD"
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Branches",
+      "table": "Results",
+      "cell": "D8",
+      "expression": "=IF(Source::Data::B2=2,Source::Data::B2*10,1/(Source::Data::B2-2))",
+      "functions": [
+        "IF"
+      ],
+      "input": "Source::Data::B2",
+      "before": 20,
+      "after": 1
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Branches",
+      "table": "Results",
+      "cell": "E8",
+      "expression": "=CHOOSE(Source::Data::B2,1/0,11,15)",
+      "functions": [
+        "CHOOSE"
+      ],
+      "input": "Source::Data::B2",
+      "before": 11,
+      "after": 15
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Branches",
+      "table": "Results",
+      "cell": "F8",
+      "expression": "=IFERROR(XLOOKUP(\"Z\",Source::Data::A2:A5,Source::Data::B2:B5),Source::Data::B2)",
+      "functions": [
+        "IFERROR",
+        "XLOOKUP"
+      ],
+      "input": "Source::Data::B2",
+      "before": 2,
+      "after": 3
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Branches",
+      "table": "Results",
+      "cell": "B9",
+      "expression": "=SWITCH(Source::Data::B2,1,0,2,20,3,30,1/0)",
+      "functions": [
+        "SWITCH"
+      ],
+      "input": "Source::Data::B2",
+      "before": 20,
+      "after": 30
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Branches",
+      "table": "Results",
+      "cell": "C9",
+      "expression": "=IF(Source::Data::B2=2,COUNTIF(Source::Data::A2:A5,\"A\"),SUM(Source::Data::G2:G5))",
+      "functions": [
+        "COUNTIF",
+        "IF",
+        "SUM"
+      ],
+      "input": "Source::Data::B2",
+      "before": 2,
+      "after": 10
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Branches",
+      "table": "Results",
+      "cell": "D9",
+      "expression": "=XLOOKUP(\"B\",Source::Data::A2:A5,Source::Data::D2:D5,\"missing\")",
+      "functions": [
+        "XLOOKUP"
+      ],
+      "input": "Source::Data::B2",
+      "before": "beta",
+      "after": "beta"
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Branches",
+      "table": "Results",
+      "cell": "E9",
+      "expression": "=IF(Source::Data::B2=3,Source::Data::H3,Source::Data::H2)",
+      "functions": [
+        "IF"
+      ],
+      "input": "Source::Data::B2",
+      "before": 3,
+      "after": 5
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Branches",
+      "table": "Results",
+      "cell": "F9",
+      "expression": "=IFERROR(1/0,IF(Source::Data::B2=2,42,99))",
+      "functions": [
+        "IF",
+        "IFERROR"
+      ],
+      "input": "Source::Data::B2",
+      "before": 42,
+      "after": 99
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Dates and text",
+      "table": "Results",
+      "cell": "B2",
+      "expression": "=DATEVALUE(\"Feb 29, 2024\")",
+      "functions": [
+        "DATEVALUE"
+      ],
+      "input": "Source::Data::B2",
+      "before": {
+        "date": "2024-02-29"
+      },
+      "after": {
+        "date": "2024-02-29"
+      }
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Dates and text",
+      "table": "Results",
+      "cell": "C2",
+      "expression": "=DAYNAME(Source::Data::E2)",
+      "functions": [
+        "DAYNAME"
+      ],
+      "input": "Source::Data::B2",
+      "before": "Thursday",
+      "after": "Thursday"
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Dates and text",
+      "table": "Results",
+      "cell": "D2",
+      "expression": "=MONTHNAME(MONTH(Source::Data::E2))",
+      "functions": [
+        "MONTH",
+        "MONTHNAME"
+      ],
+      "input": "Source::Data::B2",
+      "before": "February",
+      "after": "February"
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Dates and text",
+      "table": "Results",
+      "cell": "E2",
+      "expression": "=(WEEKDAY(Source::Data::E2,2))+Source::Data::B2-2",
+      "functions": [
+        "WEEKDAY"
+      ],
+      "input": "Source::Data::B2",
+      "before": 4,
+      "after": 5.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Dates and text",
+      "table": "Results",
+      "cell": "F2",
+      "expression": "=(WEEKNUM(Source::Data::E2,2))+Source::Data::B2-2",
+      "functions": [
+        "WEEKNUM"
+      ],
+      "input": "Source::Data::B2",
+      "before": 9,
+      "after": 10.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Dates and text",
+      "table": "Results",
+      "cell": "B3",
+      "expression": "=(ISOWEEKNUM(Source::Data::E2))+Source::Data::B2-2",
+      "functions": [
+        "ISOWEEKNUM"
+      ],
+      "input": "Source::Data::B2",
+      "before": 9,
+      "after": 10.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Dates and text",
+      "table": "Results",
+      "cell": "C3",
+      "expression": "=(DATEDIF(Source::Data::E2,Source::Data::E3,\"D\"))+Source::Data::B2-2",
+      "functions": [
+        "DATEDIF"
+      ],
+      "input": "Source::Data::B2",
+      "before": 4,
+      "after": 5.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Dates and text",
+      "table": "Results",
+      "cell": "D3",
+      "expression": "=(NETWORKDAYS(Source::Data::E2,Source::Data::E3))+Source::Data::B2-2",
+      "functions": [
+        "NETWORKDAYS"
+      ],
+      "input": "Source::Data::B2",
+      "before": 3,
+      "after": 4.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Dates and text",
+      "table": "Results",
+      "cell": "E3",
+      "expression": "=WORKDAY(Source::Data::E2,Source::Data::B2)",
+      "functions": [
+        "WORKDAY"
+      ],
+      "input": "Source::Data::B2",
+      "before": {
+        "date": "2024-03-04"
+      },
+      "after": {
+        "date": "2024-03-05"
+      }
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Dates and text",
+      "table": "Results",
+      "cell": "F3",
+      "expression": "=EDATE(Source::Data::E2,Source::Data::B2)",
+      "functions": [
+        "EDATE"
+      ],
+      "input": "Source::Data::B2",
+      "before": {
+        "date": "2024-04-29"
+      },
+      "after": {
+        "date": "2024-05-29"
+      }
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Dates and text",
+      "table": "Results",
+      "cell": "B4",
+      "expression": "=EOMONTH(Source::Data::E2,Source::Data::B2)",
+      "functions": [
+        "EOMONTH"
+      ],
+      "input": "Source::Data::B2",
+      "before": {
+        "date": "2024-04-30"
+      },
+      "after": {
+        "date": "2024-05-31"
+      }
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Dates and text",
+      "table": "Results",
+      "cell": "C4",
+      "expression": "=(DAYS360(Source::Data::J2,Source::Data::J3,TRUE))+Source::Data::B2-2",
+      "functions": [
+        "DAYS360"
+      ],
+      "input": "Source::Data::B2",
+      "before": 360,
+      "after": 361.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Dates and text",
+      "table": "Results",
+      "cell": "D4",
+      "expression": "=(YEARFRAC(Source::Data::J2,Source::Data::J3,3))+Source::Data::B2-2",
+      "functions": [
+        "YEARFRAC"
+      ],
+      "input": "Source::Data::B2",
+      "before": 1,
+      "after": 2.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Dates and text",
+      "table": "Results",
+      "cell": "E4",
+      "expression": "=(HOUR(Source::Data::F2))+Source::Data::B2-2",
+      "functions": [
+        "HOUR"
+      ],
+      "input": "Source::Data::B2",
+      "before": 13,
+      "after": 14.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Dates and text",
+      "table": "Results",
+      "cell": "F4",
+      "expression": "=(MINUTE(Source::Data::F2))+Source::Data::B2-2",
+      "functions": [
+        "MINUTE"
+      ],
+      "input": "Source::Data::B2",
+      "before": 4,
+      "after": 5.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Dates and text",
+      "table": "Results",
+      "cell": "B5",
+      "expression": "=(SECOND(Source::Data::F2))+Source::Data::B2-2",
+      "functions": [
+        "SECOND"
+      ],
+      "input": "Source::Data::B2",
+      "before": 5,
+      "after": 6.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Dates and text",
+      "table": "Results",
+      "cell": "C5",
+      "expression": "=HOUR(TIME(Source::Data::B2,15,0))",
+      "functions": [
+        "HOUR",
+        "TIME"
+      ],
+      "input": "Source::Data::B2",
+      "before": 2,
+      "after": 3
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Dates and text",
+      "table": "Results",
+      "cell": "D5",
+      "expression": "=(TIMEVALUE(\"12:00 PM\"))+Source::Data::B2-2",
+      "functions": [
+        "TIMEVALUE"
+      ],
+      "input": "Source::Data::B2",
+      "before": 0.5,
+      "after": 1.5
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Dates and text",
+      "table": "Results",
+      "cell": "E5",
+      "expression": "=DURATION(0,0,Source::Data::B2,1,1,0)",
+      "functions": [
+        "DURATION"
+      ],
+      "input": "Source::Data::B2",
+      "before": {
+        "duration": 7261
+      },
+      "after": {
+        "duration": 10861
+      }
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Dates and text",
+      "table": "Results",
+      "cell": "F5",
+      "expression": "=DUR2SECONDS(DURATION(0,0,Source::Data::B2,0,0,0))",
+      "functions": [
+        "DUR2SECONDS",
+        "DURATION"
+      ],
+      "input": "Source::Data::B2",
+      "before": 7200,
+      "after": 10800
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Dates and text",
+      "table": "Results",
+      "cell": "B6",
+      "expression": "=DUR2MILLISECONDS(DURATION(0,0,0,0,Source::Data::B2,1))",
+      "functions": [
+        "DUR2MILLISECONDS",
+        "DURATION"
+      ],
+      "input": "Source::Data::B2",
+      "before": 2001,
+      "after": 3001
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Dates and text",
+      "table": "Results",
+      "cell": "C6",
+      "expression": "=DUR2MINUTES(DURATION(0,0,Source::Data::B2,0,0,0))",
+      "functions": [
+        "DUR2MINUTES",
+        "DURATION"
+      ],
+      "input": "Source::Data::B2",
+      "before": 120,
+      "after": 180
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Dates and text",
+      "table": "Results",
+      "cell": "D6",
+      "expression": "=DUR2HOURS(DURATION(0,Source::Data::B2,0,0,0,0))",
+      "functions": [
+        "DUR2HOURS",
+        "DURATION"
+      ],
+      "input": "Source::Data::B2",
+      "before": 48,
+      "after": 72
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Dates and text",
+      "table": "Results",
+      "cell": "E6",
+      "expression": "=DUR2DAYS(DURATION(Source::Data::B2,0,0,0,0,0))",
+      "functions": [
+        "DUR2DAYS",
+        "DURATION"
+      ],
+      "input": "Source::Data::B2",
+      "before": 14,
+      "after": 21
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Dates and text",
+      "table": "Results",
+      "cell": "F6",
+      "expression": "=DUR2WEEKS(DURATION(Source::Data::B2,0,0,0,0,0))",
+      "functions": [
+        "DUR2WEEKS",
+        "DURATION"
+      ],
+      "input": "Source::Data::B2",
+      "before": 2,
+      "after": 3
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Dates and text",
+      "table": "Results",
+      "cell": "B7",
+      "expression": "=STRIPDURATION(DURATION(0,Source::Data::B2,0,0,0,0))",
+      "functions": [
+        "DURATION",
+        "STRIPDURATION"
+      ],
+      "input": "Source::Data::B2",
+      "before": 2,
+      "after": 3
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Dates and text",
+      "table": "Results",
+      "cell": "C7",
+      "expression": "=CHAR(Source::Data::B2+63)",
+      "functions": [
+        "CHAR"
+      ],
+      "input": "Source::Data::B2",
+      "before": "A",
+      "after": "B"
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Dates and text",
+      "table": "Results",
+      "cell": "D7",
+      "expression": "=(CODE(Source::Data::D2))+Source::Data::B2-2",
+      "functions": [
+        "CODE"
+      ],
+      "input": "Source::Data::B2",
+      "before": 65,
+      "after": 66.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Dates and text",
+      "table": "Results",
+      "cell": "E7",
+      "expression": "=T(Source::Data::D2)",
+      "functions": [
+        "T"
+      ],
+      "input": "Source::Data::B2",
+      "before": "ALPHA",
+      "after": "ALPHA"
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Dates and text",
+      "table": "Results",
+      "cell": "F7",
+      "expression": "=CONCAT(Source::Data::D2,\"+\",Source::Data::D3)",
+      "functions": [
+        "CONCAT"
+      ],
+      "input": "Source::Data::B2",
+      "before": "ALPHA+beta",
+      "after": "ALPHA+beta"
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Dates and text",
+      "table": "Results",
+      "cell": "B8",
+      "expression": "=TEXTJOIN(\" / \",TRUE,Source::Data::D2:D4)",
+      "functions": [
+        "TEXTJOIN"
+      ],
+      "input": "Source::Data::B2",
+      "before": "ALPHA / beta",
+      "after": "ALPHA / beta"
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Dates and text",
+      "table": "Results",
+      "cell": "C8",
+      "expression": "=TEXTBEFORE(\"A:B:C\",\":\",Source::Data::B2-1)",
+      "functions": [
+        "TEXTBEFORE"
+      ],
+      "input": "Source::Data::B2",
+      "before": "A",
+      "after": "A:B"
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Dates and text",
+      "table": "Results",
+      "cell": "D8",
+      "expression": "=TEXTAFTER(\"A:B:C\",\":\",Source::Data::B2-1)",
+      "functions": [
+        "TEXTAFTER"
+      ],
+      "input": "Source::Data::B2",
+      "before": "B:C",
+      "after": "C"
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Dates and text",
+      "table": "Results",
+      "cell": "E8",
+      "expression": "=TEXTBETWEEN(\"A{abc}X\",\"{\",\"}\")",
+      "functions": [
+        "TEXTBETWEEN"
+      ],
+      "input": "Source::Data::B2",
+      "before": "abc",
+      "after": "abc"
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Dates and text",
+      "table": "Results",
+      "cell": "F8",
+      "expression": "=(COUNTMATCHES(\"red-blue-red\",\"red\"))+Source::Data::B2-2",
+      "functions": [
+        "COUNTMATCHES"
+      ],
+      "input": "Source::Data::B2",
+      "before": 2,
+      "after": 3.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Dates and text",
+      "table": "Results",
+      "cell": "B9",
+      "expression": "=FIXED(1234+Source::Data::B2,2,TRUE)",
+      "functions": [
+        "FIXED"
+      ],
+      "input": "Source::Data::B2",
+      "before": "1236.00",
+      "after": "1237.00"
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Dates and text",
+      "table": "Results",
+      "cell": "C9",
+      "expression": "=DOLLAR(Source::Data::B2,2)",
+      "functions": [
+        "DOLLAR"
+      ],
+      "input": "Source::Data::B2",
+      "before": "$2.00",
+      "after": "$3.00"
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Dates and text",
+      "table": "Results",
+      "cell": "D9",
+      "expression": "=REPLACE(Source::Data::D2,1,2,\"CO\")",
+      "functions": [
+        "REPLACE"
+      ],
+      "input": "Source::Data::B2",
+      "before": "COPHA",
+      "after": "COPHA"
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Dates and text",
+      "table": "Results",
+      "cell": "E9",
+      "expression": "=REPT(Source::Data::D3,2)",
+      "functions": [
+        "REPT"
+      ],
+      "input": "Source::Data::B2",
+      "before": "betabeta",
+      "after": "betabeta"
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Dates and text",
+      "table": "Results",
+      "cell": "F9",
+      "expression": "=(SEARCH(\"ph\",Source::Data::D2))+Source::Data::B2-2",
+      "functions": [
+        "SEARCH"
+      ],
+      "input": "Source::Data::B2",
+      "before": 3,
+      "after": 4.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Dates and text",
+      "table": "Results",
+      "cell": "B10",
+      "expression": "=PLAINTEXT(Source::Data::D2)",
+      "functions": [
+        "PLAINTEXT"
+      ],
+      "input": "Source::Data::B2",
+      "before": "ALPHA",
+      "after": "ALPHA"
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Dates and text",
+      "table": "Results",
+      "cell": "C10",
+      "expression": "=ROMAN(Source::Data::B2)",
+      "functions": [
+        "ROMAN"
+      ],
+      "input": "Source::Data::B2",
+      "before": "II",
+      "after": "III"
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Dates and text",
+      "table": "Results",
+      "cell": "D10",
+      "expression": "=TEXTJOIN(\"-\",TRUE,Source::Data::D2,\"x\",Source::Data::D3)",
+      "functions": [
+        "TEXTJOIN"
+      ],
+      "input": "Source::Data::B2",
+      "before": "ALPHA-x-beta",
+      "after": "ALPHA-x-beta"
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Dates and text",
+      "table": "Results",
+      "cell": "E10",
+      "expression": "=HOUR(Source::Data::F2)+Source::Data::B2",
+      "functions": [
+        "HOUR"
+      ],
+      "input": "Source::Data::B2",
+      "before": 15,
+      "after": 16
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Dates and text",
+      "table": "Results",
+      "cell": "F10",
+      "expression": "=(DATEDIF(Source::Data::J2,Source::Data::J3,\"Y\"))+Source::Data::B2-2",
+      "functions": [
+        "DATEDIF"
+      ],
+      "input": "Source::Data::B2",
+      "before": 1,
+      "after": 2.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Math",
+      "table": "Results",
+      "cell": "B2",
+      "expression": "=(ROUND(PI(),6))+Source::Data::B2-2",
+      "functions": [
+        "PI",
+        "ROUND"
+      ],
+      "input": "Source::Data::B2",
+      "before": 3.141593,
+      "after": 4.141593
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Math",
+      "table": "Results",
+      "cell": "C2",
+      "expression": "=(ROUND(DEGREES(ACOS(0)),5))+Source::Data::B2-2",
+      "functions": [
+        "ACOS",
+        "DEGREES",
+        "ROUND"
+      ],
+      "input": "Source::Data::B2",
+      "before": 90,
+      "after": 91.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Math",
+      "table": "Results",
+      "cell": "D2",
+      "expression": "=(ACOSH(1))+Source::Data::B2-2",
+      "functions": [
+        "ACOSH"
+      ],
+      "input": "Source::Data::B2",
+      "before": 0,
+      "after": 1.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Math",
+      "table": "Results",
+      "cell": "E2",
+      "expression": "=(ROUND(DEGREES(ACOT(1)),5))+Source::Data::B2-2",
+      "functions": [
+        "ACOT",
+        "DEGREES",
+        "ROUND"
+      ],
+      "input": "Source::Data::B2",
+      "before": 45,
+      "after": 46.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Math",
+      "table": "Results",
+      "cell": "F2",
+      "expression": "=(ROUND(ACOTH(2),6))+Source::Data::B2-2",
+      "functions": [
+        "ACOTH",
+        "ROUND"
+      ],
+      "input": "Source::Data::B2",
+      "before": 0.549306,
+      "after": 1.549306
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Math",
+      "table": "Results",
+      "cell": "B3",
+      "expression": "=(ROUND(DEGREES(ASIN(1)),5))+Source::Data::B2-2",
+      "functions": [
+        "ASIN",
+        "DEGREES",
+        "ROUND"
+      ],
+      "input": "Source::Data::B2",
+      "before": 90,
+      "after": 91.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Math",
+      "table": "Results",
+      "cell": "C3",
+      "expression": "=(ASINH(0))+Source::Data::B2-2",
+      "functions": [
+        "ASINH"
+      ],
+      "input": "Source::Data::B2",
+      "before": 0,
+      "after": 1.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Math",
+      "table": "Results",
+      "cell": "D3",
+      "expression": "=(ROUND(DEGREES(ATAN(1)),5))+Source::Data::B2-2",
+      "functions": [
+        "ATAN",
+        "DEGREES",
+        "ROUND"
+      ],
+      "input": "Source::Data::B2",
+      "before": 45,
+      "after": 46.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Math",
+      "table": "Results",
+      "cell": "E3",
+      "expression": "=(ROUND(DEGREES(ATAN2(1,1)),5))+Source::Data::B2-2",
+      "functions": [
+        "ATAN2",
+        "DEGREES",
+        "ROUND"
+      ],
+      "input": "Source::Data::B2",
+      "before": 45,
+      "after": 46.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Math",
+      "table": "Results",
+      "cell": "F3",
+      "expression": "=(ATANH(0))+Source::Data::B2-2",
+      "functions": [
+        "ATANH"
+      ],
+      "input": "Source::Data::B2",
+      "before": 0,
+      "after": 1.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Math",
+      "table": "Results",
+      "cell": "B4",
+      "expression": "=(COS(0))+Source::Data::B2-2",
+      "functions": [
+        "COS"
+      ],
+      "input": "Source::Data::B2",
+      "before": 1,
+      "after": 2.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Math",
+      "table": "Results",
+      "cell": "C4",
+      "expression": "=(COSH(0))+Source::Data::B2-2",
+      "functions": [
+        "COSH"
+      ],
+      "input": "Source::Data::B2",
+      "before": 1,
+      "after": 2.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Math",
+      "table": "Results",
+      "cell": "D4",
+      "expression": "=(ROUND(COT(PI()/4),5))+Source::Data::B2-2",
+      "functions": [
+        "COT",
+        "PI",
+        "ROUND"
+      ],
+      "input": "Source::Data::B2",
+      "before": 1,
+      "after": 2.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Math",
+      "table": "Results",
+      "cell": "E4",
+      "expression": "=(ROUND(COTH(1),6))+Source::Data::B2-2",
+      "functions": [
+        "COTH",
+        "ROUND"
+      ],
+      "input": "Source::Data::B2",
+      "before": 1.313035,
+      "after": 2.313035
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Math",
+      "table": "Results",
+      "cell": "F4",
+      "expression": "=(ROUND(CSC(PI()/2),5))+Source::Data::B2-2",
+      "functions": [
+        "CSC",
+        "PI",
+        "ROUND"
+      ],
+      "input": "Source::Data::B2",
+      "before": 1,
+      "after": 2.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Math",
+      "table": "Results",
+      "cell": "B5",
+      "expression": "=(ROUND(CSCH(1),6))+Source::Data::B2-2",
+      "functions": [
+        "CSCH",
+        "ROUND"
+      ],
+      "input": "Source::Data::B2",
+      "before": 0.850918,
+      "after": 1.850918
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Math",
+      "table": "Results",
+      "cell": "C5",
+      "expression": "=(SEC(0))+Source::Data::B2-2",
+      "functions": [
+        "SEC"
+      ],
+      "input": "Source::Data::B2",
+      "before": 1,
+      "after": 2.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Math",
+      "table": "Results",
+      "cell": "D5",
+      "expression": "=(SECH(0))+Source::Data::B2-2",
+      "functions": [
+        "SECH"
+      ],
+      "input": "Source::Data::B2",
+      "before": 1,
+      "after": 2.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Math",
+      "table": "Results",
+      "cell": "E5",
+      "expression": "=(ROUND(SIN(RADIANS(30)),5))+Source::Data::B2-2",
+      "functions": [
+        "RADIANS",
+        "ROUND",
+        "SIN"
+      ],
+      "input": "Source::Data::B2",
+      "before": 0.5,
+      "after": 1.5
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Math",
+      "table": "Results",
+      "cell": "F5",
+      "expression": "=(SINH(0))+Source::Data::B2-2",
+      "functions": [
+        "SINH"
+      ],
+      "input": "Source::Data::B2",
+      "before": 0,
+      "after": 1.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Math",
+      "table": "Results",
+      "cell": "B6",
+      "expression": "=(ROUND(TAN(PI()/4),5))+Source::Data::B2-2",
+      "functions": [
+        "PI",
+        "ROUND",
+        "TAN"
+      ],
+      "input": "Source::Data::B2",
+      "before": 1,
+      "after": 2.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Math",
+      "table": "Results",
+      "cell": "C6",
+      "expression": "=(TANH(0))+Source::Data::B2-2",
+      "functions": [
+        "TANH"
+      ],
+      "input": "Source::Data::B2",
+      "before": 0,
+      "after": 1.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Math",
+      "table": "Results",
+      "cell": "D6",
+      "expression": "=(ROUND(SQRTPI(1),6))+Source::Data::B2-2",
+      "functions": [
+        "ROUND",
+        "SQRTPI"
+      ],
+      "input": "Source::Data::B2",
+      "before": 1.772454,
+      "after": 2.772454
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Math",
+      "table": "Results",
+      "cell": "E6",
+      "expression": "=(LN(1))+Source::Data::B2-2",
+      "functions": [
+        "LN"
+      ],
+      "input": "Source::Data::B2",
+      "before": 0,
+      "after": 1.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Math",
+      "table": "Results",
+      "cell": "F6",
+      "expression": "=(LOG(8,2))+Source::Data::B2-2",
+      "functions": [
+        "LOG"
+      ],
+      "input": "Source::Data::B2",
+      "before": 3,
+      "after": 4.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Math",
+      "table": "Results",
+      "cell": "B7",
+      "expression": "=(LOG10(100))+Source::Data::B2-2",
+      "functions": [
+        "LOG10"
+      ],
+      "input": "Source::Data::B2",
+      "before": 2,
+      "after": 3.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Math",
+      "table": "Results",
+      "cell": "C7",
+      "expression": "=EVEN(Source::Data::B2)",
+      "functions": [
+        "EVEN"
+      ],
+      "input": "Source::Data::B2",
+      "before": 2,
+      "after": 4
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Math",
+      "table": "Results",
+      "cell": "D7",
+      "expression": "=ODD(Source::Data::B2)",
+      "functions": [
+        "ODD"
+      ],
+      "input": "Source::Data::B2",
+      "before": 3,
+      "after": 3
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Math",
+      "table": "Results",
+      "cell": "E7",
+      "expression": "=FACT(Source::Data::B2)",
+      "functions": [
+        "FACT"
+      ],
+      "input": "Source::Data::B2",
+      "before": 2,
+      "after": 6
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Math",
+      "table": "Results",
+      "cell": "F7",
+      "expression": "=FACTDOUBLE(Source::Data::B2)",
+      "functions": [
+        "FACTDOUBLE"
+      ],
+      "input": "Source::Data::B2",
+      "before": 2,
+      "after": 3
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Math",
+      "table": "Results",
+      "cell": "B8",
+      "expression": "=COMBIN(4,Source::Data::B2)",
+      "functions": [
+        "COMBIN"
+      ],
+      "input": "Source::Data::B2",
+      "before": 6,
+      "after": 4
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Math",
+      "table": "Results",
+      "cell": "C8",
+      "expression": "=COMBINA(3,Source::Data::B2)",
+      "functions": [
+        "COMBINA"
+      ],
+      "input": "Source::Data::B2",
+      "before": 6,
+      "after": 10
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Math",
+      "table": "Results",
+      "cell": "D8",
+      "expression": "=MULTINOMIAL(Source::Data::B2,1)",
+      "functions": [
+        "MULTINOMIAL"
+      ],
+      "input": "Source::Data::B2",
+      "before": 3,
+      "after": 4
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Math",
+      "table": "Results",
+      "cell": "E8",
+      "expression": "=GCD(Source::Data::B2,8)",
+      "functions": [
+        "GCD"
+      ],
+      "input": "Source::Data::B2",
+      "before": 2,
+      "after": 1
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Math",
+      "table": "Results",
+      "cell": "F8",
+      "expression": "=LCM(Source::Data::B2,8)",
+      "functions": [
+        "LCM"
+      ],
+      "input": "Source::Data::B2",
+      "before": 8,
+      "after": 24
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Math",
+      "table": "Results",
+      "cell": "B9",
+      "expression": "=MROUND(Source::Data::B2+0.25,2)",
+      "functions": [
+        "MROUND"
+      ],
+      "input": "Source::Data::B2",
+      "before": 2,
+      "after": 4
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Math",
+      "table": "Results",
+      "cell": "C9",
+      "expression": "=QUOTIENT(12,Source::Data::B2)",
+      "functions": [
+        "QUOTIENT"
+      ],
+      "input": "Source::Data::B2",
+      "before": 6,
+      "after": 4
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Math",
+      "table": "Results",
+      "cell": "D9",
+      "expression": "=DELTA(Source::Data::B2,2)",
+      "functions": [
+        "DELTA"
+      ],
+      "input": "Source::Data::B2",
+      "before": 1,
+      "after": 0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Math",
+      "table": "Results",
+      "cell": "E9",
+      "expression": "=GESTEP(Source::Data::B2,3)",
+      "functions": [
+        "GESTEP"
+      ],
+      "input": "Source::Data::B2",
+      "before": 0,
+      "after": 1
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Math",
+      "table": "Results",
+      "cell": "F9",
+      "expression": "=ROUND(GAMMA(Source::Data::B2),5)",
+      "functions": [
+        "GAMMA",
+        "ROUND"
+      ],
+      "input": "Source::Data::B2",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Math",
+      "table": "Results",
+      "cell": "B10",
+      "expression": "=ROUND(GAMMALN(Source::Data::B2),6)",
+      "functions": [
+        "GAMMALN",
+        "ROUND"
+      ],
+      "input": "Source::Data::B2",
+      "before": 0,
+      "after": 0.693147
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Math",
+      "table": "Results",
+      "cell": "C10",
+      "expression": "=(ERF(0))+Source::Data::B2-2",
+      "functions": [
+        "ERF"
+      ],
+      "input": "Source::Data::B2",
+      "before": 0,
+      "after": 1.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Math",
+      "table": "Results",
+      "cell": "D10",
+      "expression": "=(ERFC(0))+Source::Data::B2-2",
+      "functions": [
+        "ERFC"
+      ],
+      "input": "Source::Data::B2",
+      "before": 1,
+      "after": 2.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Math",
+      "table": "Results",
+      "cell": "E10",
+      "expression": "=(FISHER(0))+Source::Data::B2-2",
+      "functions": [
+        "FISHER"
+      ],
+      "input": "Source::Data::B2",
+      "before": 0,
+      "after": 1.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Math",
+      "table": "Results",
+      "cell": "F10",
+      "expression": "=(FISHERINV(0))+Source::Data::B2-2",
+      "functions": [
+        "FISHERINV"
+      ],
+      "input": "Source::Data::B2",
+      "before": 0,
+      "after": 1.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Math",
+      "table": "Results",
+      "cell": "B11",
+      "expression": "=(BESSELJ(0,0))+Source::Data::B2-2",
+      "functions": [
+        "BESSELJ"
+      ],
+      "input": "Source::Data::B2",
+      "before": 1,
+      "after": 2.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Math",
+      "table": "Results",
+      "cell": "C11",
+      "expression": "=(ROUND(BESSELY(1,0),6))+Source::Data::B2-2",
+      "functions": [
+        "BESSELY",
+        "ROUND"
+      ],
+      "input": "Source::Data::B2",
+      "before": 0.088257,
+      "after": 1.088257
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Math",
+      "table": "Results",
+      "cell": "D11",
+      "expression": "=(MDETERM(Source::Data::G2:H3))+Source::Data::B2-2",
+      "functions": [
+        "MDETERM"
+      ],
+      "input": "Source::Data::B2",
+      "before": -1,
+      "after": 0.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Math",
+      "table": "Results",
+      "cell": "E11",
+      "expression": "=POLYNOMIAL(Source::Data::B2,Source::Data::G2:G4)",
+      "functions": [
+        "POLYNOMIAL"
+      ],
+      "input": "Source::Data::B2",
+      "before": 11,
+      "after": 18
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Math",
+      "table": "Results",
+      "cell": "F11",
+      "expression": "=SERIESSUM(Source::Data::B2,0,1,Source::Data::G2:G4)",
+      "functions": [
+        "SERIESSUM"
+      ],
+      "input": "Source::Data::B2",
+      "before": 17,
+      "after": 34
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Conversions",
+      "table": "Results",
+      "cell": "B2",
+      "expression": "=(BASETONUM(\"1101\",2))+Source::Data::B2-2",
+      "functions": [
+        "BASETONUM"
+      ],
+      "input": "Source::Data::B2",
+      "before": 13,
+      "after": 14.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Conversions",
+      "table": "Results",
+      "cell": "C2",
+      "expression": "=NUMTOBASE(Source::Data::B2+11,2,4)",
+      "functions": [
+        "NUMTOBASE"
+      ],
+      "input": "Source::Data::B2",
+      "before": 13,
+      "after": 14
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Conversions",
+      "table": "Results",
+      "cell": "D2",
+      "expression": "=BIN2DEC(\"1101\")",
+      "functions": [
+        "BIN2DEC"
+      ],
+      "input": "Source::Data::B2",
+      "before": 13,
+      "after": 13
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Conversions",
+      "table": "Results",
+      "cell": "E2",
+      "expression": "=BIN2HEX(\"1101\")",
+      "functions": [
+        "BIN2HEX"
+      ],
+      "input": "Source::Data::B2",
+      "before": 13,
+      "after": 13
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Conversions",
+      "table": "Results",
+      "cell": "F2",
+      "expression": "=BIN2OCT(\"1101\")",
+      "functions": [
+        "BIN2OCT"
+      ],
+      "input": "Source::Data::B2",
+      "before": 13,
+      "after": 13
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Conversions",
+      "table": "Results",
+      "cell": "B3",
+      "expression": "=DEC2BIN(Source::Data::B2+11)",
+      "functions": [
+        "DEC2BIN"
+      ],
+      "input": "Source::Data::B2",
+      "before": 13,
+      "after": 14
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Conversions",
+      "table": "Results",
+      "cell": "C3",
+      "expression": "=DEC2HEX(Source::Data::B2+11)",
+      "functions": [
+        "DEC2HEX"
+      ],
+      "input": "Source::Data::B2",
+      "before": 13,
+      "after": 14
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Conversions",
+      "table": "Results",
+      "cell": "D3",
+      "expression": "=DEC2OCT(Source::Data::B2+11)",
+      "functions": [
+        "DEC2OCT"
+      ],
+      "input": "Source::Data::B2",
+      "before": 13,
+      "after": 14
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Conversions",
+      "table": "Results",
+      "cell": "E3",
+      "expression": "=HEX2BIN(\"D\")",
+      "functions": [
+        "HEX2BIN"
+      ],
+      "input": "Source::Data::B2",
+      "before": 13,
+      "after": 13
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Conversions",
+      "table": "Results",
+      "cell": "F3",
+      "expression": "=HEX2DEC(\"D\")",
+      "functions": [
+        "HEX2DEC"
+      ],
+      "input": "Source::Data::B2",
+      "before": 13,
+      "after": 13
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Conversions",
+      "table": "Results",
+      "cell": "B4",
+      "expression": "=HEX2OCT(\"D\")",
+      "functions": [
+        "HEX2OCT"
+      ],
+      "input": "Source::Data::B2",
+      "before": 13,
+      "after": 13
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Conversions",
+      "table": "Results",
+      "cell": "C4",
+      "expression": "=OCT2BIN(\"15\")",
+      "functions": [
+        "OCT2BIN"
+      ],
+      "input": "Source::Data::B2",
+      "before": 13,
+      "after": 13
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Conversions",
+      "table": "Results",
+      "cell": "D4",
+      "expression": "=OCT2DEC(\"15\")",
+      "functions": [
+        "OCT2DEC"
+      ],
+      "input": "Source::Data::B2",
+      "before": 13,
+      "after": 13
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Conversions",
+      "table": "Results",
+      "cell": "E4",
+      "expression": "=OCT2HEX(\"15\")",
+      "functions": [
+        "OCT2HEX"
+      ],
+      "input": "Source::Data::B2",
+      "before": 13,
+      "after": 13
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Conversions",
+      "table": "Results",
+      "cell": "F4",
+      "expression": "=BITAND(Source::Data::B2,1)",
+      "functions": [
+        "BITAND"
+      ],
+      "input": "Source::Data::B2",
+      "before": 0,
+      "after": 1
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Conversions",
+      "table": "Results",
+      "cell": "B5",
+      "expression": "=BITOR(Source::Data::B2,4)",
+      "functions": [
+        "BITOR"
+      ],
+      "input": "Source::Data::B2",
+      "before": 6,
+      "after": 7
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Conversions",
+      "table": "Results",
+      "cell": "C5",
+      "expression": "=BITXOR(Source::Data::B2,3)",
+      "functions": [
+        "BITXOR"
+      ],
+      "input": "Source::Data::B2",
+      "before": 1,
+      "after": 0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Conversions",
+      "table": "Results",
+      "cell": "D5",
+      "expression": "=BITLSHIFT(Source::Data::B2,2)",
+      "functions": [
+        "BITLSHIFT"
+      ],
+      "input": "Source::Data::B2",
+      "before": 8,
+      "after": 12
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Conversions",
+      "table": "Results",
+      "cell": "E5",
+      "expression": "=BITRSHIFT(8,Source::Data::B2)",
+      "functions": [
+        "BITRSHIFT"
+      ],
+      "input": "Source::Data::B2",
+      "before": 2,
+      "after": 1
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Conversions",
+      "table": "Results",
+      "cell": "F5",
+      "expression": "=CONVERT(Source::Data::B2,\"m\",\"cm\")",
+      "functions": [
+        "CONVERT"
+      ],
+      "input": "Source::Data::B2",
+      "before": 200,
+      "after": 300
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Statistics",
+      "table": "Results",
+      "cell": "B2",
+      "expression": "=(AVEDEV(Source::Data::G2:G5))+Source::Data::B2-2",
+      "functions": [
+        "AVEDEV"
+      ],
+      "input": "Source::Data::B2",
+      "before": 1,
+      "after": 2.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Statistics",
+      "table": "Results",
+      "cell": "C2",
+      "expression": "=(AVERAGEA(Source::Data::G2:G5))+Source::Data::B2-2",
+      "functions": [
+        "AVERAGEA"
+      ],
+      "input": "Source::Data::B2",
+      "before": 2.5,
+      "after": 3.5
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Statistics",
+      "table": "Results",
+      "cell": "D2",
+      "expression": "=(DEVSQ(Source::Data::G2:G5))+Source::Data::B2-2",
+      "functions": [
+        "DEVSQ"
+      ],
+      "input": "Source::Data::B2",
+      "before": 5,
+      "after": 6.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Statistics",
+      "table": "Results",
+      "cell": "E2",
+      "expression": "=(ROUND(GEOMEAN(1,4),5))+Source::Data::B2-2",
+      "functions": [
+        "GEOMEAN",
+        "ROUND"
+      ],
+      "input": "Source::Data::B2",
+      "before": 2,
+      "after": 3.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Statistics",
+      "table": "Results",
+      "cell": "F2",
+      "expression": "=(ROUND(HARMEAN(1,4),5))+Source::Data::B2-2",
+      "functions": [
+        "HARMEAN",
+        "ROUND"
+      ],
+      "input": "Source::Data::B2",
+      "before": 1.6,
+      "after": 2.6
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Statistics",
+      "table": "Results",
+      "cell": "B3",
+      "expression": "=MAXA(Source::Data::B2:B5)",
+      "functions": [
+        "MAXA"
+      ],
+      "input": "Source::Data::B2",
+      "before": 8,
+      "after": 8
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Statistics",
+      "table": "Results",
+      "cell": "C3",
+      "expression": "=MINA(Source::Data::B2:B5)",
+      "functions": [
+        "MINA"
+      ],
+      "input": "Source::Data::B2",
+      "before": 2,
+      "after": 3
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Statistics",
+      "table": "Results",
+      "cell": "D3",
+      "expression": "=MODE(Source::Data::B2,1,2,3,Source::Data::B2)",
+      "functions": [
+        "MODE"
+      ],
+      "input": "Source::Data::B2",
+      "before": 2,
+      "after": 3
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Statistics",
+      "table": "Results",
+      "cell": "E3",
+      "expression": "=(STDEVA(1,2,3))+Source::Data::B2-2",
+      "functions": [
+        "STDEVA"
+      ],
+      "input": "Source::Data::B2",
+      "before": 1,
+      "after": 2.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Statistics",
+      "table": "Results",
+      "cell": "F3",
+      "expression": "=(STDEVPA(1,3))+Source::Data::B2-2",
+      "functions": [
+        "STDEVPA"
+      ],
+      "input": "Source::Data::B2",
+      "before": 1,
+      "after": 2.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Statistics",
+      "table": "Results",
+      "cell": "B4",
+      "expression": "=SUMSQ(Source::Data::B2,4)",
+      "functions": [
+        "SUMSQ"
+      ],
+      "input": "Source::Data::B2",
+      "before": 20,
+      "after": 25
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Statistics",
+      "table": "Results",
+      "cell": "C4",
+      "expression": "=(VAR(1,2,3))+Source::Data::B2-2",
+      "functions": [
+        "VAR"
+      ],
+      "input": "Source::Data::B2",
+      "before": 1,
+      "after": 2.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Statistics",
+      "table": "Results",
+      "cell": "D4",
+      "expression": "=(VARA(1,2,3))+Source::Data::B2-2",
+      "functions": [
+        "VARA"
+      ],
+      "input": "Source::Data::B2",
+      "before": 1,
+      "after": 2.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Statistics",
+      "table": "Results",
+      "cell": "E4",
+      "expression": "=(VARP(1,3))+Source::Data::B2-2",
+      "functions": [
+        "VARP"
+      ],
+      "input": "Source::Data::B2",
+      "before": 1,
+      "after": 2.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Statistics",
+      "table": "Results",
+      "cell": "F4",
+      "expression": "=(VARPA(1,3))+Source::Data::B2-2",
+      "functions": [
+        "VARPA"
+      ],
+      "input": "Source::Data::B2",
+      "before": 1,
+      "after": 2.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Statistics",
+      "table": "Results",
+      "cell": "B5",
+      "expression": "=LARGE(Source::Data::G2:G5,Source::Data::B2)",
+      "functions": [
+        "LARGE"
+      ],
+      "input": "Source::Data::B2",
+      "before": 3,
+      "after": 2
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Statistics",
+      "table": "Results",
+      "cell": "C5",
+      "expression": "=SMALL(Source::Data::G2:G5,Source::Data::B2)",
+      "functions": [
+        "SMALL"
+      ],
+      "input": "Source::Data::B2",
+      "before": 2,
+      "after": 3
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Statistics",
+      "table": "Results",
+      "cell": "D5",
+      "expression": "=(PERCENTILE(Source::Data::G2:G5,0.5))+Source::Data::B2-2",
+      "functions": [
+        "PERCENTILE"
+      ],
+      "input": "Source::Data::B2",
+      "before": 2.5,
+      "after": 3.5
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Statistics",
+      "table": "Results",
+      "cell": "E5",
+      "expression": "=(PERCENTRANK(Source::Data::G2:G4,2,3))+Source::Data::B2-2",
+      "functions": [
+        "PERCENTRANK"
+      ],
+      "input": "Source::Data::B2",
+      "before": 0.5,
+      "after": 1.5
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Statistics",
+      "table": "Results",
+      "cell": "F5",
+      "expression": "=(QUARTILE(Source::Data::G2:G5,2))+Source::Data::B2-2",
+      "functions": [
+        "QUARTILE"
+      ],
+      "input": "Source::Data::B2",
+      "before": 2.5,
+      "after": 3.5
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Statistics",
+      "table": "Results",
+      "cell": "B6",
+      "expression": "=RANK(Source::Data::B2,Source::Data::G2:G5,0)",
+      "functions": [
+        "RANK"
+      ],
+      "input": "Source::Data::B2",
+      "before": 3,
+      "after": 2
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Statistics",
+      "table": "Results",
+      "cell": "C6",
+      "expression": "=(SUMX2MY2(Source::Data::H2:H5,Source::Data::G2:G5))+Source::Data::B2-2",
+      "functions": [
+        "SUMX2MY2"
+      ],
+      "input": "Source::Data::B2",
+      "before": 134,
+      "after": 135.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Statistics",
+      "table": "Results",
+      "cell": "D6",
+      "expression": "=(SUMX2PY2(Source::Data::H2:H5,Source::Data::G2:G5))+Source::Data::B2-2",
+      "functions": [
+        "SUMX2PY2"
+      ],
+      "input": "Source::Data::B2",
+      "before": 194,
+      "after": 195.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Statistics",
+      "table": "Results",
+      "cell": "E6",
+      "expression": "=(SUMXMY2(Source::Data::H2:H5,Source::Data::G2:G5))+Source::Data::B2-2",
+      "functions": [
+        "SUMXMY2"
+      ],
+      "input": "Source::Data::B2",
+      "before": 54,
+      "after": 55.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Statistics",
+      "table": "Results",
+      "cell": "F6",
+      "expression": "=(CORREL(Source::Data::G2:G5,Source::Data::H2:H5))+Source::Data::B2-2",
+      "functions": [
+        "CORREL"
+      ],
+      "input": "Source::Data::B2",
+      "before": 1,
+      "after": 2.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Statistics",
+      "table": "Results",
+      "cell": "B7",
+      "expression": "=(COVAR(Source::Data::G2:G5,Source::Data::H2:H5))+Source::Data::B2-2",
+      "functions": [
+        "COVAR"
+      ],
+      "input": "Source::Data::B2",
+      "before": 2.5,
+      "after": 3.5
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Statistics",
+      "table": "Results",
+      "cell": "C7",
+      "expression": "=(PEARSON(Source::Data::G2:G5,Source::Data::H2:H5))+Source::Data::B2-2",
+      "functions": [
+        "PEARSON"
+      ],
+      "input": "Source::Data::B2",
+      "before": 1,
+      "after": 2.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Statistics",
+      "table": "Results",
+      "cell": "D7",
+      "expression": "=(SLOPE(Source::Data::H2:H5,Source::Data::G2:G5))+Source::Data::B2-2",
+      "functions": [
+        "SLOPE"
+      ],
+      "input": "Source::Data::B2",
+      "before": 2,
+      "after": 3.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Statistics",
+      "table": "Results",
+      "cell": "E7",
+      "expression": "=(INTERCEPT(Source::Data::H2:H5,Source::Data::G2:G5))+Source::Data::B2-2",
+      "functions": [
+        "INTERCEPT"
+      ],
+      "input": "Source::Data::B2",
+      "before": 1,
+      "after": 2.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Statistics",
+      "table": "Results",
+      "cell": "F7",
+      "expression": "=(RSQ(Source::Data::H2:H5,Source::Data::G2:G5))+Source::Data::B2-2",
+      "functions": [
+        "RSQ"
+      ],
+      "input": "Source::Data::B2",
+      "before": 1,
+      "after": 2.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Statistics",
+      "table": "Results",
+      "cell": "B8",
+      "expression": "=FORECAST(Source::Data::B2,Source::Data::H2:H5,Source::Data::G2:G5)",
+      "functions": [
+        "FORECAST"
+      ],
+      "input": "Source::Data::B2",
+      "before": 5,
+      "after": 7
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Statistics",
+      "table": "Results",
+      "cell": "C8",
+      "expression": "=STANDARDIZE(Source::Data::B2,2,2)",
+      "functions": [
+        "STANDARDIZE"
+      ],
+      "input": "Source::Data::B2",
+      "before": 0,
+      "after": 0.5
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Statistics",
+      "table": "Results",
+      "cell": "D8",
+      "expression": "=(NORMDIST(0,0,1,TRUE))+Source::Data::B2-2",
+      "functions": [
+        "NORMDIST"
+      ],
+      "input": "Source::Data::B2",
+      "before": 0.5,
+      "after": 1.5
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Statistics",
+      "table": "Results",
+      "cell": "E8",
+      "expression": "=(NORMINV(0.5,2,1))+Source::Data::B2-2",
+      "functions": [
+        "NORMINV"
+      ],
+      "input": "Source::Data::B2",
+      "before": 2,
+      "after": 3.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Statistics",
+      "table": "Results",
+      "cell": "F8",
+      "expression": "=(NORMSDIST(0))+Source::Data::B2-2",
+      "functions": [
+        "NORMSDIST"
+      ],
+      "input": "Source::Data::B2",
+      "before": 0.5,
+      "after": 1.5
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Statistics",
+      "table": "Results",
+      "cell": "B9",
+      "expression": "=(NORMSINV(0.5))+Source::Data::B2-2",
+      "functions": [
+        "NORMSINV"
+      ],
+      "input": "Source::Data::B2",
+      "before": 0,
+      "after": 1.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Statistics",
+      "table": "Results",
+      "cell": "C9",
+      "expression": "=(LOGNORMDIST(1,0,1))+Source::Data::B2-2",
+      "functions": [
+        "LOGNORMDIST"
+      ],
+      "input": "Source::Data::B2",
+      "before": 0.5,
+      "after": 1.5
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Statistics",
+      "table": "Results",
+      "cell": "D9",
+      "expression": "=(LOGINV(0.5,0,1))+Source::Data::B2-2",
+      "functions": [
+        "LOGINV"
+      ],
+      "input": "Source::Data::B2",
+      "before": 1,
+      "after": 2.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Statistics",
+      "table": "Results",
+      "cell": "E9",
+      "expression": "=(ROUND(EXPONDIST(1,1,TRUE),6))+Source::Data::B2-2",
+      "functions": [
+        "EXPONDIST",
+        "ROUND"
+      ],
+      "input": "Source::Data::B2",
+      "before": 0.632121,
+      "after": 1.632121
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Statistics",
+      "table": "Results",
+      "cell": "F9",
+      "expression": "=(ROUND(WEIBULL(1,1,1,TRUE),6))+Source::Data::B2-2",
+      "functions": [
+        "ROUND",
+        "WEIBULL"
+      ],
+      "input": "Source::Data::B2",
+      "before": 0.632121,
+      "after": 1.632121
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Statistics",
+      "table": "Results",
+      "cell": "B10",
+      "expression": "=(ROUND(GAMMADIST(1,1,1,TRUE),6))+Source::Data::B2-2",
+      "functions": [
+        "GAMMADIST",
+        "ROUND"
+      ],
+      "input": "Source::Data::B2",
+      "before": 0.632121,
+      "after": 1.632121
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Statistics",
+      "table": "Results",
+      "cell": "C10",
+      "expression": "=(ROUND(GAMMAINV(0.5,1,1),6))+Source::Data::B2-2",
+      "functions": [
+        "GAMMAINV",
+        "ROUND"
+      ],
+      "input": "Source::Data::B2",
+      "before": 0.693147,
+      "after": 1.693147
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Statistics",
+      "table": "Results",
+      "cell": "D10",
+      "expression": "=(BETADIST(0.5,1,1))+Source::Data::B2-2",
+      "functions": [
+        "BETADIST"
+      ],
+      "input": "Source::Data::B2",
+      "before": 0.5,
+      "after": 1.5
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Statistics",
+      "table": "Results",
+      "cell": "E10",
+      "expression": "=(BETAINV(0.5,1,1))+Source::Data::B2-2",
+      "functions": [
+        "BETAINV"
+      ],
+      "input": "Source::Data::B2",
+      "before": 0.5,
+      "after": 1.5
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Statistics",
+      "table": "Results",
+      "cell": "F10",
+      "expression": "=(BINOMDIST(1,2,0.5,FALSE))+Source::Data::B2-2",
+      "functions": [
+        "BINOMDIST"
+      ],
+      "input": "Source::Data::B2",
+      "before": 0.5,
+      "after": 1.5
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Statistics",
+      "table": "Results",
+      "cell": "B11",
+      "expression": "=(NEGBINOMDIST(1,1,0.5))+Source::Data::B2-2",
+      "functions": [
+        "NEGBINOMDIST"
+      ],
+      "input": "Source::Data::B2",
+      "before": 0.25,
+      "after": 1.25
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Statistics",
+      "table": "Results",
+      "cell": "C11",
+      "expression": "=(ROUND(POISSON(0,1,FALSE),6))+Source::Data::B2-2",
+      "functions": [
+        "POISSON",
+        "ROUND"
+      ],
+      "input": "Source::Data::B2",
+      "before": 0.367879,
+      "after": 1.367879
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Statistics",
+      "table": "Results",
+      "cell": "D11",
+      "expression": "=(CRITBINOM(2,0.5,0.5))+Source::Data::B2-2",
+      "functions": [
+        "CRITBINOM"
+      ],
+      "input": "Source::Data::B2",
+      "before": 1,
+      "after": 2.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Statistics",
+      "table": "Results",
+      "cell": "E11",
+      "expression": "=(ROUND(CONFIDENCE(0.05,1,100),6))+Source::Data::B2-2",
+      "functions": [
+        "CONFIDENCE",
+        "ROUND"
+      ],
+      "input": "Source::Data::B2",
+      "before": 0.195996,
+      "after": 1.195996
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Statistics",
+      "table": "Results",
+      "cell": "F11",
+      "expression": "=(ROUND(CHIDIST(2,2),6))+Source::Data::B2-2",
+      "functions": [
+        "CHIDIST",
+        "ROUND"
+      ],
+      "input": "Source::Data::B2",
+      "before": 0.367879,
+      "after": 1.367879
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Statistics",
+      "table": "Results",
+      "cell": "B12",
+      "expression": "=(ROUND(CHIINV(0.5,2),6))+Source::Data::B2-2",
+      "functions": [
+        "CHIINV",
+        "ROUND"
+      ],
+      "input": "Source::Data::B2",
+      "before": 1.386294,
+      "after": 2.386294
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Statistics",
+      "table": "Results",
+      "cell": "C12",
+      "expression": "=(ROUND(CHITEST(Source::Data::C2:C5,Source::Data::G2:G5),6))+Source::Data::B2-2",
+      "functions": [
+        "CHITEST",
+        "ROUND"
+      ],
+      "input": "Source::Data::B2",
+      "before": 1,
+      "after": 2.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Statistics",
+      "table": "Results",
+      "cell": "D12",
+      "expression": "=(ROUND(FDIST(1,1,1),6))+Source::Data::B2-2",
+      "functions": [
+        "FDIST",
+        "ROUND"
+      ],
+      "input": "Source::Data::B2",
+      "before": 0.5,
+      "after": 1.5
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Statistics",
+      "table": "Results",
+      "cell": "E12",
+      "expression": "=(ROUND(FINV(0.5,1,1),6))+Source::Data::B2-2",
+      "functions": [
+        "FINV",
+        "ROUND"
+      ],
+      "input": "Source::Data::B2",
+      "before": 1,
+      "after": 2.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Statistics",
+      "table": "Results",
+      "cell": "F12",
+      "expression": "=(ROUND(TDIST(1,1,2),6))+Source::Data::B2-2",
+      "functions": [
+        "ROUND",
+        "TDIST"
+      ],
+      "input": "Source::Data::B2",
+      "before": 0.5,
+      "after": 1.5
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Statistics",
+      "table": "Results",
+      "cell": "B13",
+      "expression": "=(ROUND(TINV(0.5,1),6))+Source::Data::B2-2",
+      "functions": [
+        "ROUND",
+        "TINV"
+      ],
+      "input": "Source::Data::B2",
+      "before": 1,
+      "after": 2.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Statistics",
+      "table": "Results",
+      "cell": "C13",
+      "expression": "=(ROUND(TTEST(Source::Data::C2:C5,Source::Data::G2:G5,2,2),6))+Source::Data::B2-2",
+      "functions": [
+        "ROUND",
+        "TTEST"
+      ],
+      "input": "Source::Data::B2",
+      "before": 1,
+      "after": 2.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Statistics",
+      "table": "Results",
+      "cell": "D13",
+      "expression": "=(ROUND(ZTEST(Source::Data::G2:G5,2.5,1),6))+Source::Data::B2-2",
+      "functions": [
+        "ROUND",
+        "ZTEST"
+      ],
+      "input": "Source::Data::B2",
+      "before": 0.5,
+      "after": 1.5
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Cash flows",
+      "table": "Results",
+      "cell": "B2",
+      "expression": "=(ROUND(PMT(0.1,1,100,0,0),6))+Source::Data::B2-2",
+      "functions": [
+        "PMT",
+        "ROUND"
+      ],
+      "input": "Source::Data::B2",
+      "before": -110,
+      "after": -109.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Cash flows",
+      "table": "Results",
+      "cell": "C2",
+      "expression": "=(ROUND(PV(0.1,1,-110,0,0),6))+Source::Data::B2-2",
+      "functions": [
+        "PV",
+        "ROUND"
+      ],
+      "input": "Source::Data::B2",
+      "before": 100,
+      "after": 101.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Cash flows",
+      "table": "Results",
+      "cell": "D2",
+      "expression": "=(ROUND(FV(0.1,1,0,-100,0),6))+Source::Data::B2-2",
+      "functions": [
+        "FV",
+        "ROUND"
+      ],
+      "input": "Source::Data::B2",
+      "before": 110,
+      "after": 111.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Cash flows",
+      "table": "Results",
+      "cell": "E2",
+      "expression": "=(ROUND(NPER(0.1,-110,100,0,0),6))+Source::Data::B2-2",
+      "functions": [
+        "NPER",
+        "ROUND"
+      ],
+      "input": "Source::Data::B2",
+      "before": 1,
+      "after": 2.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Cash flows",
+      "table": "Results",
+      "cell": "F2",
+      "expression": "=(ROUND(RATE(1,-110,100,0,0,0.05),6))+Source::Data::B2-2",
+      "functions": [
+        "RATE",
+        "ROUND"
+      ],
+      "input": "Source::Data::B2",
+      "before": 0.1,
+      "after": 1.1
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Cash flows",
+      "table": "Results",
+      "cell": "B3",
+      "expression": "=(ROUND(IPMT(0.1,1,1,100,0,0),6))+Source::Data::B2-2",
+      "functions": [
+        "IPMT",
+        "ROUND"
+      ],
+      "input": "Source::Data::B2",
+      "before": -10,
+      "after": -9.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Cash flows",
+      "table": "Results",
+      "cell": "C3",
+      "expression": "=(ROUND(PPMT(0.1,1,1,100,0,0),6))+Source::Data::B2-2",
+      "functions": [
+        "PPMT",
+        "ROUND"
+      ],
+      "input": "Source::Data::B2",
+      "before": -100,
+      "after": -99.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Cash flows",
+      "table": "Results",
+      "cell": "D3",
+      "expression": "=(ISPMT(0.1,1,2,100))+Source::Data::B2-2",
+      "functions": [
+        "ISPMT"
+      ],
+      "input": "Source::Data::B2",
+      "before": -5,
+      "after": -4.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Cash flows",
+      "table": "Results",
+      "cell": "E3",
+      "expression": "=(ROUND(CUMIPMT(0.1,1,100,1,1,0),6))+Source::Data::B2-2",
+      "functions": [
+        "CUMIPMT",
+        "ROUND"
+      ],
+      "input": "Source::Data::B2",
+      "before": -10,
+      "after": -9.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Cash flows",
+      "table": "Results",
+      "cell": "F3",
+      "expression": "=(ROUND(CUMPRINC(0.1,1,100,1,1,0),6))+Source::Data::B2-2",
+      "functions": [
+        "CUMPRINC",
+        "ROUND"
+      ],
+      "input": "Source::Data::B2",
+      "before": -100,
+      "after": -99.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Cash flows",
+      "table": "Results",
+      "cell": "B4",
+      "expression": "=(ROUND(NPV(0.1,110),6))+Source::Data::B2-2",
+      "functions": [
+        "NPV",
+        "ROUND"
+      ],
+      "input": "Source::Data::B2",
+      "before": 100,
+      "after": 101.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Cash flows",
+      "table": "Results",
+      "cell": "C4",
+      "expression": "=(ROUND(IRR(Source::Data::I2:I3,0.05),6))+Source::Data::B2-2",
+      "functions": [
+        "IRR",
+        "ROUND"
+      ],
+      "input": "Source::Data::B2",
+      "before": 0.1,
+      "after": 1.1
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Cash flows",
+      "table": "Results",
+      "cell": "D4",
+      "expression": "=(ROUND(MIRR(Source::Data::I2:I3,0.05,0.05),6))+Source::Data::B2-2",
+      "functions": [
+        "MIRR",
+        "ROUND"
+      ],
+      "input": "Source::Data::B2",
+      "before": 0.1,
+      "after": 1.1
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Cash flows",
+      "table": "Results",
+      "cell": "E4",
+      "expression": "=(ROUND(XIRR(Source::Data::I2:I3,Source::Data::J2:J3,0.05),6))+Source::Data::B2-2",
+      "functions": [
+        "ROUND",
+        "XIRR"
+      ],
+      "input": "Source::Data::B2",
+      "before": 0.1,
+      "after": 1.1
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Cash flows",
+      "table": "Results",
+      "cell": "F4",
+      "expression": "=(ROUND(XNPV(0.1,Source::Data::I2:I3,Source::Data::J2:J3),6))+Source::Data::B2-2",
+      "functions": [
+        "ROUND",
+        "XNPV"
+      ],
+      "input": "Source::Data::B2",
+      "before": 0,
+      "after": 1.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Cash flows",
+      "table": "Results",
+      "cell": "B5",
+      "expression": "=(ROUND(EFFECT(0.12,12),6))+Source::Data::B2-2",
+      "functions": [
+        "EFFECT",
+        "ROUND"
+      ],
+      "input": "Source::Data::B2",
+      "before": 0.126825,
+      "after": 1.126825
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Cash flows",
+      "table": "Results",
+      "cell": "C5",
+      "expression": "=(ROUND(NOMINAL(0.21,2),6))+Source::Data::B2-2",
+      "functions": [
+        "NOMINAL",
+        "ROUND"
+      ],
+      "input": "Source::Data::B2",
+      "before": 0.2,
+      "after": 1.2
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Cash flows",
+      "table": "Results",
+      "cell": "D5",
+      "expression": "=(SLN(120,20,5))+Source::Data::B2-2",
+      "functions": [
+        "SLN"
+      ],
+      "input": "Source::Data::B2",
+      "before": 20,
+      "after": 21.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Cash flows",
+      "table": "Results",
+      "cell": "E5",
+      "expression": "=(SYD(120,20,4,1))+Source::Data::B2-2",
+      "functions": [
+        "SYD"
+      ],
+      "input": "Source::Data::B2",
+      "before": 40,
+      "after": 41.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Cash flows",
+      "table": "Results",
+      "cell": "F5",
+      "expression": "=(DB(100,25,2,1,12))+Source::Data::B2-2",
+      "functions": [
+        "DB"
+      ],
+      "input": "Source::Data::B2",
+      "before": 50,
+      "after": 51.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Cash flows",
+      "table": "Results",
+      "cell": "B6",
+      "expression": "=(DDB(100,0,4,1,2))+Source::Data::B2-2",
+      "functions": [
+        "DDB"
+      ],
+      "input": "Source::Data::B2",
+      "before": 50,
+      "after": 51.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Cash flows",
+      "table": "Results",
+      "cell": "C6",
+      "expression": "=(VDB(100,0,4,0,1,2,FALSE))+Source::Data::B2-2",
+      "functions": [
+        "VDB"
+      ],
+      "input": "Source::Data::B2",
+      "before": 50,
+      "after": 51.0
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Cash flows",
+      "table": "Results",
+      "cell": "D6",
+      "expression": "=ROUND(PMT(0,Source::Data::B2,120),4)",
+      "functions": [
+        "PMT",
+        "ROUND"
+      ],
+      "input": "Source::Data::B2",
+      "before": -60,
+      "after": -40
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Cash flows",
+      "table": "Results",
+      "cell": "E6",
+      "expression": "=ROUND(FV(0,Source::Data::B2,-10),4)",
+      "functions": [
+        "FV",
+        "ROUND"
+      ],
+      "input": "Source::Data::B2",
+      "before": 20,
+      "after": 30
+    },
+    {
+      "plan": "AdvancedCheck",
+      "after_plan": "AdvancedEdited",
+      "sheet": "Cash flows",
+      "table": "Results",
+      "cell": "F6",
+      "expression": "=ROUND(PV(0,Source::Data::B2,-10),4)",
+      "functions": [
+        "PV",
+        "ROUND"
+      ],
+      "input": "Source::Data::B2",
+      "before": 20,
+      "after": 30
+    },
+    {
+      "plan": "Spans",
+      "after_plan": "SpansEdited",
+      "sheet": "Source",
+      "table": "Local",
+      "cell": "B2",
+      "expression": "=SUM(Source::Lines::$B)",
+      "functions": [
+        "SUM"
+      ],
+      "input": "Source::Lines::B2",
+      "before": 14,
+      "after": 15
+    },
+    {
+      "plan": "Spans",
+      "after_plan": "SpansEdited",
+      "sheet": "Source",
+      "table": "Local",
+      "cell": "C2",
+      "expression": "=SUM(Source::Lines::B)",
+      "functions": [
+        "SUM"
+      ],
+      "input": "Source::Lines::B2",
+      "before": 14,
+      "after": 15
+    },
+    {
+      "plan": "Spans",
+      "after_plan": "SpansEdited",
+      "sheet": "Source",
+      "table": "Local",
+      "cell": "D2",
+      "expression": "=SUM(Source::Lines::$C)",
+      "functions": [
+        "SUM"
+      ],
+      "input": "Source::Lines::B2",
+      "before": 24,
+      "after": 24
+    },
+    {
+      "plan": "Spans",
+      "after_plan": "SpansEdited",
+      "sheet": "Source",
+      "table": "Local",
+      "cell": "B3",
+      "expression": "=SUM(Source::Lines::2)",
+      "functions": [
+        "SUM"
+      ],
+      "input": "Source::Lines::B2",
+      "before": 5,
+      "after": 6
+    },
+    {
+      "plan": "Spans",
+      "after_plan": "SpansEdited",
+      "sheet": "Source",
+      "table": "Local",
+      "cell": "C3",
+      "expression": "=SUM(Source::Lines::$2)",
+      "functions": [
+        "SUM"
+      ],
+      "input": "Source::Lines::B2",
+      "before": 5,
+      "after": 6
+    },
+    {
+      "plan": "Spans",
+      "after_plan": "SpansEdited",
+      "sheet": "Source",
+      "table": "Local",
+      "cell": "D3",
+      "expression": "=SUM(Source::Lines::3)",
+      "functions": [
+        "SUM"
+      ],
+      "input": "Source::Lines::B2",
+      "before": 8,
+      "after": 8
+    },
+    {
+      "plan": "Spans",
+      "after_plan": "SpansEdited",
+      "sheet": "Source",
+      "table": "Local",
+      "cell": "B4",
+      "expression": "=SUM(Source::Lines::B:C)",
+      "functions": [
+        "SUM"
+      ],
+      "input": "Source::Lines::B2",
+      "before": 38,
+      "after": 39
+    },
+    {
+      "plan": "Spans",
+      "after_plan": "SpansEdited",
+      "sheet": "Source",
+      "table": "Local",
+      "cell": "C4",
+      "expression": "=SUM(Source::Lines::$B:$C)",
+      "functions": [
+        "SUM"
+      ],
+      "input": "Source::Lines::B2",
+      "before": 38,
+      "after": 39
+    },
+    {
+      "plan": "Spans",
+      "after_plan": "SpansEdited",
+      "sheet": "Source",
+      "table": "Local",
+      "cell": "D4",
+      "expression": "=SUM(Source::Lines::C2:C5)",
+      "functions": [
+        "SUM"
+      ],
+      "input": "Source::Lines::B2",
+      "before": 24,
+      "after": 24
+    },
+    {
+      "plan": "Spans",
+      "after_plan": "SpansEdited",
+      "sheet": "Source",
+      "table": "Local",
+      "cell": "B5",
+      "expression": "=SUM(Source::Lines::B2:B5)+SUM(Source::Lines::B2:B5)",
+      "functions": [
+        "SUM"
+      ],
+      "input": "Source::Lines::B2",
+      "before": 28,
+      "after": 30
+    },
+    {
+      "plan": "Spans",
+      "after_plan": "SpansEdited",
+      "sheet": "Source",
+      "table": "Local",
+      "cell": "C5",
+      "expression": "=SUM(Source::Lines::B)+SUM(Source::Lines::B)",
+      "functions": [
+        "SUM"
+      ],
+      "input": "Source::Lines::B2",
+      "before": 28,
+      "after": 30
+    },
+    {
+      "plan": "Spans",
+      "after_plan": "SpansEdited",
+      "sheet": "Source",
+      "table": "Local",
+      "cell": "D5",
+      "expression": "=SUM(Source::Lines::B,Source::Lines::C)",
+      "functions": [
+        "SUM"
+      ],
+      "input": "Source::Lines::B2",
+      "before": 38,
+      "after": 39
+    },
+    {
+      "plan": "Spans",
+      "after_plan": "SpansEdited",
+      "sheet": "Report",
+      "table": "Audit",
+      "cell": "B2",
+      "expression": "=SUM(Source::Lines::B)",
+      "functions": [
+        "SUM"
+      ],
+      "input": "Source::Lines::B2",
+      "before": 14,
+      "after": 15
+    },
+    {
+      "plan": "Spans",
+      "after_plan": "SpansEdited",
+      "sheet": "Report",
+      "table": "Audit",
+      "cell": "C2",
+      "expression": "=SUM(Source::Lines::$B)",
+      "functions": [
+        "SUM"
+      ],
+      "input": "Source::Lines::B2",
+      "before": 14,
+      "after": 15
+    },
+    {
+      "plan": "Spans",
+      "after_plan": "SpansEdited",
+      "sheet": "Report",
+      "table": "Audit",
+      "cell": "D2",
+      "expression": "=SUM(Source::Lines::$B)",
+      "functions": [
+        "SUM"
+      ],
+      "input": "Source::Lines::B2",
+      "before": 14,
+      "after": 15
+    },
+    {
+      "plan": "Spans",
+      "after_plan": "SpansEdited",
+      "sheet": "Report",
+      "table": "Audit",
+      "cell": "B3",
+      "expression": "=SUM(Source::Lines::2)",
+      "functions": [
+        "SUM"
+      ],
+      "input": "Source::Lines::B2",
+      "before": 5,
+      "after": 6
+    },
+    {
+      "plan": "Spans",
+      "after_plan": "SpansEdited",
+      "sheet": "Report",
+      "table": "Audit",
+      "cell": "C3",
+      "expression": "=SUM(Source::Lines::$2)",
+      "functions": [
+        "SUM"
+      ],
+      "input": "Source::Lines::B2",
+      "before": 5,
+      "after": 6
+    },
+    {
+      "plan": "Spans",
+      "after_plan": "SpansEdited",
+      "sheet": "Report",
+      "table": "Audit",
+      "cell": "D3",
+      "expression": "=SUM(Source::Lines::2,Source::Lines::3)",
+      "functions": [
+        "SUM"
+      ],
+      "input": "Source::Lines::B2",
+      "before": 13,
+      "after": 14
+    },
+    {
+      "plan": "Spans",
+      "after_plan": "SpansEdited",
+      "sheet": "Report",
+      "table": "Audit",
+      "cell": "B4",
+      "expression": "=SUM(Source::Lines::B:C)",
+      "functions": [
+        "SUM"
+      ],
+      "input": "Source::Lines::B2",
+      "before": 38,
+      "after": 39
+    },
+    {
+      "plan": "Spans",
+      "after_plan": "SpansEdited",
+      "sheet": "Report",
+      "table": "Audit",
+      "cell": "C4",
+      "expression": "=SUM(Source::Lines::$B:$C)",
+      "functions": [
+        "SUM"
+      ],
+      "input": "Source::Lines::B2",
+      "before": 38,
+      "after": 39
+    },
+    {
+      "plan": "Spans",
+      "after_plan": "SpansEdited",
+      "sheet": "Report",
+      "table": "Audit",
+      "cell": "D4",
+      "expression": "=SUM(Source::Lines::B,Source::Lines::C)",
+      "functions": [
+        "SUM"
+      ],
+      "input": "Source::Lines::B2",
+      "before": 38,
+      "after": 39
+    },
+    {
+      "plan": "Spans",
+      "after_plan": "SpansEdited",
+      "sheet": "Report",
+      "table": "Audit",
+      "cell": "B5",
+      "expression": "=SUMIF(Source::Lines::B,\">0\",Source::Lines::C)",
+      "functions": [
+        "SUMIF"
+      ],
+      "input": "Source::Lines::B2",
+      "before": 24,
+      "after": 24
+    },
+    {
+      "plan": "Spans",
+      "after_plan": "SpansEdited",
+      "sheet": "Report",
+      "table": "Audit",
+      "cell": "C5",
+      "expression": "=COUNTIF(Source::Lines::B,\">2\")",
+      "functions": [
+        "COUNTIF"
+      ],
+      "input": "Source::Lines::B2",
+      "before": 3,
+      "after": 4
+    },
+    {
+      "plan": "Spans",
+      "after_plan": "SpansEdited",
+      "sheet": "Report",
+      "table": "Audit",
+      "cell": "D5",
+      "expression": "=AVERAGE(Source::Lines::B)",
+      "functions": [
+        "AVERAGE"
+      ],
+      "input": "Source::Lines::B2",
+      "before": 3.5,
+      "after": 3.75
+    },
+    {
+      "plan": "Spans",
+      "after_plan": "SpansEdited",
+      "sheet": "Report",
+      "table": "Audit",
+      "cell": "B6",
+      "expression": "=SUMIF(Source::Lines::B,\">0\",Source::Lines::B)",
+      "functions": [
+        "SUMIF"
+      ],
+      "input": "Source::Lines::B2",
+      "before": 14,
+      "after": 15
+    },
+    {
+      "plan": "Spans",
+      "after_plan": "SpansEdited",
+      "sheet": "Report",
+      "table": "Audit",
+      "cell": "C6",
+      "expression": "=SUMIF(Source::Lines::B2:B5,\">0\",Source::Lines::B2:B5)",
+      "functions": [
+        "SUMIF"
+      ],
+      "input": "Source::Lines::B2",
+      "before": 14,
+      "after": 15
+    },
+    {
+      "plan": "Spans",
+      "after_plan": "SpansEdited",
+      "sheet": "Report",
+      "table": "Audit",
+      "cell": "D6",
+      "expression": "=SUM(Source::Lines::$B$2:$B$5)",
+      "functions": [
+        "SUM"
+      ],
+      "input": "Source::Lines::B2",
+      "before": 14,
+      "after": 15
+    },
+    {
+      "plan": "Spans",
+      "after_plan": "SpansEdited",
+      "sheet": "Report",
+      "table": "Audit",
+      "cell": "B7",
+      "expression": "=XLOOKUP(\"Oak\",Source::Lines::A,Source::Lines::B)",
+      "functions": [
+        "XLOOKUP"
+      ],
+      "input": "Source::Lines::B2",
+      "before": 2,
+      "after": 3
+    },
+    {
+      "plan": "Spans",
+      "after_plan": "SpansEdited",
+      "sheet": "Report",
+      "table": "Audit",
+      "cell": "C7",
+      "expression": "=INDEX(Source::Lines::$B$2:$B$5,1)",
+      "functions": [
+        "INDEX"
+      ],
+      "input": "Source::Lines::B2",
+      "before": 2,
+      "after": 3
+    },
+    {
+      "plan": "Spans",
+      "after_plan": "SpansEdited",
+      "sheet": "Report",
+      "table": "Audit",
+      "cell": "D7",
+      "expression": "=SUMPRODUCT(Source::Lines::B,Source::Lines::C)",
+      "functions": [
+        "SUMPRODUCT"
+      ],
+      "input": "Source::Lines::B2",
+      "before": 94,
+      "after": 97
+    },
+    {
+      "plan": "Spans",
+      "after_plan": "SpansEdited",
+      "sheet": "Report",
+      "table": "Audit",
+      "cell": "B8",
+      "expression": "=SUM(Source::Local::B2:B3)",
+      "functions": [
+        "SUM"
+      ],
+      "input": "Source::Lines::B2",
+      "before": 19,
+      "after": 21
+    },
+    {
+      "plan": "Spans",
+      "after_plan": "SpansEdited",
+      "sheet": "Report",
+      "table": "Audit",
+      "cell": "C8",
+      "expression": "=B2+B3",
+      "functions": [],
+      "input": "Source::Lines::B2",
+      "before": 19,
+      "after": 21
+    },
+    {
+      "plan": "Spans",
+      "after_plan": "SpansEdited",
+      "sheet": "Report",
+      "table": "Audit",
+      "cell": "D8",
+      "expression": "=MAX(Source::Lines::B)-MIN(Source::Lines::B)",
+      "functions": [
+        "MAX",
+        "MIN"
+      ],
+      "input": "Source::Lines::B2",
+      "before": 3,
+      "after": 2
+    },
+    {
+      "plan": "Composed",
+      "after_plan": "ComposedEdited",
+      "sheet": "Reference",
+      "table": "Results",
+      "cell": "B2",
+      "expression": "=1+1",
+      "functions": [],
+      "input": "Source::Data::B2",
+      "before": 2,
+      "after": 2
+    },
+    {
+      "plan": "Composed",
+      "after_plan": "ComposedEdited",
+      "sheet": "Reference",
+      "table": "Results",
+      "cell": "C2",
+      "expression": "=FORMULATEXT(B2)",
+      "functions": [
+        "FORMULATEXT"
+      ],
+      "input": "Source::Data::B2",
+      "before": "=1+1",
+      "after": "=1+1"
+    },
+    {
+      "plan": "Composed",
+      "after_plan": "ComposedEdited",
+      "sheet": "Reference",
+      "table": "Results",
+      "cell": "D2",
+      "expression": "=REFERENCE.NAME(B2,0,1)",
+      "functions": [
+        "REFERENCE.NAME"
+      ],
+      "input": "Source::Data::B2",
+      "before": "B2",
+      "after": "B2"
+    },
+    {
+      "plan": "Composed",
+      "after_plan": "ComposedEdited",
+      "sheet": "Reference",
+      "table": "Results",
+      "cell": "E2",
+      "expression": "=SUBTOTAL(9,Source::Data::B2:B5)",
+      "functions": [
+        "SUBTOTAL"
+      ],
+      "input": "Source::Data::B2",
+      "before": 20,
+      "after": 21
+    },
+    {
+      "plan": "Composed",
+      "after_plan": "ComposedEdited",
+      "sheet": "Reference",
+      "table": "Results",
+      "cell": "F2",
+      "expression": "=SUBTOTAL(109,Source::Data::B2:B5)",
+      "functions": [
+        "SUBTOTAL"
+      ],
+      "input": "Source::Data::B2",
+      "before": 20,
+      "after": 21
+    },
+    {
+      "plan": "Composed",
+      "after_plan": "ComposedEdited",
+      "sheet": "Reference",
+      "table": "Results",
+      "cell": "B3",
+      "expression": "=PERMUT(4,Source::Data::B2)",
+      "functions": [
+        "PERMUT"
+      ],
+      "input": "Source::Data::B2",
+      "before": 12,
+      "after": 24
+    },
+    {
+      "plan": "Composed",
+      "after_plan": "ComposedEdited",
+      "sheet": "Reference",
+      "table": "Results",
+      "cell": "C3",
+      "expression": "=PERMUTATIONA(4,Source::Data::B2)",
+      "functions": [
+        "PERMUTATIONA"
+      ],
+      "input": "Source::Data::B2",
+      "before": 16,
+      "after": 64
+    },
+    {
+      "plan": "Composed",
+      "after_plan": "ComposedEdited",
+      "sheet": "Reference",
+      "table": "Results",
+      "cell": "D3",
+      "expression": "=ROUND(PHI(Source::Data::B2-2),6)",
+      "functions": [
+        "PHI",
+        "ROUND"
+      ],
+      "input": "Source::Data::B2",
+      "before": 0.398942,
+      "after": 0.241971
+    },
+    {
+      "plan": "Composed",
+      "after_plan": "ComposedEdited",
+      "sheet": "Reference",
+      "table": "Results",
+      "cell": "E3",
+      "expression": "=(PROB(Source::Data::G2:G5,Source::Data::M2:M5,2,3))+Source::Data::B2-2",
+      "functions": [
+        "PROB"
+      ],
+      "input": "Source::Data::B2",
+      "before": 0.5,
+      "after": 1.5
+    },
+    {
+      "plan": "Composed",
+      "after_plan": "ComposedEdited",
+      "sheet": "Reference",
+      "table": "Results",
+      "cell": "F3",
+      "expression": "=REGEX.EXTRACT(\"Batch-42\",\"[0-9]+\")",
+      "functions": [
+        "REGEX.EXTRACT"
+      ],
+      "input": "Source::Data::B2",
+      "before": "42",
+      "after": "42"
+    },
+    {
+      "plan": "Composed",
+      "after_plan": "ComposedEdited",
+      "sheet": "Reference",
+      "table": "Results",
+      "cell": "B4",
+      "expression": "=(COUNTIF(Source::Data::A2:A5,REGEX(\"^A\")))+Source::Data::B2-2",
+      "functions": [
+        "COUNTIF",
+        "REGEX"
+      ],
+      "input": "Source::Data::B2",
+      "before": 2,
+      "after": 3.0
+    },
+    {
+      "plan": "Composed",
+      "after_plan": "ComposedEdited",
+      "sheet": "Reference",
+      "table": "Results",
+      "cell": "C4",
+      "expression": "=REGEX.EXTRACT(\"part17box21\",\"[0-9]+\",2)",
+      "functions": [
+        "REGEX.EXTRACT"
+      ],
+      "input": "Source::Data::B2",
+      "before": "21",
+      "after": "21"
+    },
+    {
+      "plan": "Composed",
+      "after_plan": "ComposedEdited",
+      "sheet": "Reference",
+      "table": "Results",
+      "cell": "D4",
+      "expression": "=ARRAYTOTEXT(Source::Data::G2:G4,1)",
+      "functions": [
+        "ARRAYTOTEXT"
+      ],
+      "input": "Source::Data::B2",
+      "before": "{1;2;3}",
+      "after": "{1;2;3}"
+    },
+    {
+      "plan": "Composed",
+      "after_plan": "ComposedEdited",
+      "sheet": "Reference",
+      "table": "Results",
+      "cell": "E4",
+      "expression": "=ARRAYTOTEXT(Source::Data::G2:G4)",
+      "functions": [
+        "ARRAYTOTEXT"
+      ],
+      "input": "Source::Data::B2",
+      "before": "1, 2, 3",
+      "after": "1, 2, 3"
+    },
+    {
+      "plan": "Composed",
+      "after_plan": "ComposedEdited",
+      "sheet": "Reference",
+      "table": "Results",
+      "cell": "F4",
+      "expression": "=SUM(Source::Data::B2:B5)+SUM(Source::Data::B2:B5)",
+      "functions": [
+        "SUM"
+      ],
+      "input": "Source::Data::B2",
+      "before": 40,
+      "after": 42
+    },
+    {
+      "plan": "Composed",
+      "after_plan": "ComposedEdited",
+      "sheet": "Array checks",
+      "table": "Results",
+      "cell": "B2",
+      "expression": "=SUM(FILTER(Source::Data::B2:B5,Source::Data::C2:C5<=2,0))",
+      "functions": [
+        "FILTER",
+        "SUM"
+      ],
+      "input": "Source::Data::B2",
+      "before": 6,
+      "after": 7
+    },
+    {
+      "plan": "Composed",
+      "after_plan": "ComposedEdited",
+      "sheet": "Array checks",
+      "table": "Results",
+      "cell": "C2",
+      "expression": "=TEXTJOIN(\"/\",TRUE,UNIQUE(Source::Data::A2:A5))",
+      "functions": [
+        "TEXTJOIN",
+        "UNIQUE"
+      ],
+      "input": "Source::Data::B2",
+      "before": "A/B/C",
+      "after": "A/B/C"
+    },
+    {
+      "plan": "Composed",
+      "after_plan": "ComposedEdited",
+      "sheet": "Array checks",
+      "table": "Results",
+      "cell": "D2",
+      "expression": "=ARRAYTOTEXT(SORT(Source::Data::B2:B5,1,-1),1)",
+      "functions": [
+        "ARRAYTOTEXT",
+        "SORT"
+      ],
+      "input": "Source::Data::B2",
+      "before": "{8;6;4;2}",
+      "after": "{8;6;4;3}"
+    },
+    {
+      "plan": "Composed",
+      "after_plan": "ComposedEdited",
+      "sheet": "Array checks",
+      "table": "Results",
+      "cell": "E2",
+      "expression": "=ARRAYTOTEXT(SORTBY(Source::Data::B2:B5,Source::Data::C2:C5,-1),1)",
+      "functions": [
+        "ARRAYTOTEXT",
+        "SORTBY"
+      ],
+      "input": "Source::Data::B2",
+      "before": "{8;6;4;2}",
+      "after": "{8;6;4;3}"
+    },
+    {
+      "plan": "Composed",
+      "after_plan": "ComposedEdited",
+      "sheet": "Array checks",
+      "table": "Results",
+      "cell": "F2",
+      "expression": "=SUM(TAKE(Source::Data::B2:B5,2))",
+      "functions": [
+        "SUM",
+        "TAKE"
+      ],
+      "input": "Source::Data::B2",
+      "before": 6,
+      "after": 7
+    },
+    {
+      "plan": "Composed",
+      "after_plan": "ComposedEdited",
+      "sheet": "Array checks",
+      "table": "Results",
+      "cell": "B3",
+      "expression": "=SUM(DROP(Source::Data::B2:B5,-1))",
+      "functions": [
+        "DROP",
+        "SUM"
+      ],
+      "input": "Source::Data::B2",
+      "before": 12,
+      "after": 13
+    },
+    {
+      "plan": "Composed",
+      "after_plan": "ComposedEdited",
+      "sheet": "Array checks",
+      "table": "Results",
+      "cell": "C3",
+      "expression": "=SUM(CHOOSECOLS(Source::Data::B2:C5,1))",
+      "functions": [
+        "CHOOSECOLS",
+        "SUM"
+      ],
+      "input": "Source::Data::B2",
+      "before": 20,
+      "after": 21
+    },
+    {
+      "plan": "Composed",
+      "after_plan": "ComposedEdited",
+      "sheet": "Array checks",
+      "table": "Results",
+      "cell": "D3",
+      "expression": "=SUM(CHOOSEROWS(Source::Data::B2:B5,1,3))",
+      "functions": [
+        "CHOOSEROWS",
+        "SUM"
+      ],
+      "input": "Source::Data::B2",
+      "before": 8,
+      "after": 9
+    },
+    {
+      "plan": "Composed",
+      "after_plan": "ComposedEdited",
+      "sheet": "Array checks",
+      "table": "Results",
+      "cell": "E3",
+      "expression": "=ARRAYTOTEXT(TRANSPOSE(Source::Data::G2:G5),1)",
+      "functions": [
+        "ARRAYTOTEXT",
+        "TRANSPOSE"
+      ],
+      "input": "Source::Data::B2",
+      "before": "{1,2,3,4}",
+      "after": "{1,2,3,4}"
+    },
+    {
+      "plan": "Composed",
+      "after_plan": "ComposedEdited",
+      "sheet": "Array checks",
+      "table": "Results",
+      "cell": "F3",
+      "expression": "=ARRAYTOTEXT(HSTACK(Source::Data::G2:G3,Source::Data::H2:H3),1)",
+      "functions": [
+        "ARRAYTOTEXT",
+        "HSTACK"
+      ],
+      "input": "Source::Data::B2",
+      "before": "{1,3;2,5}",
+      "after": "{1,3;2,5}"
+    },
+    {
+      "plan": "Composed",
+      "after_plan": "ComposedEdited",
+      "sheet": "Array checks",
+      "table": "Results",
+      "cell": "B4",
+      "expression": "=ARRAYTOTEXT(VSTACK(Source::Data::G2:G3,Source::Data::H2:H3),1)",
+      "functions": [
+        "ARRAYTOTEXT",
+        "VSTACK"
+      ],
+      "input": "Source::Data::B2",
+      "before": "{1;2;3;5}",
+      "after": "{1;2;3;5}"
+    },
+    {
+      "plan": "Composed",
+      "after_plan": "ComposedEdited",
+      "sheet": "Array checks",
+      "table": "Results",
+      "cell": "C4",
+      "expression": "=ARRAYTOTEXT(TOCOL(Source::Data::G2:H3),1)",
+      "functions": [
+        "ARRAYTOTEXT",
+        "TOCOL"
+      ],
+      "input": "Source::Data::B2",
+      "before": "{1;3;2;5}",
+      "after": "{1;3;2;5}"
+    },
+    {
+      "plan": "Composed",
+      "after_plan": "ComposedEdited",
+      "sheet": "Array checks",
+      "table": "Results",
+      "cell": "D4",
+      "expression": "=ARRAYTOTEXT(TOROW(Source::Data::G2:H3),1)",
+      "functions": [
+        "ARRAYTOTEXT",
+        "TOROW"
+      ],
+      "input": "Source::Data::B2",
+      "before": "{1,3,2,5}",
+      "after": "{1,3,2,5}"
+    },
+    {
+      "plan": "Composed",
+      "after_plan": "ComposedEdited",
+      "sheet": "Array checks",
+      "table": "Results",
+      "cell": "E4",
+      "expression": "=ARRAYTOTEXT(WRAPCOLS(Source::Data::G2:G5,2),1)",
+      "functions": [
+        "ARRAYTOTEXT",
+        "WRAPCOLS"
+      ],
+      "input": "Source::Data::B2",
+      "before": "{1,3;2,4}",
+      "after": "{1,3;2,4}"
+    },
+    {
+      "plan": "Composed",
+      "after_plan": "ComposedEdited",
+      "sheet": "Array checks",
+      "table": "Results",
+      "cell": "F4",
+      "expression": "=ARRAYTOTEXT(WRAPROWS(Source::Data::G2:G5,2),1)",
+      "functions": [
+        "ARRAYTOTEXT",
+        "WRAPROWS"
+      ],
+      "input": "Source::Data::B2",
+      "before": "{1,2;3,4}",
+      "after": "{1,2;3,4}"
+    },
+    {
+      "plan": "Composed",
+      "after_plan": "ComposedEdited",
+      "sheet": "Array checks",
+      "table": "Results",
+      "cell": "B5",
+      "expression": "=ARRAYTOTEXT(EXPAND(Source::Data::G2:G3,3,2,0),1)",
+      "functions": [
+        "ARRAYTOTEXT",
+        "EXPAND"
+      ],
+      "input": "Source::Data::B2",
+      "before": "{1,0;2,0;0,0}",
+      "after": "{1,0;2,0;0,0}"
+    },
+    {
+      "plan": "Composed",
+      "after_plan": "ComposedEdited",
+      "sheet": "Array checks",
+      "table": "Results",
+      "cell": "C5",
+      "expression": "=ARRAYTOTEXT(SEQUENCE(2,2,2,2),1)",
+      "functions": [
+        "ARRAYTOTEXT",
+        "SEQUENCE"
+      ],
+      "input": "Source::Data::B2",
+      "before": "{2,4;6,8}",
+      "after": "{2,4;6,8}"
+    },
+    {
+      "plan": "Composed",
+      "after_plan": "ComposedEdited",
+      "sheet": "Array checks",
+      "table": "Results",
+      "cell": "D5",
+      "expression": "=SUM(SEQUENCE(2,3,Source::Data::B2,1))",
+      "functions": [
+        "SEQUENCE",
+        "SUM"
+      ],
+      "input": "Source::Data::B2",
+      "before": 27,
+      "after": 33
+    },
+    {
+      "plan": "Composed",
+      "after_plan": "ComposedEdited",
+      "sheet": "Array checks",
+      "table": "Results",
+      "cell": "E5",
+      "expression": "=TEXTJOIN(\"/\",TRUE,TEXTSPLIT(\"A|B|C\",\"|\"))",
+      "functions": [
+        "TEXTJOIN",
+        "TEXTSPLIT"
+      ],
+      "input": "Source::Data::B2",
+      "before": "A/B/C",
+      "after": "A/B/C"
+    },
+    {
+      "plan": "Composed",
+      "after_plan": "ComposedEdited",
+      "sheet": "Array checks",
+      "table": "Results",
+      "cell": "F5",
+      "expression": "=ARRAYTOTEXT(MUNIT(2),1)",
+      "functions": [
+        "ARRAYTOTEXT",
+        "MUNIT"
+      ],
+      "input": "Source::Data::B2",
+      "before": "{1,0;0,1}",
+      "after": "{1,0;0,1}"
+    },
+    {
+      "plan": "Composed",
+      "after_plan": "ComposedEdited",
+      "sheet": "Array checks",
+      "table": "Results",
+      "cell": "B6",
+      "expression": "=(ROUND(SUM(MINVERSE(Source::Data::G2:H3)),5))+Source::Data::B2-2",
+      "functions": [
+        "MINVERSE",
+        "ROUND",
+        "SUM"
+      ],
+      "input": "Source::Data::B2",
+      "before": -1,
+      "after": 0.0
+    },
+    {
+      "plan": "Composed",
+      "after_plan": "ComposedEdited",
+      "sheet": "Array checks",
+      "table": "Results",
+      "cell": "C6",
+      "expression": "=ARRAYTOTEXT(MMULT(Source::Data::G2:H3,Source::Data::C2:C3),1)",
+      "functions": [
+        "ARRAYTOTEXT",
+        "MMULT"
+      ],
+      "input": "Source::Data::B2",
+      "before": "{7;12}",
+      "after": "{7;12}"
+    },
+    {
+      "plan": "Composed",
+      "after_plan": "ComposedEdited",
+      "sheet": "Array checks",
+      "table": "Results",
+      "cell": "D6",
+      "expression": "=ARRAYTOTEXT(FREQUENCY(Source::Data::G2:G5,Source::Data::C3:C4),1)",
+      "functions": [
+        "ARRAYTOTEXT",
+        "FREQUENCY"
+      ],
+      "input": "Source::Data::B2",
+      "before": "{2;1;1}",
+      "after": "{2;1;1}"
+    },
+    {
+      "plan": "Composed",
+      "after_plan": "ComposedEdited",
+      "sheet": "Array checks",
+      "table": "Results",
+      "cell": "E6",
+      "expression": "=(SUM(UNION.RANGES(FALSE,Source::Data::G2:G3,Source::Data::G4:G5)))+Source::Data::B2-2",
+      "functions": [
+        "SUM",
+        "UNION.RANGES"
+      ],
+      "input": "Source::Data::B2",
+      "before": 10,
+      "after": 11.0
+    },
+    {
+      "plan": "Composed",
+      "after_plan": "ComposedEdited",
+      "sheet": "Array checks",
+      "table": "Results",
+      "cell": "F6",
+      "expression": "=(SUM(INTERSECT.RANGES(Source::Data::G2:G4,Source::Data::G3:G5)))+Source::Data::B2-2",
+      "functions": [
+        "INTERSECT.RANGES",
+        "SUM"
+      ],
+      "input": "Source::Data::B2",
+      "before": 5,
+      "after": 6.0
+    },
+    {
+      "plan": "Composed",
+      "after_plan": "ComposedEdited",
+      "sheet": "Array checks",
+      "table": "Results",
+      "cell": "B7",
+      "expression": "=(ROUND(SUM(LINEST(Source::Data::H2:H5,Source::Data::G2:G5,TRUE,FALSE)),6))+Source::Data::B2-2",
+      "functions": [
+        "LINEST",
+        "ROUND",
+        "SUM"
+      ],
+      "input": "Source::Data::B2",
+      "before": 3,
+      "after": 4.0
+    },
+    {
+      "plan": "Composed",
+      "after_plan": "ComposedEdited",
+      "sheet": "Array checks",
+      "table": "Results",
+      "cell": "C7",
+      "expression": "=SUM(FILTER(Source::Data::B2:B5,Source::Data::A2:A5=\"A\",0))",
+      "functions": [
+        "FILTER",
+        "SUM"
+      ],
+      "input": "Source::Data::B2",
+      "before": 8,
+      "after": 9
+    },
+    {
+      "plan": "Composed",
+      "after_plan": "ComposedEdited",
+      "sheet": "Array checks",
+      "table": "Results",
+      "cell": "D7",
+      "expression": "=SUM(FILTER(Source::Data::B2:B5,Source::Data::C2:C5>10,0))",
+      "functions": [
+        "FILTER",
+        "SUM"
+      ],
+      "input": "Source::Data::B2",
+      "before": 0,
+      "after": 0
+    },
+    {
+      "plan": "Composed",
+      "after_plan": "ComposedEdited",
+      "sheet": "Array checks",
+      "table": "Results",
+      "cell": "E7",
+      "expression": "=(COUNTA(UNIQUE(Source::Data::A2:A5)))+Source::Data::B2-2",
+      "functions": [
+        "COUNTA",
+        "UNIQUE"
+      ],
+      "input": "Source::Data::B2",
+      "before": 3,
+      "after": 4.0
+    },
+    {
+      "plan": "Composed",
+      "after_plan": "ComposedEdited",
+      "sheet": "Array checks",
+      "table": "Results",
+      "cell": "F7",
+      "expression": "=SUM(TRANSPOSE(Source::Data::B2:B5))",
+      "functions": [
+        "SUM",
+        "TRANSPOSE"
+      ],
+      "input": "Source::Data::B2",
+      "before": 20,
+      "after": 21
+    },
+    {
+      "plan": "Composed",
+      "after_plan": "ComposedEdited",
+      "sheet": "Period checks",
+      "table": "Results",
+      "cell": "B2",
+      "expression": "=(ACCRINT(DATE(2023,1,1),DATE(2024,1,1),DATE(2023,7,1),0.1,100,1,0))+Source::Data::B2-2",
+      "functions": [
+        "ACCRINT",
+        "DATE"
+      ],
+      "input": "Source::Data::B2",
+      "before": 5,
+      "after": 6.0
+    },
+    {
+      "plan": "Composed",
+      "after_plan": "ComposedEdited",
+      "sheet": "Period checks",
+      "table": "Results",
+      "cell": "C2",
+      "expression": "=(ACCRINTM(DATE(2023,1,1),DATE(2023,7,1),0.1,100,0))+Source::Data::B2-2",
+      "functions": [
+        "ACCRINTM",
+        "DATE"
+      ],
+      "input": "Source::Data::B2",
+      "before": 5,
+      "after": 6.0
+    },
+    {
+      "plan": "Composed",
+      "after_plan": "ComposedEdited",
+      "sheet": "Period checks",
+      "table": "Results",
+      "cell": "D2",
+      "expression": "=(ROUND(BONDDURATION(DATE(2023,1,1),DATE(2024,1,1),0.1,0.1,1,0),6))+Source::Data::B2-2",
+      "functions": [
+        "BONDDURATION",
+        "DATE",
+        "ROUND"
+      ],
+      "input": "Source::Data::B2",
+      "before": 1,
+      "after": 2.0
+    },
+    {
+      "plan": "Composed",
+      "after_plan": "ComposedEdited",
+      "sheet": "Period checks",
+      "table": "Results",
+      "cell": "E2",
+      "expression": "=(ROUND(BONDMDURATION(DATE(2023,1,1),DATE(2024,1,1),0.1,0.1,1,0),6))+Source::Data::B2-2",
+      "functions": [
+        "BONDMDURATION",
+        "DATE",
+        "ROUND"
+      ],
+      "input": "Source::Data::B2",
+      "before": 0.909091,
+      "after": 1.909091
+    },
+    {
+      "plan": "Composed",
+      "after_plan": "ComposedEdited",
+      "sheet": "Period checks",
+      "table": "Results",
+      "cell": "F2",
+      "expression": "=(COUPDAYBS(DATE(2023,7,1),DATE(2024,1,1),1,0))+Source::Data::B2-2",
+      "functions": [
+        "COUPDAYBS",
+        "DATE"
+      ],
+      "input": "Source::Data::B2",
+      "before": 180,
+      "after": 181.0
+    },
+    {
+      "plan": "Composed",
+      "after_plan": "ComposedEdited",
+      "sheet": "Period checks",
+      "table": "Results",
+      "cell": "B3",
+      "expression": "=(COUPDAYS(DATE(2023,7,1),DATE(2024,1,1),1,0))+Source::Data::B2-2",
+      "functions": [
+        "COUPDAYS",
+        "DATE"
+      ],
+      "input": "Source::Data::B2",
+      "before": 360,
+      "after": 361.0
+    },
+    {
+      "plan": "Composed",
+      "after_plan": "ComposedEdited",
+      "sheet": "Period checks",
+      "table": "Results",
+      "cell": "C3",
+      "expression": "=(COUPDAYSNC(DATE(2023,7,1),DATE(2024,1,1),1,0))+Source::Data::B2-2",
+      "functions": [
+        "COUPDAYSNC",
+        "DATE"
+      ],
+      "input": "Source::Data::B2",
+      "before": 180,
+      "after": 181.0
+    },
+    {
+      "plan": "Composed",
+      "after_plan": "ComposedEdited",
+      "sheet": "Period checks",
+      "table": "Results",
+      "cell": "D3",
+      "expression": "=(COUPNUM(DATE(2023,7,1),DATE(2024,1,1),1,0))+Source::Data::B2-2",
+      "functions": [
+        "COUPNUM",
+        "DATE"
+      ],
+      "input": "Source::Data::B2",
+      "before": 1,
+      "after": 2.0
+    },
+    {
+      "plan": "Composed",
+      "after_plan": "ComposedEdited",
+      "sheet": "Period checks",
+      "table": "Results",
+      "cell": "E3",
+      "expression": "=(ROUND(DISC(DATE(2023,1,1),DATE(2024,1,1),90,100,0),6))+Source::Data::B2-2",
+      "functions": [
+        "DATE",
+        "DISC",
+        "ROUND"
+      ],
+      "input": "Source::Data::B2",
+      "before": 0.1,
+      "after": 1.1
+    },
+    {
+      "plan": "Composed",
+      "after_plan": "ComposedEdited",
+      "sheet": "Period checks",
+      "table": "Results",
+      "cell": "F3",
+      "expression": "=(ROUND(INTRATE(DATE(2023,1,1),DATE(2024,1,1),100,110,0),6))+Source::Data::B2-2",
+      "functions": [
+        "DATE",
+        "INTRATE",
+        "ROUND"
+      ],
+      "input": "Source::Data::B2",
+      "before": 0.1,
+      "after": 1.1
+    },
+    {
+      "plan": "Composed",
+      "after_plan": "ComposedEdited",
+      "sheet": "Period checks",
+      "table": "Results",
+      "cell": "B4",
+      "expression": "=(ROUND(PRICE(DATE(2023,1,1),DATE(2024,1,1),0.1,0.1,100,1,0),6))+Source::Data::B2-2",
+      "functions": [
+        "DATE",
+        "PRICE",
+        "ROUND"
+      ],
+      "input": "Source::Data::B2",
+      "before": 100,
+      "after": 101.0
+    },
+    {
+      "plan": "Composed",
+      "after_plan": "ComposedEdited",
+      "sheet": "Period checks",
+      "table": "Results",
+      "cell": "C4",
+      "expression": "=(ROUND(PRICEDISC(DATE(2023,1,1),DATE(2024,1,1),0.1,100,0),6))+Source::Data::B2-2",
+      "functions": [
+        "DATE",
+        "PRICEDISC",
+        "ROUND"
+      ],
+      "input": "Source::Data::B2",
+      "before": 90,
+      "after": 91.0
+    },
+    {
+      "plan": "Composed",
+      "after_plan": "ComposedEdited",
+      "sheet": "Period checks",
+      "table": "Results",
+      "cell": "D4",
+      "expression": "=(ROUND(PRICEMAT(DATE(2023,1,1),DATE(2024,1,1),DATE(2022,7,1),0.1,0.1,0),6))+Source::Data::B2-2",
+      "functions": [
+        "DATE",
+        "PRICEMAT",
+        "ROUND"
+      ],
+      "input": "Source::Data::B2",
+      "before": 99.545455,
+      "after": 100.545455
+    },
+    {
+      "plan": "Composed",
+      "after_plan": "ComposedEdited",
+      "sheet": "Period checks",
+      "table": "Results",
+      "cell": "E4",
+      "expression": "=(ROUND(RECEIVED(DATE(2023,1,1),DATE(2024,1,1),90,0.1,0),6))+Source::Data::B2-2",
+      "functions": [
+        "DATE",
+        "RECEIVED",
+        "ROUND"
+      ],
+      "input": "Source::Data::B2",
+      "before": 100,
+      "after": 101.0
+    },
+    {
+      "plan": "Composed",
+      "after_plan": "ComposedEdited",
+      "sheet": "Period checks",
+      "table": "Results",
+      "cell": "F4",
+      "expression": "=(ROUND(YIELD(DATE(2023,1,1),DATE(2024,1,1),0.1,100,100,1,0),6))+Source::Data::B2-2",
+      "functions": [
+        "DATE",
+        "ROUND",
+        "YIELD"
+      ],
+      "input": "Source::Data::B2",
+      "before": 0.1,
+      "after": 1.1
+    },
+    {
+      "plan": "Composed",
+      "after_plan": "ComposedEdited",
+      "sheet": "Period checks",
+      "table": "Results",
+      "cell": "B5",
+      "expression": "=(ROUND(YIELDDISC(DATE(2023,1,1),DATE(2024,1,1),100,110,0),6))+Source::Data::B2-2",
+      "functions": [
+        "DATE",
+        "ROUND",
+        "YIELDDISC"
+      ],
+      "input": "Source::Data::B2",
+      "before": 0.1,
+      "after": 1.1
+    },
+    {
+      "plan": "Composed",
+      "after_plan": "ComposedEdited",
+      "sheet": "Period checks",
+      "table": "Results",
+      "cell": "C5",
+      "expression": "=(ROUND(YIELDMAT(DATE(2023,1,1),DATE(2024,1,1),DATE(2022,7,1),0.1,100,0),6))+Source::Data::B2-2",
+      "functions": [
+        "DATE",
+        "ROUND",
+        "YIELDMAT"
+      ],
+      "input": "Source::Data::B2",
+      "before": 0.095238,
+      "after": 1.095238
+    },
+    {
+      "plan": "Composed",
+      "after_plan": "ComposedEdited",
+      "sheet": "Period checks",
+      "table": "Results",
+      "cell": "D5",
+      "expression": "=1+Source::Data::B2",
+      "functions": [],
+      "input": "Source::Data::B2",
+      "before": 3,
+      "after": 4
+    }
+  ]
+}

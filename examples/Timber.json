@@ -1,0 +1,38 @@
+{
+  "sheets": [
+    {
+      "name": "Proof",
+      "tables": [
+        {
+          "name": "Inputs",
+          "rows": [
+            [
+              "Material",
+              "Amount"
+            ],
+            [
+              "Oak",
+              2.4
+            ],
+            [
+              "Pine",
+              1.6
+            ],
+            [
+              "Total",
+              {
+                "formula": "=SUM(B2:B3)",
+                "expected": 4
+              }
+            ]
+          ],
+          "column_widths": [
+            150,
+            110
+          ],
+          "footer_rows": 1
+        }
+      ]
+    }
+  ]
+}

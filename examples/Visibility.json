@@ -1,0 +1,173 @@
+{
+  "sheets": [
+    {
+      "name": "Numbers",
+      "tables": [
+        {
+          "name": "Jobs",
+          "rows": [
+            [
+              "Project",
+              "Seats",
+              "Rate",
+              "Total"
+            ],
+            [
+              "Blue",
+              2,
+              4,
+              {
+                "formula": "=B2*C2",
+                "expected": 8
+              }
+            ],
+            [
+              "Lake",
+              6,
+              3,
+              {
+                "formula": "=B3*C3",
+                "expected": 18
+              }
+            ],
+            [
+              "West",
+              7,
+              5,
+              {
+                "formula": "=B4*C4",
+                "expected": 35
+              }
+            ],
+            [
+              "Park",
+              4,
+              3,
+              {
+                "formula": "=B5*C5",
+                "expected": 12
+              }
+            ],
+            [
+              "Sum",
+              {
+                "formula": "=SUM(B2:B5)",
+                "expected": 19
+              },
+              null,
+              {
+                "formula": "=SUM(D2:D5)",
+                "expected": 73
+              }
+            ]
+          ],
+          "quick_filter": {
+            "column": "B",
+            "hide": [
+              6,
+              7
+            ]
+          },
+          "row_height": 32,
+          "footer_rows": 1
+        }
+      ]
+    },
+    {
+      "name": "Names",
+      "tables": [
+        {
+          "name": "Season",
+          "rows": [
+            [
+              "Name",
+              "Pieces",
+              "Active"
+            ],
+            [
+              "June",
+              2,
+              true
+            ],
+            [
+              "July",
+              3,
+              false
+            ],
+            [
+              "August",
+              4,
+              true
+            ],
+            [
+              "September",
+              {
+                "formula": "=Numbers::Jobs::B2+2",
+                "expected": 4
+              },
+              false
+            ]
+          ],
+          "quick_filter": {
+            "column": "A",
+            "hide": [
+              "July",
+              "September"
+            ]
+          },
+          "row_height": 30
+        }
+      ]
+    },
+    {
+      "name": "Manual",
+      "tables": [
+        {
+          "name": "Records",
+          "rows": [
+            [
+              "Name",
+              "Units",
+              "Code",
+              "Price"
+            ],
+            [
+              "Desk",
+              3,
+              "Office",
+              12
+            ],
+            [
+              "Stool",
+              5,
+              "Office",
+              10
+            ],
+            [
+              "Board",
+              3,
+              "Sign",
+              {
+                "formula": "=Numbers::Jobs::D6",
+                "expected": 73
+              }
+            ]
+          ],
+          "row_height": 30,
+          "column_widths": [
+            130,
+            100,
+            90,
+            100
+          ],
+          "hidden_rows": [
+            3
+          ],
+          "hidden_columns": [
+            "C"
+          ]
+        }
+      ]
+    }
+  ]
+}

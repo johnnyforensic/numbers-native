@@ -1,0 +1,698 @@
+[
+  [
+    "Mac guide",
+    "https://support.apple.com/guide/numbers/welcome/mac"
+  ],
+  [
+    "Release highlights",
+    "https://support.apple.com/guide/numbers/whats-new-tan700f60676/mac"
+  ],
+  [
+    "First workbook",
+    "https://support.apple.com/guide/numbers/get-started-with-numbers-tan398cb0564/mac"
+  ],
+  [
+    "Creator Studio overview",
+    "https://support.apple.com/guide/numbers/what-is-apple-creator-studio-tand8ef7ccee/mac"
+  ],
+  [
+    "Subscription management",
+    "https://support.apple.com/guide/numbers/subscribe-to-apple-creator-studio-tan98fadd2e0/mac"
+  ],
+  [
+    "Subscriber capabilities",
+    "https://support.apple.com/guide/numbers/apple-creator-studio-features-in-numbers-tancb8be9fee/mac"
+  ],
+  [
+    "Intelligence tools",
+    "https://support.apple.com/guide/numbers/use-intelligence-features-tan6310bd3b0/mac"
+  ],
+  [
+    "Canvas objects",
+    "https://support.apple.com/guide/numbers/intro-to-images-charts-and-other-objects-tan089795ddb/mac"
+  ],
+  [
+    "Workbook creation",
+    "https://support.apple.com/guide/numbers/create-a-spreadsheet-tanc33201f3f/mac"
+  ],
+  [
+    "Open and close",
+    "https://support.apple.com/guide/numbers/open-or-close-spreadsheets-tan753033f43/mac"
+  ],
+  [
+    "Template personalization",
+    "https://support.apple.com/guide/numbers/personalize-templates-tanfe4e60845/mac"
+  ],
+  [
+    "Sheet management",
+    "https://support.apple.com/guide/numbers/use-sheets-tan51dd0e058/mac"
+  ],
+  [
+    "Undo history",
+    "https://support.apple.com/guide/numbers/undo-or-redo-changes-tan267caaf5a/mac"
+  ],
+  [
+    "Saving work",
+    "https://support.apple.com/guide/numbers/save-your-spreadsheet-tan6507faf73/mac"
+  ],
+  [
+    "File search",
+    "https://support.apple.com/guide/numbers/find-a-spreadsheet-tan018055f2f/mac"
+  ],
+  [
+    "File removal",
+    "https://support.apple.com/guide/numbers/delete-a-spreadsheet-tanc91e7cd31/mac"
+  ],
+  [
+    "Print layout",
+    "https://support.apple.com/guide/numbers/print-a-spreadsheet-tan0f8a5f969/mac"
+  ],
+  [
+    "Background colors",
+    "https://support.apple.com/guide/numbers/change-the-sheet-background-tan92a758dcc/mac"
+  ],
+  [
+    "Viewing modes",
+    "https://support.apple.com/guide/numbers/change-the-spreadsheet-view-tan25d85b397/mac"
+  ],
+  [
+    "Toolbar preferences",
+    "https://support.apple.com/guide/numbers/customize-the-toolbar-tan99b20825d/mac"
+  ],
+  [
+    "Sidebar visibility",
+    "https://support.apple.com/guide/numbers/show-or-hide-the-sidebar-tan95190244d/mac"
+  ],
+  [
+    "Application preferences",
+    "https://support.apple.com/guide/numbers/change-settings-tan2f9dbf1d8/mac"
+  ],
+  [
+    "Default templates",
+    "https://support.apple.com/guide/numbers/set-a-default-template-tan050f77079/mac"
+  ],
+  [
+    "VoiceOver workbook entry",
+    "https://support.apple.com/guide/numbers/use-voiceover-to-create-a-spreadsheet-tan70326493e/mac"
+  ],
+  [
+    "VoiceOver formulas",
+    "https://support.apple.com/guide/numbers/voiceover-create-formulas-autofill-cells-tan3b605018e/mac"
+  ],
+  [
+    "Analytics preferences",
+    "https://support.apple.com/guide/numbers/change-numbers-privacy-and-analytics-settings-tan959314545/mac"
+  ],
+  [
+    "In-app assistant",
+    "https://support.apple.com/guide/numbers/use-the-assistant-tan52b0934f4/mac"
+  ],
+  [
+    "External agent connection",
+    "https://support.apple.com/guide/numbers/connect-external-agents-to-numbers-tand5d77a966/mac"
+  ],
+  [
+    "Table management",
+    "https://support.apple.com/guide/numbers/add-or-delete-a-table-tandfc7ebc28/mac"
+  ],
+  [
+    "Grid selection",
+    "https://support.apple.com/guide/numbers/select-cells-rows-and-columns-tan8355845e5/mac"
+  ],
+  [
+    "Axis insertion and deletion",
+    "https://support.apple.com/guide/numbers/add-or-remove-rows-and-columns-tan504013a74/mac"
+  ],
+  [
+    "Row and column relocation",
+    "https://support.apple.com/guide/numbers/move-rows-and-columns-tan0403655e1/mac"
+  ],
+  [
+    "Column widths and row heights",
+    "https://support.apple.com/guide/numbers/resize-rows-and-columns-tan3e89d0c0f/mac"
+  ],
+  [
+    "Merged regions",
+    "https://support.apple.com/guide/numbers/merge-or-unmerge-cells-tan834b645e7/mac"
+  ],
+  [
+    "Table typography",
+    "https://support.apple.com/guide/numbers/change-how-table-text-looks-tanc0d802398/mac"
+  ],
+  [
+    "Table name visibility",
+    "https://support.apple.com/guide/numbers/show-hide-or-edit-a-table-title-tanc85d4a1b6/mac"
+  ],
+  [
+    "Gridline color",
+    "https://support.apple.com/guide/numbers/change-table-grid-colors-tane80651fe1/mac"
+  ],
+  [
+    "Table presets",
+    "https://support.apple.com/guide/numbers/use-table-styles-tan6698de8db/mac"
+  ],
+  [
+    "Table placement and locking",
+    "https://support.apple.com/guide/numbers/resize-move-or-lock-a-table-tancea35ff59/mac"
+  ],
+  [
+    "Cell strings",
+    "https://support.apple.com/guide/numbers/add-text-to-tables-tanbc336eea7/mac"
+  ],
+  [
+    "Embedded cell objects",
+    "https://support.apple.com/guide/numbers/add-objects-to-cells-tan857abff6a/mac"
+  ],
+  [
+    "Equity quotes",
+    "https://support.apple.com/guide/numbers/add-stock-information-tan2e9e6d2d4/mac"
+  ],
+  [
+    "Autofill behavior",
+    "https://support.apple.com/guide/numbers/autofill-cells-tan0e1129cf6/mac"
+  ],
+  [
+    "Magic Fill suggestions",
+    "https://support.apple.com/guide/numbers/use-magic-fill-tan52f80379c/mac"
+  ],
+  [
+    "Cell transfer and clearing",
+    "https://support.apple.com/guide/numbers/copy-move-or-delete-cell-content-tan90d4d2a40/mac"
+  ],
+  [
+    "Table snapshot",
+    "https://support.apple.com/guide/numbers/create-a-snapshot-of-a-table-tandce4782b0/mac"
+  ],
+  [
+    "Numeric and date display",
+    "https://support.apple.com/guide/numbers/format-dates-currency-and-more-tan23393f3a/mac"
+  ],
+  [
+    "Custom display patterns",
+    "https://support.apple.com/guide/numbers/create-a-custom-cell-format-tan090042718/mac"
+  ],
+  [
+    "Interactive cell controls",
+    "https://support.apple.com/guide/numbers/add-checkboxes-and-other-controls-to-cells-tan2a2aa073d/mac"
+  ],
+  [
+    "Bidirectional grids",
+    "https://support.apple.com/guide/numbers/format-tables-for-bidirectional-text-tanacc0af5e4/mac"
+  ],
+  [
+    "Line wrapping",
+    "https://support.apple.com/guide/numbers/wrap-text-to-fit-in-a-cell-tan772215ed9/mac"
+  ],
+  [
+    "Conditional highlighting",
+    "https://support.apple.com/guide/numbers/highlight-cells-tan93f5de5c3/mac"
+  ],
+  [
+    "Visibility filters",
+    "https://support.apple.com/guide/numbers/filter-data-tan28bd63a8a/mac"
+  ],
+  [
+    "Sorting keys",
+    "https://support.apple.com/guide/numbers/alphabetize-or-sort-data-in-a-table-tanb46cee2b1/mac"
+  ],
+  [
+    "Category basics",
+    "https://support.apple.com/guide/numbers/intro-to-categories-tan7e3e9a388/mac"
+  ],
+  [
+    "Category definitions",
+    "https://support.apple.com/guide/numbers/add-edit-or-delete-categories-tanb8d90f744/mac"
+  ],
+  [
+    "Group editing",
+    "https://support.apple.com/guide/numbers/change-category-groups-tan7cfc99b73/mac"
+  ],
+  [
+    "Group summaries",
+    "https://support.apple.com/guide/numbers/add-calculations-to-summarize-group-data-tan3ec8281cf/mac"
+  ],
+  [
+    "Pivot basics",
+    "https://support.apple.com/guide/numbers/intro-to-pivot-tables-tan7ce76e776/mac"
+  ],
+  [
+    "Pivot creation",
+    "https://support.apple.com/guide/numbers/create-a-pivot-table-tan7f62056cf/mac"
+  ],
+  [
+    "Pivot fields",
+    "https://support.apple.com/guide/numbers/add-and-arrange-pivot-table-data-tanab792c2e4/mac"
+  ],
+  [
+    "Pivot organization",
+    "https://support.apple.com/guide/numbers/change-pivot-table-data-sorted-grouped-tan60cc92dcc/mac"
+  ],
+  [
+    "Pivot cache refresh",
+    "https://support.apple.com/guide/numbers/refresh-a-pivot-table-tanaac8c7972/mac"
+  ],
+  [
+    "Pivot drill-down",
+    "https://support.apple.com/guide/numbers/view-the-source-data-for-a-pivot-table-value-tan5420e3caa/mac"
+  ],
+  [
+    "Quick totals",
+    "https://support.apple.com/guide/numbers/quickly-calculate-a-sum-average-and-more-tan64d39ee67/mac"
+  ],
+  [
+    "Formula inputs and references",
+    "https://support.apple.com/guide/numbers/calculate-values-using-data-in-table-cells-tan727173a8/mac"
+  ],
+  [
+    "Function documentation",
+    "https://support.apple.com/guide/numbers/use-the-formulas-and-functions-help-tana56212d7c/mac"
+  ],
+  [
+    "Chart source selection",
+    "https://support.apple.com/guide/numbers/select-data-to-make-a-chart-tan1c3c6123b/mac"
+  ],
+  [
+    "Categorical chart families",
+    "https://support.apple.com/guide/numbers/add-column-bar-line-area-pie-donut-radar-tan727160fa/mac"
+  ],
+  [
+    "XY chart families",
+    "https://support.apple.com/guide/numbers/add-scatter-and-bubble-charts-tanfe5f394b/mac"
+  ],
+  [
+    "Interactive chart playback",
+    "https://support.apple.com/guide/numbers/interactive-charts-tanc8e2eb44e/mac"
+  ],
+  [
+    "Chart removal",
+    "https://support.apple.com/guide/numbers/delete-a-chart-tand1d4624b7/mac"
+  ],
+  [
+    "Chart type replacement",
+    "https://support.apple.com/guide/numbers/change-a-charts-type-tane43b4e3z/mac"
+  ],
+  [
+    "Series range changes",
+    "https://support.apple.com/guide/numbers/modify-chart-data-tan72719392/mac"
+  ],
+  [
+    "Chart bounds",
+    "https://support.apple.com/guide/numbers/move-and-resize-charts-tanfe856a974/mac"
+  ],
+  [
+    "Series design",
+    "https://support.apple.com/guide/numbers/change-the-look-of-data-series-tand0842863c/mac"
+  ],
+  [
+    "Legends and gridlines",
+    "https://support.apple.com/guide/numbers/add-a-legend-gridlines-and-other-markings-tan7b4b0c56/mac"
+  ],
+  [
+    "Chart typography",
+    "https://support.apple.com/guide/numbers/change-the-look-of-chart-text-and-labels-tand8f630b4b/mac"
+  ],
+  [
+    "Chart frame",
+    "https://support.apple.com/guide/numbers/add-a-chart-border-and-background-tan79508122d/mac"
+  ],
+  [
+    "Chart presets",
+    "https://support.apple.com/guide/numbers/use-chart-styles-tan8b5e4e1a5/mac"
+  ],
+  [
+    "Text selection",
+    "https://support.apple.com/guide/numbers/select-text-tan84fe9b723/mac"
+  ],
+  [
+    "Text entry",
+    "https://support.apple.com/guide/numbers/add-text-tana1a324f3c/mac"
+  ],
+  [
+    "Clipboard operations",
+    "https://support.apple.com/guide/numbers/copy-and-paste-text-tanb27f0a039/mac"
+  ],
+  [
+    "Speech input",
+    "https://support.apple.com/guide/numbers/use-dictation-to-enter-text-tand45f0f352/mac"
+  ],
+  [
+    "Special characters",
+    "https://support.apple.com/guide/numbers/use-accents-and-special-characters-tan4f0853c39/mac"
+  ],
+  [
+    "Workbook localization",
+    "https://support.apple.com/guide/numbers/format-a-spreadsheet-for-another-language-tan3013d2eb5/mac"
+  ],
+  [
+    "Phonetic hints",
+    "https://support.apple.com/guide/numbers/use-phonetic-guides-tanacf04781d/mac"
+  ],
+  [
+    "Bidirectional writing",
+    "https://support.apple.com/guide/numbers/use-bidirectional-text-tan695edb679/mac"
+  ],
+  [
+    "Vertical layout",
+    "https://support.apple.com/guide/numbers/use-vertical-text-tan8df4783ea/mac"
+  ],
+  [
+    "Typeface and size",
+    "https://support.apple.com/guide/numbers/change-the-font-or-font-size-tan7b8dd62c2/mac"
+  ],
+  [
+    "Text emphasis",
+    "https://support.apple.com/guide/numbers/bold-italic-underline-and-strikethrough-tan19868a8d0/mac"
+  ],
+  [
+    "Font color",
+    "https://support.apple.com/guide/numbers/change-the-color-of-text-tan30702c872/mac"
+  ],
+  [
+    "Capitalization",
+    "https://support.apple.com/guide/numbers/change-text-capitalization-tandfba1c680/mac"
+  ],
+  [
+    "Character outlines",
+    "https://support.apple.com/guide/numbers/add-a-shadow-or-outline-to-text-tan26d9c285e/mac"
+  ],
+  [
+    "Paragraph style basics",
+    "https://support.apple.com/guide/numbers/intro-to-paragraph-styles-tanb0194e47b/mac"
+  ],
+  [
+    "Paragraph styling",
+    "https://support.apple.com/guide/numbers/apply-a-paragraph-style-tan24039c59e/mac"
+  ],
+  [
+    "Paragraph style management",
+    "https://support.apple.com/guide/numbers/create-rename-or-delete-paragraph-styles-tan3507f9d6d/mac"
+  ],
+  [
+    "Paragraph style resets",
+    "https://support.apple.com/guide/numbers/update-or-revert-a-paragraph-style-tan49346dc4b/mac"
+  ],
+  [
+    "Style shortcuts",
+    "https://support.apple.com/guide/numbers/use-a-keyboard-shortcut-to-apply-a-style-tan2328cae32/mac"
+  ],
+  [
+    "Tracking",
+    "https://support.apple.com/guide/numbers/adjust-character-spacing-tan3c6c0b2ab/mac"
+  ],
+  [
+    "Initial capitals",
+    "https://support.apple.com/guide/numbers/add-drop-caps-tanf9f01d302/mac"
+  ],
+  [
+    "Superscripts and subscripts",
+    "https://support.apple.com/guide/numbers/raise-and-lower-characters-and-text-tan85f58c5f3/mac"
+  ],
+  [
+    "Fraction substitutions",
+    "https://support.apple.com/guide/numbers/format-fractions-automatically-tand097cb93f/mac"
+  ],
+  [
+    "Character presets",
+    "https://support.apple.com/guide/numbers/create-and-use-character-styles-tan7aaef6765/mac"
+  ],
+  [
+    "Smart punctuation",
+    "https://support.apple.com/guide/numbers/format-dashes-and-quotation-marks-tane7f9690fb/mac"
+  ],
+  [
+    "East Asian scripts",
+    "https://support.apple.com/guide/numbers/format-chinese-japanese-or-korean-text-tanf37856e0c/mac"
+  ],
+  [
+    "Tab positions",
+    "https://support.apple.com/guide/numbers/set-tab-stops-tan1b4061876/mac"
+  ],
+  [
+    "Text alignment",
+    "https://support.apple.com/guide/numbers/align-text-tan7ae54832c/mac"
+  ],
+  [
+    "Text columns",
+    "https://support.apple.com/guide/numbers/format-text-into-columns-tan638f0caae/mac"
+  ],
+  [
+    "Leading",
+    "https://support.apple.com/guide/numbers/adjust-line-spacing-tanc1407ead3/mac"
+  ],
+  [
+    "List layout",
+    "https://support.apple.com/guide/numbers/format-lists-tanf5151d179/mac"
+  ],
+  [
+    "Mathematical typesetting",
+    "https://support.apple.com/guide/numbers/add-and-edit-equations-tanc4ea80a51/mac"
+  ],
+  [
+    "Text effect",
+    "https://support.apple.com/guide/numbers/add-a-highlight-effect-to-text-tan2246b3397/mac"
+  ],
+  [
+    "Hyperlinks",
+    "https://support.apple.com/guide/numbers/add-links-tan38c68b48b/mac"
+  ],
+  [
+    "Paragraph rules",
+    "https://support.apple.com/guide/numbers/add-borders-and-rules-lines-to-separate-text-tan4887291b0/mac"
+  ],
+  [
+    "Raster images",
+    "https://support.apple.com/guide/numbers/add-an-image-tan006229d77/mac"
+  ],
+  [
+    "Image galleries",
+    "https://support.apple.com/guide/numbers/add-an-image-gallery-tan1aba25ae7/mac"
+  ],
+  [
+    "Image adjustments",
+    "https://support.apple.com/guide/numbers/edit-an-image-tan8e7a04c41/mac"
+  ],
+  [
+    "Shape geometry",
+    "https://support.apple.com/guide/numbers/add-and-edit-a-shape-tan1a3d942c9/mac"
+  ],
+  [
+    "Boolean shape operations",
+    "https://support.apple.com/guide/numbers/combine-or-break-apart-shapes-tan19969c3e5/mac"
+  ],
+  [
+    "Freeform paths",
+    "https://support.apple.com/guide/numbers/draw-a-shape-tana1f067dfc/mac"
+  ],
+  [
+    "Shape library",
+    "https://support.apple.com/guide/numbers/save-a-shape-to-the-shapes-library-tan00cfbf686/mac"
+  ],
+  [
+    "Shape labels",
+    "https://support.apple.com/guide/numbers/add-and-align-text-inside-a-shape-tanc0d6d00ef/mac"
+  ],
+  [
+    "3D models",
+    "https://support.apple.com/guide/numbers/add-3d-objects-tan43258c0f6/mac"
+  ],
+  [
+    "Connectors and arrows",
+    "https://support.apple.com/guide/numbers/add-lines-and-arrows-tand35e56a2a/mac"
+  ],
+  [
+    "Drawing playback",
+    "https://support.apple.com/guide/numbers/animate-share-or-save-drawings-tanfd0ff84ac/mac"
+  ],
+  [
+    "Video and audio placement",
+    "https://support.apple.com/guide/numbers/add-video-and-audio-tan6e4f57f0d/mac"
+  ],
+  [
+    "Microphone capture",
+    "https://support.apple.com/guide/numbers/record-audio-tane3306afd7/mac"
+  ],
+  [
+    "Media trims",
+    "https://support.apple.com/guide/numbers/edit-video-and-audio-tan6278fc4be/mac"
+  ],
+  [
+    "Media encodings",
+    "https://support.apple.com/guide/numbers/set-movie-and-image-formats-tan0ce808cec/mac"
+  ],
+  [
+    "Rulers",
+    "https://support.apple.com/guide/numbers/use-rulers-tan21ae46cd3/mac"
+  ],
+  [
+    "Object coordinates",
+    "https://support.apple.com/guide/numbers/position-and-align-objects-tanecc6f7f80/mac"
+  ],
+  [
+    "Alignment guides",
+    "https://support.apple.com/guide/numbers/use-alignment-guides-tanfa193c667/mac"
+  ],
+  [
+    "Nested objects",
+    "https://support.apple.com/guide/numbers/place-objects-inside-a-text-box-or-shape-tanc76a1ca33/mac"
+  ],
+  [
+    "Stacking, groups and locks",
+    "https://support.apple.com/guide/numbers/layer-group-and-lock-objects-tan7fb86b731/mac"
+  ],
+  [
+    "Opacity",
+    "https://support.apple.com/guide/numbers/change-object-transparency-tana55a67f72/mac"
+  ],
+  [
+    "Shape and text fills",
+    "https://support.apple.com/guide/numbers/fill-shapes-text-boxes-color-image-tand33c795b2/mac"
+  ],
+  [
+    "Outlines",
+    "https://support.apple.com/guide/numbers/add-a-border-to-an-object-or-sheet-tan51538dd20/mac"
+  ],
+  [
+    "Object titles and captions",
+    "https://support.apple.com/guide/numbers/add-a-caption-or-title-tan826e27a78/mac"
+  ],
+  [
+    "Shadows and reflections",
+    "https://support.apple.com/guide/numbers/add-a-reflection-or-shadow-tan59034ffa8/mac"
+  ],
+  [
+    "Style presets",
+    "https://support.apple.com/guide/numbers/use-object-styles-tan2ba523e09/mac"
+  ],
+  [
+    "Transforms",
+    "https://support.apple.com/guide/numbers/resize-rotate-and-flip-objects-tan05e0da5e3/mac"
+  ],
+  [
+    "Dictionary lookup",
+    "https://support.apple.com/guide/numbers/look-up-words-tan6400d7330/mac"
+  ],
+  [
+    "Search and replace",
+    "https://support.apple.com/guide/numbers/find-and-replace-text-tan71c6a7a38/mac"
+  ],
+  [
+    "Substitution preferences",
+    "https://support.apple.com/guide/numbers/replace-text-automatically-tan217572f42/mac"
+  ],
+  [
+    "Spelling",
+    "https://support.apple.com/guide/numbers/check-spelling-tana7834ae05/mac"
+  ],
+  [
+    "Comment identity",
+    "https://support.apple.com/guide/numbers/set-author-name-and-comment-color-tan49b5ea3f1/mac"
+  ],
+  [
+    "Highlights in text",
+    "https://support.apple.com/guide/numbers/highlight-text-tandfd2b2060/mac"
+  ],
+  [
+    "Comments and printing",
+    "https://support.apple.com/guide/numbers/add-and-print-comments-tan9cb3153b0/mac"
+  ],
+  [
+    "File delivery",
+    "https://support.apple.com/guide/numbers/send-a-spreadsheet-tan368d49f8b/mac"
+  ],
+  [
+    "Collaboration overview",
+    "https://support.apple.com/guide/numbers/intro-to-collaboration-tan0bbbf4c04/mac"
+  ],
+  [
+    "Invitations",
+    "https://support.apple.com/guide/numbers/invite-others-to-collaborate-tan4a984ab42/mac"
+  ],
+  [
+    "Shared editing",
+    "https://support.apple.com/guide/numbers/collaborate-on-a-shared-spreadsheet-tan294143e8d/mac"
+  ],
+  [
+    "Activity tracking",
+    "https://support.apple.com/guide/numbers/latest-activity-a-shared-spreadsheet-tan3e78b14d5/mac"
+  ],
+  [
+    "Sharing permissions",
+    "https://support.apple.com/guide/numbers/change-a-shared-spreadsheets-settings-tan63d7bc583/mac"
+  ],
+  [
+    "Revoking access",
+    "https://support.apple.com/guide/numbers/stop-sharing-a-spreadsheet-tan202575ead/mac"
+  ],
+  [
+    "Shared folders",
+    "https://support.apple.com/guide/numbers/shared-folders-and-collaboration-tane54cc43f0/mac"
+  ],
+  [
+    "Box integration",
+    "https://support.apple.com/guide/numbers/use-box-to-collaborate-tanac03e4598/mac"
+  ],
+  [
+    "iCloud storage",
+    "https://support.apple.com/guide/numbers/use-icloud-with-numbers-tan79be8e93/mac"
+  ],
+  [
+    "Text and Excel import",
+    "https://support.apple.com/guide/numbers/import-an-excel-or-text-file-tan9f3c54bdc/mac"
+  ],
+  [
+    "Alternative export formats",
+    "https://support.apple.com/guide/numbers/export-to-excel-or-another-file-format-tan3b922d4ad/mac"
+  ],
+  [
+    "Size reduction",
+    "https://support.apple.com/guide/numbers/reduce-the-spreadsheet-file-size-tan0936d8988/mac"
+  ],
+  [
+    "Package directories",
+    "https://support.apple.com/guide/numbers/save-a-large-spreadsheet-as-a-package-file-tan5337edcfb/mac"
+  ],
+  [
+    "Revision recovery",
+    "https://support.apple.com/guide/numbers/restore-an-earlier-version-of-a-spreadsheet-tan7f1de6ec5/mac"
+  ],
+  [
+    "Document relocation",
+    "https://support.apple.com/guide/numbers/move-a-spreadsheet-tan319971cbf/mac"
+  ],
+  [
+    "Document lock",
+    "https://support.apple.com/guide/numbers/lock-a-spreadsheet-tan4c21a4c1c/mac"
+  ],
+  [
+    "Encryption",
+    "https://support.apple.com/guide/numbers/password-protect-a-spreadsheet-tan42502bf11/mac"
+  ],
+  [
+    "Custom template library",
+    "https://support.apple.com/guide/numbers/create-and-manage-custom-templates-tan57e4f9f9c/mac"
+  ],
+  [
+    "AirDrop transfers",
+    "https://support.apple.com/guide/numbers/transfer-spreadsheets-with-airdrop-tan783faa336/mac"
+  ],
+  [
+    "Handoff continuity",
+    "https://support.apple.com/guide/numbers/transfer-spreadsheets-with-handoff-tana6996ed85/mac"
+  ],
+  [
+    "Finder transfers",
+    "https://support.apple.com/guide/numbers/transfer-spreadsheets-with-the-finder-tan33125c726/mac"
+  ],
+  [
+    "Keyboard commands",
+    "https://support.apple.com/guide/numbers/keyboard-shortcuts-tana45192591/mac"
+  ],
+  [
+    "Shortcut notation",
+    "https://support.apple.com/guide/numbers/keyboard-shortcut-symbols-tan6f3e4ba25/mac"
+  ],
+  [
+    "Legal information",
+    "https://support.apple.com/guide/numbers/copyright-tana34daa50/mac"
+  ]
+]

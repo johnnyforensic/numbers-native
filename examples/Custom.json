@@ -1,0 +1,85 @@
+{
+  "sheets": [
+    {
+      "name": "Styles",
+      "tables": [
+        {
+          "name": "Grid",
+          "row_height": 37,
+          "column_widths": [
+            130,
+            198,
+            143,
+            134
+          ],
+          "rows": [
+            [
+              "Field",
+              "Value",
+              "Status",
+              "Threshold"
+            ],
+            [
+              "Units",
+              4200,
+              "Good",
+              7
+            ],
+            [
+              "Title",
+              "West",
+              "Check",
+              3
+            ],
+            [
+              "Date",
+              {
+                "date": "2026-05-01"
+              },
+              "Check",
+              9
+            ],
+            [
+              "Sum",
+              {
+                "formula": "=SUM(D2:D4)",
+                "expected": 19
+              },
+              null,
+              null
+            ],
+            [
+              "Notes",
+              "Samples",
+              null,
+              null
+            ],
+            [
+              "Details",
+              null,
+              null,
+              null
+            ]
+          ],
+          "formats": {
+            "B2": {
+              "kind": "custom_number",
+              "name": "Units",
+              "suffix": " units"
+            },
+            "B3": {
+              "kind": "custom_text",
+              "name": "Zone",
+              "suffix": " zone"
+            },
+            "B4": {
+              "kind": "custom_date",
+              "name": "Due",
+              "suffix": " due"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

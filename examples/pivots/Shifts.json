@@ -1,0 +1,29 @@
+{
+  "sheets": [
+    {
+      "name": "Activity",
+      "tables": [
+        {
+          "name": "Shifts",
+          "rows": [
+            ["Team", "Hours", "Boxes", "Cost"],
+            ["North", 4, 3, 15.5],
+            ["South", 1, 6, 21],
+            ["West", 3, 3, 5],
+            ["East", 4, 8, 40.75],
+            ["North", 8, 5, 23],
+            ["South", 2, 9, 1.75],
+            ["South", 3, 2, 12]
+          ],
+          "row_height": 30,
+          "column_widths": [150, 110, 110, 115],
+          "formats": {"D2:D8": {"kind": "currency", "currency": "USD", "decimals": 2}},
+          "styles": {
+            "A1:D1": {"fill":"#19394C","color":"#FFFFFF","bold":true},
+            "D2:D8": {"fill":"#E3F4F2","color":"#065C55","bold":true}
+          }
+        }
+      ]
+    }
+  ]
+}

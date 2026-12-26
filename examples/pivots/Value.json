@@ -1,0 +1,35 @@
+{
+  "no_errors": true,
+  "pending_recalculation": false,
+  "pivots": [
+    {
+      "sheet": "Records Pivot",
+      "table": "Records Pivot",
+      "source_sheet": "Source",
+      "source_table": "Records",
+      "row": "Group",
+      "sum": "Value",
+      "values": {
+        "Amber": 48,
+        "Blue": 47,
+        "Gold": 49
+      }
+    }
+  ],
+  "cells": [
+    {
+      "sheet": "Source",
+      "table": "Records",
+      "cell": "C2",
+      "value": 27,
+      "formula": false
+    },
+    {
+      "sheet": "Source",
+      "table": "Records",
+      "cell": "C4",
+      "value": 20,
+      "formula": false
+    }
+  ]
+}

@@ -1,0 +1,545 @@
+{
+  "sheets": [
+    {
+      "name": "Inputs",
+      "tables": [
+        {
+          "name": "Data",
+          "rows": [
+            [
+              "Code",
+              "Quantity",
+              "Weight",
+              "Word",
+              "Active",
+              "Date"
+            ],
+            [
+              "A",
+              3,
+              2,
+              "ALPHA",
+              true,
+              {
+                "date": "2024-02-29"
+              }
+            ],
+            [
+              "B",
+              4,
+              4,
+              "beta",
+              false,
+              {
+                "date": "2024-02-27"
+              }
+            ],
+            [
+              "A",
+              0,
+              1,
+              null,
+              null,
+              null
+            ],
+            [
+              "C",
+              null,
+              3,
+              null,
+              null,
+              null
+            ]
+          ],
+          "column_widths": [
+            81,
+            99,
+            84,
+            89,
+            75,
+            120
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Trials",
+      "tables": [
+        {
+          "name": "Results",
+          "rows": [
+            [
+              "Row",
+              "Case 1",
+              "Case 2",
+              "Case 3",
+              "Case 4",
+              "Case 5"
+            ],
+            [
+              "1–5",
+              {
+                "formula": "=ABS(-Inputs::Data::B2)",
+                "expected": 3
+              },
+              {
+                "formula": "=CLEAN(Inputs::Data::D2)",
+                "expected": "ALPHA"
+              },
+              {
+                "formula": "=COUNTBLANK(Inputs::Data::B2:B5)",
+                "expected": 1
+              },
+              {
+                "formula": "=DAY(Inputs::Data::F2)",
+                "expected": 29
+              },
+              {
+                "formula": "=EXP(Inputs::Data::B4)",
+                "expected": 1
+              }
+            ],
+            [
+              "6–10",
+              {
+                "formula": "=INT(Inputs::Data::B2+0.75)",
+                "expected": 3
+              },
+              {
+                "formula": "=ISBLANK(Inputs::Data::B5)",
+                "expected": true
+              },
+              {
+                "formula": "=ISERROR(Inputs::Data::B2/Inputs::Data::B4)",
+                "expected": true
+              },
+              {
+                "formula": "=ISNUMBER(Inputs::Data::B2)",
+                "expected": true
+              },
+              {
+                "formula": "=ISTEXT(Inputs::Data::D2)",
+                "expected": true
+              }
+            ],
+            [
+              "11–15",
+              {
+                "formula": "=LEN(Inputs::Data::D2)",
+                "expected": 5
+              },
+              {
+                "formula": "=LOWER(Inputs::Data::D2)",
+                "expected": "alpha"
+              },
+              {
+                "formula": "=MONTH(Inputs::Data::F2)",
+                "expected": 2
+              },
+              {
+                "formula": "=NOT(Inputs::Data::E3)",
+                "expected": true
+              },
+              {
+                "formula": "=PROPER(Inputs::Data::D2)",
+                "expected": "Alpha"
+              }
+            ],
+            [
+              "16–20",
+              {
+                "formula": "=SIGN(-Inputs::Data::B2)",
+                "expected": -1
+              },
+              {
+                "formula": "=SQRT(Inputs::Data::B2^2)",
+                "expected": 3
+              },
+              {
+                "formula": "=TRIM(\"  three  words  here  \")",
+                "expected": "three words here"
+              },
+              {
+                "formula": "=UPPER(Inputs::Data::D3)",
+                "expected": "BETA"
+              },
+              {
+                "formula": "=VALUE(\"12\")",
+                "expected": 12
+              }
+            ],
+            [
+              "21–25",
+              {
+                "formula": "=YEAR(Inputs::Data::F2)",
+                "expected": 2024
+              },
+              {
+                "formula": "=CEILING(Inputs::Data::B2+0.1,1)",
+                "expected": 4
+              },
+              {
+                "formula": "=COUNTIF(Inputs::Data::B2:B4,\">=3\")",
+                "expected": 2
+              },
+              {
+                "formula": "=DAYS(Inputs::Data::F2,Inputs::Data::F3)",
+                "expected": 2
+              },
+              {
+                "formula": "=EXACT(Inputs::Data::D2,\"alpha\")",
+                "expected": false
+              }
+            ],
+            [
+              "26–30",
+              {
+                "formula": "=FLOOR(Inputs::Data::B2+0.9,1)",
+                "expected": 3
+              },
+              {
+                "formula": "=IFERROR(Inputs::Data::B2/Inputs::Data::B4,-99)",
+                "expected": -99
+              },
+              {
+                "formula": "=MOD(Inputs::Data::B2,2)",
+                "expected": 1
+              },
+              {
+                "formula": "=POWER(Inputs::Data::B2,3)",
+                "expected": 27
+              },
+              {
+                "formula": "=ROUND(Inputs::Data::B2+0.5,0)",
+                "expected": 4
+              }
+            ],
+            [
+              "31–35",
+              {
+                "formula": "=ROUNDDOWN(Inputs::Data::B2+0.9,0)",
+                "expected": 3
+              },
+              {
+                "formula": "=ROUNDUP(Inputs::Data::B2+0.1,0)",
+                "expected": 4
+              },
+              {
+                "formula": "=DATE(2024,2,29)",
+                "expected": {
+                  "date": "2024-02-29"
+                }
+              },
+              {
+                "formula": "=IF(Inputs::Data::B2=2,Inputs::Data::B3,Inputs::Data::B4)",
+                "expected": 0
+              },
+              {
+                "formula": "=MID(Inputs::Data::D2,2,3)",
+                "expected": "LPH"
+              }
+            ],
+            [
+              "36–40",
+              {
+                "formula": "=MATCH(\"beta\",Inputs::Data::D2:D3,0)",
+                "expected": 2
+              },
+              {
+                "formula": "=FIND(\"PH\",Inputs::Data::D2)",
+                "expected": 3
+              },
+              {
+                "formula": "=INDEX(Inputs::Data::B2:C3,1,1)",
+                "expected": 3
+              },
+              {
+                "formula": "=SUMIF(Inputs::Data::A2:A5,\"A\",Inputs::Data::B2:B5)",
+                "expected": 3
+              },
+              {
+                "formula": "=AVERAGEIF(Inputs::Data::A2:A5,\"A\",Inputs::Data::B2:B5)",
+                "expected": 1.5
+              }
+            ],
+            [
+              "41–45",
+              {
+                "formula": "=LEFT(Inputs::Data::D2,2)",
+                "expected": "AL"
+              },
+              {
+                "formula": "=RIGHT(Inputs::Data::D2,2)",
+                "expected": "HA"
+              },
+              {
+                "formula": "=TRUNC(Inputs::Data::B2+0.678,1)",
+                "expected": 3.6
+              },
+              {
+                "formula": "=SUBSTITUTE(Inputs::Data::D2,\"A\",\"Q\")",
+                "expected": "QLPHQ"
+              },
+              {
+                "formula": "=VLOOKUP(\"B\",Inputs::Data::A2:B5,2,FALSE)",
+                "expected": 4
+              }
+            ],
+            [
+              "46–50",
+              {
+                "formula": "=AVERAGE(Inputs::Data::B2:B3)",
+                "expected": 3.5
+              },
+              {
+                "formula": "=COUNT(Inputs::Data::B2:B5)",
+                "expected": 3
+              },
+              {
+                "formula": "=COUNTA(Inputs::Data::B2:B5)",
+                "expected": 3
+              },
+              {
+                "formula": "=MAX(Inputs::Data::B2:B5)",
+                "expected": 4
+              },
+              {
+                "formula": "=MEDIAN(Inputs::Data::B2:B4)",
+                "expected": 3
+              }
+            ],
+            [
+              "51–55",
+              {
+                "formula": "=MIN(Inputs::Data::B2:B5)",
+                "expected": 0
+              },
+              {
+                "formula": "=PRODUCT(Inputs::Data::B2:B3)",
+                "expected": 12
+              },
+              {
+                "formula": "=STDEV(1,2,3)",
+                "expected": 1
+              },
+              {
+                "formula": "=STDEVP(2,4)",
+                "expected": 1
+              },
+              {
+                "formula": "=SUM(Inputs::Data::B2:B5)",
+                "expected": 7
+              }
+            ],
+            [
+              "56–60",
+              {
+                "formula": "=SUMPRODUCT(Inputs::Data::B2:B4,Inputs::Data::C2:C4)",
+                "expected": 22
+              },
+              {
+                "formula": "=AND(Inputs::Data::E2,Inputs::Data::B2>2)",
+                "expected": true
+              },
+              {
+                "formula": "=OR(Inputs::Data::E3,Inputs::Data::B2=2)",
+                "expected": false
+              },
+              {
+                "formula": "=CONCATENATE(Inputs::Data::D3,\"-\",Inputs::Data::D2)",
+                "expected": "beta-ALPHA"
+              },
+              {
+                "formula": "=COUNTIFS(Inputs::Data::A2:A5,\"A\",Inputs::Data::B2:B5,\">2\")",
+                "expected": 1
+              }
+            ],
+            [
+              "61–65",
+              {
+                "formula": "=SUMIFS(Inputs::Data::B2:B5,Inputs::Data::A2:A5,\"A\",Inputs::Data::C2:C5,\">0\")",
+                "expected": 3
+              },
+              {
+                "formula": "=AVERAGEIFS(Inputs::Data::B2:B5,Inputs::Data::A2:A5,\"A\",Inputs::Data::C2:C5,\">0\")",
+                "expected": 1.5
+              },
+              {
+                "formula": "=Inputs::Data::B2+Inputs::Data::B3*2",
+                "expected": 11
+              },
+              {
+                "formula": "=(Inputs::Data::B2+Inputs::Data::B3)*2",
+                "expected": 14
+              },
+              {
+                "formula": "=Inputs::Data::B2-Inputs::Data::B3",
+                "expected": -1
+              }
+            ],
+            [
+              "66–70",
+              {
+                "formula": "=Inputs::Data::B2/Inputs::Data::B3",
+                "expected": 0.75
+              },
+              {
+                "formula": "=Inputs::Data::B2^2",
+                "expected": 9
+              },
+              {
+                "formula": "=Inputs::Data::D2&\"/\"&Inputs::Data::D3",
+                "expected": "ALPHA/beta"
+              },
+              {
+                "formula": "=Inputs::Data::B2>2",
+                "expected": true
+              },
+              {
+                "formula": "=Inputs::Data::B2>=3",
+                "expected": true
+              }
+            ],
+            [
+              "71–75",
+              {
+                "formula": "=Inputs::Data::B2<3",
+                "expected": false
+              },
+              {
+                "formula": "=Inputs::Data::B2<=2",
+                "expected": false
+              },
+              {
+                "formula": "=Inputs::Data::B2=2",
+                "expected": false
+              },
+              {
+                "formula": "=Inputs::Data::B2<>2",
+                "expected": true
+              },
+              {
+                "formula": "=-Inputs::Data::B2",
+                "expected": -3
+              }
+            ],
+            [
+              "76–80",
+              {
+                "formula": "=Inputs::Data::B2*25%",
+                "expected": 0.75
+              },
+              {
+                "formula": "=Inputs::Data::$B$2+10",
+                "expected": 13
+              },
+              {
+                "formula": "=Inputs::Data::$B2+10",
+                "expected": 13
+              },
+              {
+                "formula": "=Inputs::Data::B$2+10",
+                "expected": 13
+              },
+              {
+                "formula": "=SUM(Inputs::Data::[Quantity])",
+                "expected": 7
+              }
+            ],
+            [
+              "81–85",
+              {
+                "formula": "=SUM(Inputs::Data::$B$2:$C$3)",
+                "expected": 13
+              },
+              {
+                "formula": "=SUM(Inputs::Data::$B2:$C3)",
+                "expected": 13
+              },
+              {
+                "formula": "=SUM(Inputs::Data::B$2:C$3)",
+                "expected": 13
+              },
+              {
+                "formula": "=SUM(Inputs::Data::$B2:C$3)",
+                "expected": 13
+              },
+              {
+                "formula": "=SUM(Inputs::Data::B$2:$C3)",
+                "expected": 13
+              }
+            ],
+            [
+              "86–90",
+              {
+                "formula": "=B2*10",
+                "expected": 30
+              },
+              {
+                "formula": "=B19+B2",
+                "expected": 33
+              },
+              {
+                "formula": "=Data::B2+Inputs::Data::B2",
+                "expected": 103
+              },
+              {
+                "formula": "=IF(Inputs::Data::B2=2,\"yes\",\"no\")",
+                "expected": "no"
+              },
+              {
+                "formula": "=IFERROR(Inputs::Data::B2/Inputs::Data::B3,Inputs::Data::C2)",
+                "expected": 0.75
+              }
+            ],
+            [
+              "91–95",
+              {
+                "formula": "=COUNT(Inputs::Data::B2:B5,Inputs::Data::D2:D5)",
+                "expected": 3
+              },
+              {
+                "formula": "=COUNTA(Inputs::Data::B2:B5,Inputs::Data::D2:D5)",
+                "expected": 5
+              },
+              {
+                "formula": "=SUM(Inputs::Data::B4:B5)",
+                "expected": 0
+              },
+              {
+                "formula": "=ISBLANK(Inputs::Data::B4)",
+                "expected": false
+              },
+              {
+                "formula": "=IF(Inputs::Data::B2=2,7,9)",
+                "expected": 9
+              }
+            ]
+          ],
+          "column_widths": [
+            67,
+            104,
+            112,
+            134,
+            124,
+            110
+          ],
+          "row_height": 29
+        },
+        {
+          "name": "Data",
+          "rows": [
+            [
+              "Local",
+              "Value"
+            ],
+            [
+              "Other",
+              100
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
